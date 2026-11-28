@@ -26,13 +26,19 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 7,
+   "newsCount": 8,
    "articles": [
     {
      "title": "[오늘의 특징주] 제닉스로보틱스·코스모로보틱스 상한가…로봇 표준화 기대",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3b1I5Rmt3M1lkaXV2N0tDdE8xbjhlUGxZWkdxeTNtM09LMXVOWG9mNUZac3YxOVdMODlMNExTSzNiRm5mS1djTklUN2NsSlJEb3piMHdqRDBHRnUxVk5QemUwcWQ?oc=5",
-     "source": "www.ppss.kr",
+     "source": "https://www.ppss.kr/",
      "time": "2026-11-27T16:46:12+09:00"
+    },
+    {
+     "title": "제닉스로보틱스, 225만주 거래되며 8020원 상한가",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMWFKU1phMmsxaURZcVg3cXNsMmU3T0F4Uk0xbjZPaUtOTnVKcGR5ZGljTkZKY1haem9hSjBRR1oySnhaZ1ZEaGVMUjVPOE9aU2tLTE95UjZKTjhlalgwRFVRbGF6Rl9LaWJnTDh30gFyQVVfeXFMUEJIRm9SUkJYWHQybmtCdUJnalN0Z29Da3JIaFUwUklXcjlFN0tUU1lRMTBBZUpxTzJ2b0pGXzRhUHhncUdGdDF1b04waF9neENubUtQWXVYRlYtaUlRZnFmLVBXZHZFNm9aWXFoM1VXUXp3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-27T15:48:48+09:00"
     },
     {
      "title": "[마감분석] 제닉스로보틱스, 상한가인 8,020원 마감 : 기업주식정보",
@@ -45,12 +51,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vTXlWSkF1azQ3V2pTWXE1dmhDN2xBMzFKWUVxQ3BKamw3UmY4RHlyWUt5OVBiUkoyMmI4amJ3dnZXQ2JpYTFKZTN0bUJTcTZRZEprUHRiVERQUjBneFBQNEJlZVRMQQ?oc=5",
      "source": "비건뉴스",
      "time": "2026-11-27T14:13:46+09:00"
-    },
-    {
-     "title": "[특징주] 제닉스로보틱스, 특별한 공시 없이 장중 상한가 직행 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oVk95OGVYTVVDOUpBM2s0LTVnZktVNG5JQmJjY05xM3BlaHNYaGVpdXVvSlhDTXZMSjFHQzFzdktHcmdQUE9SUjdZRQ?oc=5",
-     "source": "재경일보",
-     "time": "2026-11-27T10:22:32+09:00"
     }
    ]
   },
@@ -60,7 +60,7 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 5,
+   "newsCount": 6,
    "articles": [
     {
      "title": "[숏폼] 큐리언트, 706억 유상증자 초과청약에 상한가",
@@ -81,10 +81,10 @@
      "time": "2026-11-27T16:57:22+09:00"
     },
     {
-     "title": "큐리언트, 706억 유증 청약 완료에 상한가…신약 개발 재원 확보 [Why 바이오]",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSUd4WER6cldIaVQtazhUbkxyY0UzSV9WNlc4NDBuVGJYaklqLUxSbGZ6WnZwdkNvYzdDQmNBelhlWVQ2SGNqUnFHLUd1TkF0MnfSAVNBVV95cUxNNGYyZU1ucVJzZHhjNWRORGRhWjY2Wlp5ZF81RlBCY2pnZUpUblRSNllwNy1RaGZZOEZZa3ZkVmt3aTJwQ0p6UVpUX1dkdFppQXFjSQ?oc=5",
-     "source": "서울경제",
-     "time": "2026-11-27T15:08:45+09:00"
+     "title": "구주주 청약 106.33% 집계…큐리언트, 1만5730원 상한가",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fcjV3cXdLZlVKU0Y3ckw5UGdobWV1LWJ1QVZsUHhNM1ZZRlZPcHg5WUlDT1Z4SUV6T1JldXd4YlpBeXltN2pYY21MbXhnX1BWS2NlX2JkaWxNSWNLUkxfdGYzSmhHZzRMR19CNUhKYXR2QdIBckFVX3lxTE9fcjV3cXdLZlVKU0Y3ckw5UGdobWV1LWJ1QVZsUHhNM1ZZRlZPcHg5WUlDT1Z4SUV6T1JldXd4YlpBeXltN2pYY21MbXhnX1BWS2NlX2JkaWxNSWNLUkxfdGYzSmhHZzRMR19CNUhKYXR2QQ?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-27T15:47:20+09:00"
     }
    ]
   },
@@ -94,17 +94,17 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 5,
+   "newsCount": 4,
    "articles": [
     {
      "title": "[오늘의 특징주] 제닉스로보틱스·코스모로보틱스 상한가…로봇 표준화 기대",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3b1I5Rmt3M1lkaXV2N0tDdE8xbjhlUGxZWkdxeTNtM09LMXVOWG9mNUZac3YxOVdMODlMNExTSzNiRm5mS1djTklUN2NsSlJEb3piMHdqRDBHRnUxVk5QemUwcWQ?oc=5",
-     "source": "www.ppss.kr",
+     "source": "https://www.ppss.kr/",
      "time": "2026-11-27T16:46:12+09:00"
     },
     {
      "title": "[특징주] 코스모로보틱스, 휴머노이드 시장 성장 기대에 29%대 급등",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95eG1wMlItME9wTmI3eWZZaW1OQThvaGhhc0ZnSUwwYUM1V1o3Q1J4eG82VUh0SU93c3R2S2NLNDRVZl9tbG9wOVF6ZnRxanNKTlFWdDJTZXc5QQ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NM1VobzBCX3N5U2YwMk40cWpCaFF4Q2I2RFdVeVFkc1cwNUpjNDIzSDZDcXBtejdSTWFzcFREQm14aUYzTGl3UGRndGZodFhxTnJFZkdqaw?oc=5",
      "source": "브릿지경제",
      "time": "2026-11-27T09:50:00+09:00"
     },
@@ -115,32 +115,10 @@
      "time": "2026-11-27T09:48:32+09:00"
     },
     {
-     "title": "내년 기대감에 로봇株 82개 중 78개 상승…코스모로보틱스 24%대↑ - 머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WUkdwYW5WX1V1cDFxbGQ2ZzdFVHN6OWw3c2NReUszZWpXTVZieWstei1Gc2ZQV0k3cklISEprM1FvaU94MWtZMWwtOEN0TElYZ1RtYm9JX3ZVNnctYlVzMHYtOUVRLWZN0gFuQVVfeXFMUGNTS01QQkZRMTQ1dTlodFFJZVJBRjRzOG1SblB4Rkg1czdvVG41dlFYZC0ydkZsYXJRMVZqWGRyWUZxM0x0MzF0RmdRT1cxTnpvRmdmSVBsUnJKUlhFR0xLYmdzNHRCOHhFcW54U0E?oc=5",
-     "source": "머니투데이",
-     "time": "2026-11-27T09:25:15+09:00"
-    }
-   ]
-  },
-  {
-   "name": "엔켐",
-   "sub": "코스닥 · 348370",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 2,
-   "articles": [
-    {
-     "title": "[마감분석] 엔켐, 27일 27.33% 급등… 1만 670원 마감 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5QTdDY1oweElzclVyVXQ2ekpRZmMxQ3ZfSFYtTHMzN0U5SHgyb1IwTFkwMk5ZaU5qQlRrWV9HVk9ZakdJcXhOWWdTaw?oc=5",
-     "source": "재경일보",
-     "time": "2026-11-27T15:48:13+09:00"
-    },
-    {
-     "title": "[속보] 엔켐 주가, 주말 앞두고 상한가 도달…1만원선 돌파",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oemtKN09ENjFSeDV2MkxWbmI2WjNKLWN4WHl5OGNBbHhTWHdHaFo3MW80OWY1NUNIX1JWM1BtejdlLTUzdzVIM0k1cmdYTENURWtTX3N1aDFURWt6cDdJRGxYMUgxbFVT?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-11-27T14:07:56+09:00"
+     "title": "코스닥 4%대 상승...보안·로봇주 강세에 안랩 14%↑·코스모로보틱스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6N0hPODZPQV9INWV1bWFVT21OMU54SnJnZ01GMlRWcmtqSGxXb2dfczd3Tlh3NFVzcUR4cGNvR0d5U3NseDZQVGtzVGJZUUFoTng3eWhRbEFobHRmU0VEVmVGSmVmVmJZd1E?oc=5",
+     "source": "월요신문",
+     "time": "2026-11-27T10:17:40+09:00"
     }
    ]
   },
@@ -205,22 +183,6 @@
    ]
   },
   {
-   "name": "윙스풋",
-   "sub": "코스닥 · 335870",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "윙스풋(335870), 상한가 뒤에도 시총 169억…관리종목 기준 아래",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YX0haWE9ibUY2VmRfZTRBNjhpTklXSzdjZmV5bklNWkNma3A0Q1BkZk1TSF91VnR0aE1MdGFZR3ZubGZjbWRmZU5VM0xYd2k4Nk52ZWtER0psc0ZOT0tzNG9n?oc=5",
-     "source": "시사매거진",
-     "time": "2026-11-27T18:21:17+09:00"
-    }
-   ]
-  },
-  {
    "name": "삼성전자",
    "sub": "코스피 · 005930",
    "pct": 30.0,
@@ -237,18 +199,50 @@
    ]
   },
   {
-   "name": "퀀텀레일",
-   "sub": "코스닥 · 070300",
+   "name": "엔켐",
+   "sub": "코스닥 · 348370",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
    "newsCount": 1,
    "articles": [
     {
-     "title": "퀀텀레일 235원 상한가…무상감자 비율 88.89%로 정정",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVENYeUQ4SUlWaTRzRnVaYnVlWGNQRE9BNDl1SkszYk05cE40WjV5NENnMWdNb0NQVUlSRHNKRHFUSk9uUDVta3B5NV9NQVpRUVdqdHNwTFpENFJsX1BGM3ZhMVBJSHJtSG9ZekVB0gFyQVVfeXFMTUJKTjQyVnFwZWpUYWNrbm1KY3JNNHNWb3hGcnVJZjRRTVhQV3NzUmhTXzk1ZHo1am9BUkpWZEdOUXl2ZmNRbzFPQnpSZTAtQ3p5V1ZmaDltRTN5LTNsZDhkOGl3d1pJV0NWTWNEMV9oaE1R?oc=5",
+     "title": "[속보] 엔켐 주가, 주말 앞두고 상한가 도달…1만원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oemtKN09ENjFSeDV2MkxWbmI2WjNKLWN4WHl5OGNBbHhTWHdHaFo3MW80OWY1NUNIX1JWM1BtejdlLTUzdzVIM0k1cmdYTENURWtTX3N1aDFURWt6cDdJRGxYMUgxbFVT?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-11-27T14:07:56+09:00"
+    }
+   ]
+  },
+  {
+   "name": "윙스풋",
+   "sub": "코스닥 · 335870",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "윙스풋(335870), 상한가 뒤에도 시총 169억…관리종목 기준 아래",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YX0haWE9ibUY2VmRfZTRBNjhpTklXSzdjZmV5bklNWkNma3A0Q1BkZk1TSF91VnR0aE1MdGFZR3ZubGZjbWRmZU5VM0xYd2k4Nk52ZWtER0psc0ZOT0tzNG9n?oc=5",
+     "source": "시사매거진",
+     "time": "2026-11-27T18:21:17+09:00"
+    }
+   ]
+  },
+  {
+   "name": "더코디",
+   "sub": "코스닥 · 224060",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "더코디 종가 1431원…장중 1000원대에서 상한가까지",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKUUFFa09LMlBEd1ozSzhVdDhSRXpvV3lPc0VicVQ5Q2VCcUM0ZDVOY0ZwYWRZWUZjalR2MnNkY1ZhOTNCS3RnQ0pWQ2w2ZkxselljeE1nLWZjOXZvcG8wckNuQjRIVlNGQzBkT1BB0gFyQVVfeXFMTWV1LTlGbW1VdC1xUGsxbjBqcG1Tb0dQWWY5WXhfZzB4RnZ3SlJMRlkyOWtwdUpubTIwdDdEbW5mQVFoSGpVTHRSVXVUWm5DaWF1TGNTRTRsWVQ5Sml4d281WHUtRWdlYmkwSlZBcTk4R3ZR?oc=5",
      "source": "잡포스트",
-     "time": "2026-11-27T15:52:00+09:00"
+     "time": "2026-11-27T15:49:45+09:00"
     }
    ]
   },
@@ -262,9 +256,25 @@
    "articles": [
     {
      "title": "크라우드웍스 1004만주 거래…760원에 상한가 마감",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1lSDY0alpkeXh2WU4yUlZjMElZcDlRMUZPUlBkbjVhNzlYQ2x4QUJobl9ObUlYT1FoVy1vUGtXdVkzUkJlVDB3LU1KU0Q4VGw4UHNES1ZTMXhlZFo5RXpFc0dpOUwwWHg3VUlNUm1R0gFyQVVfeXFMTUZmaUw5SlhiNFJOUVgwc1dnY19wRTJMOTVBTVpSano1QXMwaU1Odll1OTJOMTk4MWVzbTBxSHRmNHUybU5yZWdYSl8xRTJGa1RPek9VTkNycmRoWkQxaEdpLUtTYVl0d2RfT2oyQzd3U1VB?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GZmlMOUpYYjRSTlFYMHNXZ2NfcEUyTDk1QU1aUmp6NUFzMGlNTnZZdTkyTjE5ODFlc20wcUh0ZjR1Mm1OcmVnWEpfMUUyRmtUT3pPVU5DcnJkaFpEMWhHaS1LU2FZdHdkX09qMkM3d1NVQdIBckFVX3lxTE1GZmlMOUpYYjRSTlFYMHNXZ2NfcEUyTDk1QU1aUmp6NUFzMGlNTnZZdTkyTjE5ODFlc20wcUh0ZjR1Mm1OcmVnWEpfMUUyRmtUT3pPVU5DcnJkaFpEMWhHaS1LU2FZdHdkX09qMkM3d1NVQQ?oc=5",
      "source": "잡포스트",
      "time": "2026-11-27T15:51:03+09:00"
+    }
+   ]
+  },
+  {
+   "name": "퀀텀레일",
+   "sub": "코스닥 · 070300",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "퀀텀레일 235원 상한가…무상감자 비율 88.89%로 정정",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CSk40MlZxcGVqVGFja25tSmNyTTRzVm94RnJ1SWY0UU1YUFdzc1JoU185NWR6NWpvQVJKVmRHTlF5dmZjUW8xT0J6UmUwLUN6eVdWZmg5bUUzeS0zbGQ4ZDhpd3daSVdDVk1jRDFfaGhNUdIBckFVX3lxTE1CSk40MlZxcGVqVGFja25tSmNyTTRzVm94RnJ1SWY0UU1YUFdzc1JoU185NWR6NWpvQVJKVmRHTlF5dmZjUW8xT0J6UmUwLUN6eVdWZmg5bUUzeS0zbGQ4ZDhpd3daSVdDVk1jRDFfaGhNUQ?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-27T15:52:00+09:00"
     }
    ]
   },
@@ -343,39 +353,7 @@
      "time": "2026-11-27T09:56:00+09:00"
     }
    ]
-  },
-  {
-   "name": "에이엘로봇",
-   "sub": "코스닥 · 471800",
-   "pct": 16.0,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "에이엘로봇, 16%대 급등하며 1만 원대 회복 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5taHdnRTFtNUw2cXpPamRhaEV6YVZpZm51eGE5N3FMR2x0ZG5sUzRUdkg5WDgxQ2RjbVhBb21IY0J3UWVRLWp0OVhQYw?oc=5",
-     "source": "재경일보",
-     "time": "2026-11-27T10:24:06+09:00"
-    }
-   ]
-  },
-  {
-   "name": "아이티센글로벌",
-   "sub": "코스닥 · 124500",
-   "pct": 16.0,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "[특징주] 아이티센글로벌, 국제 금값 반등·귀금속 테마 강세 속 16%대 급등",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tWFU5emlnMDdUYlZIUkJMU3dZa3dWdWNWVmhOaVVoQ1k5YWRSa2o3SWMwOGpaRnRYWWNTcFhlY0Nqd1JrQW9ud3BxVUM2U0hkM3RGOGVSRzc3MFF4TnNSODgwX0NZWmY2QXpabg?oc=5",
-     "source": "와이드경제",
-     "time": "2026-11-27T13:34:54+09:00"
-    }
-   ]
   }
  ],
- "updatedAt": "2026-11-28T04:55:30.196332+09:00"
+ "updatedAt": "2026-11-29T01:20:15.066674+09:00"
 }
