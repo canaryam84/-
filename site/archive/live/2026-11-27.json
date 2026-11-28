@@ -1,6 +1,6 @@
 {
  "label": "11월 27일(금) 국내 종목 뉴스",
- "updatedAt": "2026-11-28T13:39:46.380222+09:00",
+ "updatedAt": "2026-11-29T00:53:16.637816+09:00",
  "items": [
   {
    "title": "SK하이닉스, 자사주 일일 매수 주문량 두 배로…“주주가치 제고 차원”",
@@ -185,6 +185,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "실적 발표 앞둔 ‘SK하이닉스’ 주가 급락…증권가 목표가는 더 올랐다",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50XzZoVmFuX2JBQndZTFVuTGFkVFRXeW1TWktMSFJPWUk5c1c3ZFZqRkUtVTdxTEdsdkYzbHRQQ1I2bG5hOUxXVkFmU2hnd0VSdktobnY2bGVGVThHZVJTTjdYWQ?oc=5",
+   "source": "쿠키뉴스",
+   "time": "2026-11-27T18:16:07+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "온코닉테라퓨틱스, 애프터마켓서 10%대 급등",
@@ -1505,6 +1519,20 @@
     {
      "name": "제닉스로보틱스",
      "code": "381620"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 코스모로보틱스 가격제한폭까지 상승 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA4RVZELXJrWmRuTFZpT2dEZ0dGOWpUN2RkRzNWX044dVdGQTJLVUtxZl9ZNjBkRGNrQ0NscEttbnJBQ01JSFdVQm5icw?oc=5",
+   "source": "재경일보",
+   "time": "2026-11-27T10:22:16+09:00",
+   "stocks": [
+    {
+     "name": "코스모로보틱스",
+     "code": "439960"
     }
    ],
    "thin": true,
@@ -3589,6 +3617,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "안랩 주가 급등 이유와 52주 신고가 분석",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9udktWODg1T0VjLXBfWXF1aFk2XzBaQ211MVJ1NC05T0ozMm5ad2s0YVNPV0ZmVGxqRXZndDVzZVd5Vi1tajItX1haT3BLSjFQWXZCOGhYZ0pDeHdTOWdveWFzbmlSZw?oc=5",
+   "source": "판다랭크",
+   "time": "2026-11-27T07:02:23+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[MUST KNOW5]엔비디아 GPU 구매 조건 강화·에이피알 애프터 급등...투자자가 알아야 할 5가지",
