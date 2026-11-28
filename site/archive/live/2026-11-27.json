@@ -1,7 +1,21 @@
 {
  "label": "11월 27일(금) 국내 종목 뉴스",
- "updatedAt": "2026-11-29T00:53:16.637816+09:00",
+ "updatedAt": "2026-11-29T07:17:33.867358+09:00",
  "items": [
+  {
+   "title": "SK하이닉스, 자사주 하루 매수 주문량 2배로…주가 하락에 대응",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OeVVjS0ZJY09BbTU4QmVmZVU4ZFpZQlVzZ1NfOV9uWFNyM2VkVl83UG5TVms0REQtQmJ5T095T2wwM1JVNk9sa3NpZldtd3V2YzJiTnYtYVJZaUlKMHVQcVVYMGQwSHp6akE?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-11-27T23:17:11+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
   {
    "title": "SK하이닉스, 자사주 일일 매수 주문량 두 배로…“주주가치 제고 차원”",
    "link": "https://biz.chosun.com/stock/stock_general/2026/11/27/MDATE45H6RAKHFEY4EU42BXLN4/",
@@ -261,6 +275,20 @@
    "dir": "up"
   },
   {
+   "title": "유한회사시만, 유진로봇 주식 136만9401주 ↓…지분율 23.58%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42UUVyUmpVeGdhSHdseHhUa2F4MWFyOUIxZjBnX3Qyak1nR3F2Y2VMWW16UjJ2QmZOVmd0NkNMdTk0c0dUOUhaV3lDazBpaUR4MzhDQ2VVU1poeEw2SmxWNW9SVnk3QjV0Vm1vRXA4d1VnZzg?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-27T17:11:12+09:00",
+   "stocks": [
+    {
+     "name": "유진로봇",
+     "code": "056080"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "아이씨에이치, '박막 필터' 공정 자체 개발 및 특허 출원",
    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03132406645649984",
    "source": "이데일리",
@@ -315,6 +343,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "이정철 이사, 지노믹트리 주식 750주 ↑…지분율 0.02%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wZEJqSXRBeWQ3eHA3cUttd2RkeEtCbTRzUnJHVi1Fb3gwdm5xR3d2NFhJaHQ3bFBCNXVhNUNfdWlSYVlWTzFSaWZ1NnU1dnJJU3RyVUhxUVA1RlZ6R1Fja2k1RnZLVWtHNEk4aTl3OG5yZw?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-27T16:53:21+09:00",
+   "stocks": [
+    {
+     "name": "지노믹트리",
+     "code": "228760"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[오늘의 특징주] 제닉스로보틱스·코스모로보틱스 상한가…로봇 표준화 기대",
@@ -905,6 +947,20 @@
    "dir": "none"
   },
   {
+   "title": "임충기 상무, 동방 주식 2876주 ↑…지분율 0.01%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE83V2JWeHUtVjBjMVZjOGVDaTVDS2xNX0taUE5XMFljdjNMamxTRjVseFA4NERvZEcyRUZTU2RqMVRwdWhDN2c1bjhfeFNTMVZrSHdiamIxY21INlVDOWVvZ1pObmJlTEdWTVlvV0RyMnNJc0U?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-27T13:54:28+09:00",
+   "stocks": [
+    {
+     "name": "동방",
+     "code": "004140"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "[리포트 브리핑]NC, '안정적 실적에 더해지는 장르 확장' 목표가 290,000원 - 다올투자증권",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91MGZLVHRyUlRSVjVHTXFid3dzRnd2eXVKYXBoVzY0Uzctc2hvenhxWnh1Uzg5dllyalpGRjhyQUI3bVh3RDVQRWphTUxweklhS25SZTJ4NXFldGFz?oc=5",
    "source": "뉴스핌",
@@ -1339,6 +1395,24 @@
    "dir": "up"
   },
   {
+   "title": "대웅·일양·이뮨온시아 “해외 계약 파기 뒤늦게 공개”…불량 공시에 우는 개미들",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZldGQnE4TVBacWx4YlZ5ck1mT3d4dzE2VGdhSlI2TUp4VW90YjJ3b05Yb2E3UjJhSDdSQVV3cW9lNFRkWTdKc0NSQkVkM3F3ZFM0RVhhTDRZb0pVa0FINkpKRVdLMGxNVlZxdllEYU1fMnhnbm54bWI5cGQ1SFBSSlZXbHB2V2PSAZsBQVVfeXFMTTBrXzVVNkp2MVRLeWprbUJIZVJJcEc2YXh2OU9SU21abnZTMUVvNGhrY2lUaEN6WW9zaFNrbWtBaHBDREFwOG1YWFUzUzZaY1duZFNpRTExLTJtVkxmTUFBU1JxT2Q3SllJamxHRUpBbktrVjFMUkg0RGViTFNHcGlvbUIyWnVBaFA3Q0JkOTZ6b1FwYXhxdGpNN1U?oc=5",
+   "source": "Chosunbiz",
+   "time": "2026-11-27T10:51:00+09:00",
+   "stocks": [
+    {
+     "name": "대웅",
+     "code": "003090"
+    },
+    {
+     "name": "이뮨온시아",
+     "code": "424870"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "삼성SDI 1.4조 자사주 전량 소각…공시 이튿날 주가 반등",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lMW9UTzMxMmZ4T2d1U0dMZzg0cjBhWE9SQzdEWk1JVGRvcHp1ZkVQZzQ0VXlOVURzVV9jOWVRZ2RqVy1EYUtfNnREUlpPN05KcHBoTkNhTU9NcjZQdWEyNXJjbWNjNkVDRTkybUx3?oc=5",
    "source": "중소기업신문",
@@ -1611,6 +1685,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "윤대현 부사장, 나노 주식 1만861주 ↑…지분율 0.29%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TOGtFLVZRRFJHYjMyWnVLN3hhWWo1SGJ1UU42R05wN0ZlNURoVVUwazFoZ1RQaXZ2eFZPeDEzM2dBUWNfOFJISzV5UHo2azBBaTgwNkNDMzBFR21LWHV3SU9RUkZXbzNoX1pIYTdHWnlzaVU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-27T10:18:40+09:00",
+   "stocks": [
+    {
+     "name": "나노",
+     "code": "187790"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "코스닥 4%대 상승...보안·로봇주 강세에 안랩 14%↑·코스모로보틱스 상한가",
@@ -3351,6 +3439,24 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[리포트 브리핑]포스코퓨처엠, 'LFP 전환, 성장영역의 확장' 목표가 260,000원 - 상상인증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5R0NnN3NKM3ZXSGQ5THg1X2VYTVBBLWdyRDNGSXdqbVpDX0txaGljR05nY3YwdEI5akxRYnk5bHc5UzBBUkR1ZUlUT0l0YjFEVDRDbHlLeXE0cm5V?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-11-27T08:31:00+09:00",
+   "stocks": [
+    {
+     "name": "포스코퓨처엠",
+     "code": "003670"
+    },
+    {
+     "name": "상상인증권",
+     "code": "001290"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "낸드 업황 우려에 반토막 난 파두…대규모 수주에 반등 시도할까",

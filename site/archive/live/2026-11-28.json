@@ -1,6 +1,6 @@
 {
  "label": "11월 28일(토) 국내 종목 뉴스",
- "updatedAt": "2026-11-29T00:53:16.637816+09:00",
+ "updatedAt": "2026-11-29T07:17:33.867358+09:00",
  "items": [
   {
    "title": "안랩 주가 바닥일 때 41억 베팅한 안철수…5개월 만에 136억",
@@ -25,6 +25,24 @@
     {
      "name": "삼성전자",
      "code": "005930"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 주가 경고…4만원대 폭락 시나리오의 전제는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XenBCNXdYNFdmeENqQWtNSTZ4NVVVN3RaZ0FrS1lxV3NZWWF4QUJYeUdJRC1LVW5rYWt4bEdvOUNGdVlzQWhHQXROYlh2bHR0TXZ6TnZMVm5UYldFVWVHZUxPNXUzZDlXSUhvRzI3XzIxUQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-11-28T22:26:53+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
     }
    ],
    "thin": true,
@@ -183,6 +201,34 @@
     {
      "name": "삼성SDI",
      "code": "006400"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "11월 4주차 두산에너빌리티 주가 급등 마감",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE90ZXVVdGl5YlZZSGl0N2hOc1Z4RVg1S3NoSDBqMlIxcUt1WXRpbF9SVDdGNENkY0FDdGR4ajZZbzJHaTlCTi1iODdQRHhPYW1Sekp1ZEpxcDBaaG9Wd2IzXzhhZkdEVVRid3pjc0dCTTdZQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-11-28T11:30:25+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "NHN 주가 15.9% 폭등...보름 새 무슨 일이?",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hdVd2eXdKeWZhdWNoNzJXaWR4Y1dpTFdDZVVJRU9wUi1jRnhFbjdCMlZtNlJWNm1qT1RiUjZ2cXYtYkdaR2lQTms3MlUwSXUtSFE?oc=5",
+   "source": "디시인사이드",
+   "time": "2026-11-28T11:03:49+09:00",
+   "stocks": [
+    {
+     "name": "NHN",
+     "code": "181710"
     }
    ],
    "thin": true,
