@@ -29,6 +29,12 @@
    "newsCount": 8,
    "articles": [
     {
+     "title": "[특징주] 코스모로보틱스·제닉스로보틱스 상한가…휴머노이드 수요 확대 기대에 로봇주 급등",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoZUtFZmVNZ2UyYkNUcUJQaThHVzhMc0xBWlVFY2Q2dnIxZkJoaW5pNDJyRUl4MDdPQ19JU2x2cGJyclN0dlE1Z2JwS3R6ajM1bkJTMU5EMmpGMVpLZmpWOWdtanc3V25TQlE?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-11-27T21:25:13+09:00"
+    },
+    {
      "title": "[오늘의 특징주] 제닉스로보틱스·코스모로보틱스 상한가…로봇 표준화 기대",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3b1I5Rmt3M1lkaXV2N0tDdE8xbjhlUGxZWkdxeTNtM09LMXVOWG9mNUZac3YxOVdMODlMNExTSzNiRm5mS1djTklUN2NsSlJEb3piMHdqRDBHRnUxVk5QemUwcWQ?oc=5",
      "source": "https://www.ppss.kr/",
@@ -39,12 +45,6 @@
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tMWFKU1phMmsxaURZcVg3cXNsMmU3T0F4Uk0xbjZPaUtOTnVKcGR5ZGljTkZKY1haem9hSjBRR1oySnhaZ1ZEaGVMUjVPOE9aU2tLTE95UjZKTjhlalgwRFVRbGF6Rl9LaWJnTDh30gFyQVVfeXFMUEJIRm9SUkJYWHQybmtCdUJnalN0Z29Da3JIaFUwUklXcjlFN0tUU1lRMTBBZUpxTzJ2b0pGXzRhUHhncUdGdDF1b04waF9neENubUtQWXVYRlYtaUlRZnFmLVBXZHZFNm9aWXFoM1VXUXp3?oc=5",
      "source": "잡포스트",
      "time": "2026-11-27T15:48:48+09:00"
-    },
-    {
-     "title": "[마감분석] 제닉스로보틱스, 상한가인 8,020원 마감 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VbkxmZG5uOU90QlkzOUtwdEFucndFb05Wc01NN2JxRTRIMTlsbEZaYXU3UzFFVUs1QWdtY0U4NkdvVUxEVm1GdWpEOA?oc=5",
-     "source": "재경일보",
-     "time": "2026-11-27T15:47:20+09:00"
     },
     {
      "title": "AI 로봇 학습데이터 KS안 예고…제닉스로보틱스 장중 상한가",
@@ -60,7 +60,7 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 6,
+   "newsCount": 5,
    "articles": [
     {
      "title": "[숏폼] 큐리언트, 706억 유상증자 초과청약에 상한가",
@@ -94,8 +94,14 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 4,
+   "newsCount": 5,
    "articles": [
+    {
+     "title": "[특징주] 코스모로보틱스·제닉스로보틱스 상한가…휴머노이드 수요 확대 기대에 로봇주 급등",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoZUtFZmVNZ2UyYkNUcUJQaThHVzhMc0xBWlVFY2Q2dnIxZkJoaW5pNDJyRUl4MDdPQ19JU2x2cGJyclN0dlE1Z2JwS3R6ajM1bkJTMU5EMmpGMVpLZmpWOWdtanc3V25TQlE?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-11-27T21:25:13+09:00"
+    },
     {
      "title": "[오늘의 특징주] 제닉스로보틱스·코스모로보틱스 상한가…로봇 표준화 기대",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3b1I5Rmt3M1lkaXV2N0tDdE8xbjhlUGxZWkdxeTNtM09LMXVOWG9mNUZac3YxOVdMODlMNExTSzNiRm5mS1djTklUN2NsSlJEb3piMHdqRDBHRnUxVk5QemUwcWQ?oc=5",
@@ -104,7 +110,7 @@
     },
     {
      "title": "[특징주] 코스모로보틱스, 휴머노이드 시장 성장 기대에 29%대 급등",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NM1VobzBCX3N5U2YwMk40cWpCaFF4Q2I2RFdVeVFkc1cwNUpjNDIzSDZDcXBtejdSTWFzcFREQm14aUYzTGl3UGRndGZodFhxTnJFZkdqaw?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95eG1wMlItME9wTmI3eWZZaW1OQThvaGhhc0ZnSUwwYUM1V1o3Q1J4eG82VUh0SU93c3R2S2NLNDRVZl9tbG9wOVF6ZnRxanNKTlFWdDJTZXc5QQ?oc=5",
      "source": "브릿지경제",
      "time": "2026-11-27T09:50:00+09:00"
     },
@@ -113,72 +119,6 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3VTJsQmFWTnlTTUQ3Y0JmWk1OMkNSLVJtQnlBZVZwVFFxeHltN19vQ0ZvLTZYZFd0M0FtdERZcjZ3OWdRb205LWlhbWlTZDhQek9YRnU5TzZnbDM5UHg4MFpjT3p1dFF0OGc?oc=5",
      "source": "금강일보",
      "time": "2026-11-27T09:48:32+09:00"
-    },
-    {
-     "title": "코스닥 4%대 상승...보안·로봇주 강세에 안랩 14%↑·코스모로보틱스 상한가",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6N0hPODZPQV9INWV1bWFVT21OMU54SnJnZ01GMlRWcmtqSGxXb2dfczd3Tlh3NFVzcUR4cGNvR0d5U3NseDZQVGtzVGJZUUFoTng3eWhRbEFobHRmU0VEVmVGSmVmVmJZd1E?oc=5",
-     "source": "월요신문",
-     "time": "2026-11-27T10:17:40+09:00"
-    }
-   ]
-  },
-  {
-   "name": "라온시큐어",
-   "sub": "코스닥 · 042510",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 2,
-   "articles": [
-    {
-     "title": "[특징주] 라온시큐어, 장중 18%대 급등하며 1만8000원선 돌파 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5VTUtCeHFmbTR3OG1wN3NROFQ3YWtNU3BtZFotRVVfTW1CQ2pPWTBVUmExMFM1dzg3ck9hSlpNMTVaY1lQc1FFbkFVVQ?oc=5",
-     "source": "재경일보",
-     "time": "2026-11-27T10:23:56+09:00"
-    },
-    {
-     "title": "라온시큐어 주가, 상한가... 왜?",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaTJqZkdwNExGcTR2SG1ySzFRZUIxcjQyOXhQMXkwRUJJb3RGTHI2bTBsSGlRamxodkRseENRbkJseng2RVl1WDllRk5faGFUUTIyNVJSbEtJaE1hSjA4Z256WG4taXA3M3c?oc=5",
-     "source": "금강일보",
-     "time": "2026-11-27T09:25:47+09:00"
-    }
-   ]
-  },
-  {
-   "name": "클로봇",
-   "sub": "코스닥 · 466100",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 2,
-   "articles": [
-    {
-     "title": "[마감분석] 클로봇, 29.87% 상승 마감하며 상한가 기록 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CVzc1NDYwZktWOEIwMEFVT0xXekltNDV0UHo1TXlSaG5YTEdTZ2YyekJlVnk2MFlUNFFaWkxacTlzUkJSX2lLOHdoVQ?oc=5",
-     "source": "재경일보",
-     "time": "2026-11-27T15:48:03+09:00"
-    },
-    {
-     "title": "[속보] 클로봇 주가 상한가 도달…코스닥 7%대 급등 속 '불기둥'",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55SVJwRldfeVZVZmZ0T1dnV1FpZzVCbUZnZ1B3RGVmeTV4c0dpX094eDdpZ25JQU1wRVN4UHVDc0k0bGg5STM3eU9tRk1UTFlGN1VOVEZOYzBsLTVMSDl4Ty1Ba3hlV0hD?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-11-27T14:30:40+09:00"
-    }
-   ]
-  },
-  {
-   "name": "에스피시스템스",
-   "sub": "코스닥 · 317830",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "\"반도체 공장에 로봇 더 들어온다\"…제닉스·에스피시스템스 상한가 [주가동향]",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tenlPZ0dSTVFTd1QwUjRJdUhYUGRNVzh3aFpDTGZ5bnUxdk9uYXBudmtlcU9GejkycXNWWC1ZV2VIY3ZJa2FQLW5mQm9VWXhrSTRzZ0ZJdlV1d3VzMWdJ?oc=5",
-     "source": "조세일보",
-     "time": "2026-11-27T09:55:00+09:00"
     }
    ]
   },
@@ -195,6 +135,22 @@
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMNzBIaEtQM1RyNDA2WmFMUVRlYmpMMWRPX1NxejhBa1lhSENzTnFMQ2phS0oyS283NVdjejVPbWxnSXJNOFpTN2RYQ1JCazdxOXlOYnNHeWRNdw?oc=5",
      "source": "파이낸셜뉴스",
      "time": "2026-11-27T09:29:31+09:00"
+    }
+   ]
+  },
+  {
+   "name": "에스피시스템스",
+   "sub": "코스닥 · 317830",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "\"반도체 공장에 로봇 더 들어온다\"…제닉스·에스피시스템스 상한가 [주가동향]",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tenlPZ0dSTVFTd1QwUjRJdUhYUGRNVzh3aFpDTGZ5bnUxdk9uYXBudmtlcU9GejkycXNWWC1ZV2VIY3ZJa2FQLW5mQm9VWXhrSTRzZ0ZJdlV1d3VzMWdJ?oc=5",
+     "source": "조세일보",
+     "time": "2026-11-27T09:55:00+09:00"
     }
    ]
   },
@@ -231,18 +187,18 @@
    ]
   },
   {
-   "name": "더코디",
-   "sub": "코스닥 · 224060",
+   "name": "라온시큐어",
+   "sub": "코스닥 · 042510",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
    "newsCount": 1,
    "articles": [
     {
-     "title": "더코디 종가 1431원…장중 1000원대에서 상한가까지",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKUUFFa09LMlBEd1ozSzhVdDhSRXpvV3lPc0VicVQ5Q2VCcUM0ZDVOY0ZwYWRZWUZjalR2MnNkY1ZhOTNCS3RnQ0pWQ2w2ZkxselljeE1nLWZjOXZvcG8wckNuQjRIVlNGQzBkT1BB0gFyQVVfeXFMTWV1LTlGbW1VdC1xUGsxbjBqcG1Tb0dQWWY5WXhfZzB4RnZ3SlJMRlkyOWtwdUpubTIwdDdEbW5mQVFoSGpVTHRSVXVUWm5DaWF1TGNTRTRsWVQ5Sml4d281WHUtRWdlYmkwSlZBcTk4R3ZR?oc=5",
-     "source": "잡포스트",
-     "time": "2026-11-27T15:49:45+09:00"
+     "title": "라온시큐어 주가, 상한가... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzaTJqZkdwNExGcTR2SG1ySzFRZUIxcjQyOXhQMXkwRUJJb3RGTHI2bTBsSGlRamxodkRseENRbkJseng2RVl1WDllRk5faGFUUTIyNVJSbEtJaE1hSjA4Z256WG4taXA3M3c?oc=5",
+     "source": "금강일보",
+     "time": "2026-11-27T09:25:47+09:00"
     }
    ]
   },
@@ -295,24 +251,18 @@
    ]
   },
   {
-   "name": "지씨지놈",
-   "sub": "코스닥 · 340450",
-   "pct": 27.0,
+   "name": "클로봇",
+   "sub": "코스닥 · 466100",
+   "pct": 29.87,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 1,
    "articles": [
     {
-     "title": "[마감분석] 지씨지놈, 25.99% 급등하며 1만 원대 회복 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56TTE2X2ZvVnlOYk5ScFFIWlI0c01zMXg1blItdHNEYS05SThIOEZPcndSbmc2Q2RQX2JVM2ZsV1owMWxUTWRub2NxNA?oc=5",
+     "title": "[마감분석] 클로봇, 29.87% 상승 마감하며 상한가 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CVzc1NDYwZktWOEIwMEFVT0xXekltNDV0UHo1TXlSaG5YTEdTZ2YyekJlVnk2MFlUNFFaWkxacTlzUkJSX2lLOHdoVQ?oc=5",
      "source": "재경일보",
-     "time": "2026-11-27T15:48:31+09:00"
-    },
-    {
-     "title": "[특징주] 지씨지놈, 유전자 치료제·분석 테마 강세에 27%대 급등",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kUHNoZjZqeUt2RnRydWJjTkRSVGx4NWhLN1prQl8tNEpwS1AzekwzcHhTTGFmTXktUEhVRk9vYkxNTnhma1dhZmxjMG1FUGctOWp3OEVWbnctRTRPUTJrLTJXeXJBMnFfU2Z0dw?oc=5",
-     "source": "와이드경제",
-     "time": "2026-11-27T11:05:38+09:00"
+     "time": "2026-11-27T15:48:03+09:00"
     }
    ]
   },
@@ -355,5 +305,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-29T01:20:15.066674+09:00"
+ "updatedAt": "2026-11-30T04:12:40.676970+09:00"
 }
