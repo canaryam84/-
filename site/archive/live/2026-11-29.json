@@ -1,0 +1,350 @@
+{
+ "label": "11월 29일(일) 국내 종목 뉴스",
+ "updatedAt": "2026-11-30T00:55:56.297608+09:00",
+ "items": [
+  {
+   "title": "두산 박정원家 선산개발회사 '원상', 주가급락에 지주사 주식담보 3배로 |",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMc1c3OWRCdXh6TVJacmx0RDVXeXhtajBwanMxSXhKRURjZ3I5d0EzNFFTeGxkYXgyQ3VWN2E3Y29nU1dETDlJcl9TLWpwbkR4NnNIUlZCd2VFNWFRNEV6ckNFTHJia2FWdXdkX2ZxTXhxX3c?oc=5",
+   "source": "더 이코노미",
+   "time": "2026-11-29T21:57:31+09:00",
+   "stocks": [
+    {
+     "name": "두산",
+     "code": "000150"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "InvestingPro 고평가 신호 이후 레메디 주가 49% 급락 By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0NUdFZmt3cHpBeUh2SzNQRkE2d3ZOM3B6NktzNVJEekNOWTE5SU9tSFN0dnhPZUQ3ZEFlSHpoM0ptbWN5MGxBdV91WWhDZzN5eGp0T2hWZ1l6UzBHZkF3TlJmTDdmdHRCazZuSVNHSzZaYnVuQ1E?oc=5",
+   "source": "Investing.com 한국어",
+   "time": "2026-11-29T20:46:00+09:00",
+   "stocks": [
+    {
+     "name": "레메디",
+     "code": "387690"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "주가 급락·줄소송 리스크에 속도조절…상폐 대상 4분의 1로 줄어들 듯",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wcTN0Rm1GWXBnVldoXzZPbXc1V01ObTI4ZnJTUE9RdDdYUVY0eGl5eDZxaHZfUnpZR0xGUDEtUWhwLTJDcEVqa0cxSFBpS09nUFHSAVNBVV95cUxPUmVRTzJpRTBRSFpjTEU1bmpjZkNBVnFkN2xNZGdvbXhEVWZiNk8yb2lSWnFRYmRxcnFSRW9PM0daZGxHNU5WTjE0dkxySmR3SFhLTQ?oc=5",
+   "source": "서울경제",
+   "time": "2026-11-29T17:59:23+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "30%나 떨어졌는데, 외국인들 몰려와 ‘줍줍’…케이뱅크 MSCI 편입, 반등할까",
+   "link": "https://www.mk.co.kr/news/stock/12221087",
+   "source": "매일경제",
+   "time": "2026-11-29T17:11:30+09:00",
+   "stocks": [
+    {
+     "name": "케이뱅크",
+     "code": "279570"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "HMM 매각 원점으로…‘인수 무산’ 하림 주가 16% 급락",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91MndQLW8xQXVoT25OeTZ4TnNSQlFvRl9FbjB5VC1WbUI3Y0xpUmo0aDhQU1ZmQ29TOUt0MjdsN3BnYW9qOE9DTVU5WV8tbHRVS0RTRw?oc=5",
+   "source": "JTBC",
+   "time": "2026-11-29T15:11:38+09:00",
+   "stocks": [
+    {
+     "name": "HMM",
+     "code": "011200"
+    },
+    {
+     "name": "하림",
+     "code": "136480"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "SK하이닉스 급락에 낙인…금감원, ELS 10.8조 점검",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMdzZpb1IzSHlzVkFmVngwV01DQ1NNRmNrWkFrUVZqYmpFNFFYSjZrSEVwQ0xyT3BPU2l6aDFEdDhyb0c4SUFvcVlqcFhSN3FUWXhpTWZMdGFBOXRHZ3JHbVRFd1VwUzQ?oc=5",
+   "source": "자본시장뉴스",
+   "time": "2026-11-29T14:30:00+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "항공사는 날고 빙그레는 녹았다…엇갈린 4분기 실적 전망치",
+   "link": "https://www.hankyung.com/article/202611296950i",
+   "source": "한국경제",
+   "time": "2026-11-29T14:13:52+09:00",
+   "stocks": [
+    {
+     "name": "빙그레",
+     "code": "005180"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "삼천당제약, '황제주' 탈락…개발비 205% 급증·매출 공백 '이중고'",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lOWw2RlJKZG13c3M5NEFOSEt5RTZoeUJ1UDZzQ25wS3A2d09hVEd0UTZlX21QclBqWGJyOGtRM1FzSUZmVnZ1WkVLQkJRMTQwQ2Q0TEZB?oc=5",
+   "source": "바이오북미디어",
+   "time": "2026-11-29T13:34:00+09:00",
+   "stocks": [
+    {
+     "name": "삼천당제약",
+     "code": "000250"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "바이낸스, SK하이닉스 주식 토큰 배당금 재투자 지원",
+   "link": "https://www.blockmedia.co.kr/archives/1171873?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "time": "2026-11-29T12:30:08+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[르포]로봇·AI·태양광, 유유제약의 혁신…박노용 대표 “원가율 50%로 줄여”",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01548166645650640",
+   "source": "이데일리",
+   "time": "2026-11-29T12:01:02+09:00",
+   "stocks": [
+    {
+     "name": "유유제약",
+     "code": "000220"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "국민성장펀드, 현대차그룹 새만금 사업에 2.2조…대한항공·두산에도 자금 공급",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01600646645650640",
+   "source": "이데일리",
+   "time": "2026-11-29T12:00:09+09:00",
+   "stocks": [
+    {
+     "name": "대한항공",
+     "code": "003490"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[게시판] 올해 정부혁신 대상에 인천시교육청 '학생성공버스'",
+   "link": "https://www.yna.co.kr/view/AKR20261129021200530",
+   "source": "연합뉴스",
+   "time": "2026-11-29T12:00:02+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[게시판] 행안부, '재난 피해자 보험청구 혁신' 성과로 적극행정 대상",
+   "link": "https://www.yna.co.kr/view/AKR20261129021700530",
+   "source": "연합뉴스",
+   "time": "2026-11-29T12:00:02+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "수입 고등어 한 손 1만 원 넘어⋯이마트, 칠레산 들이고 국산 30% 할인",
+   "link": "https://www.etoday.co.kr/news/view/2654299",
+   "source": "이투데이",
+   "time": "2026-11-29T11:33:00+09:00",
+   "stocks": [
+    {
+     "name": "이마트",
+     "code": "139480"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "유캐스트 상장·엔키화이트햇 일반청약[증시캘린더]",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01230006645650640",
+   "source": "이데일리",
+   "time": "2026-11-29T09:00:04+09:00",
+   "stocks": [
+    {
+     "name": "유캐스트",
+     "code": "0175C0"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "채용형 인턴 '계약 종료' 구두 통보한 강원랜드…부당해고 판결",
+   "link": "https://www.yna.co.kr/view/AKR20261127164700004",
+   "source": "연합뉴스",
+   "time": "2026-11-29T09:00:03+09:00",
+   "stocks": [
+    {
+     "name": "강원랜드",
+     "code": "035250"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[바이오맥짚기]에이비엘바이오는 '기술료', 지씨지놈은 '美 상용화'로 급등",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQXQtT2hTTG1xTHg2eGx3R1VRU2JlLXNGOUs3SUY1dk0ycXJfUWFmT2VFbHlYUHhQNlhSM2lVMWxVdGFjYXh2Wm9QbU9BdHdFZXFrTGNTS2hlbWk1R2otQVRBblBSZWllVDYybGxFYWlVd0RMdTgtV0dNcjhUX2MwbA?oc=5",
+   "source": "이데일리",
+   "time": "2026-11-29T08:21:01+09:00",
+   "stocks": [
+    {
+     "name": "에이비엘바이오",
+     "code": "298380"
+    },
+    {
+     "name": "지씨지놈",
+     "code": "340450"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "하반기 증시 급락에 황제주 4개로 줄어…SK하이닉스도 위태",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NTHk1ZVlfMkM3MThDUTM0b29SSm5TdFA2QzBJaEtxeHhMd1djTWdvVmtab2cwakFYOGZGTkI5SnRQajNFRXdId1FyVEtaOFlmbEttMnNhcnFPWEpLNDRHOTQ2NnU?oc=5",
+   "source": "서울경제TV",
+   "time": "2026-11-29T08:20:08+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "삼성SDI 주가 8%대 급등, 45만원선 탈환…새주 향방은?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJMVVQbmhCejdTdVJLbnIxUU81ZGJtaHZVYVhCUkwwdTBOMXJGMVdpV2Z2RWQya1ZBU1JMcHNlVWV4bkdlemU3YUVaaTFUNUdDMnFlQWtKQXoyWjk4cWwzb3Z3akJLZWxx?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-11-29T08:20:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성SDI",
+     "code": "006400"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "\"코스피 구원투수 될까\"…10조원대 증안펀드 가동 채비",
+   "link": "https://www.hankyung.com/article/2026112964327",
+   "source": "한국경제",
+   "time": "2026-11-29T07:35:41+09:00",
+   "stocks": [
+    {
+     "name": "채비",
+     "code": "0011T0"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "HLB 주가 9%대 급등 3만원선 회복…주말 이후 향방은?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Na1psZG02ampoazhBUEd6SXJIcm1oa1k3R3JPWDF0UjlyTE1hbWFCbXNqdFo5M3gtcnp6UlJycmNIM1dZenBjOWlxNzR2RnIyR0RkUFFMUWZwZTVBdktMVzgtUURUMnkw?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-11-29T07:15:00+09:00",
+   "stocks": [
+    {
+     "name": "HLB",
+     "code": "028300"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "과세 대상 1주택자 53%↑…세액은 두 배 넘어 '역대 최대'[날아든 종부세①]",
+   "link": "https://www.newsis.com/view/NISX20261127_0003886668",
+   "source": "뉴시스",
+   "time": "2026-11-29T07:00:00+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
+   "link": "https://www.yna.co.kr/view/AKR20261128040600002",
+   "source": "연합뉴스",
+   "time": "2026-11-29T05:34:01+09:00",
+   "stocks": [
+    {
+     "name": "채비",
+     "code": "0011T0"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "삼성전자·하이닉스 급락에도 매수 기회?…지금 주목할 투자 신호",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lVmNRU3BiY3JhVmZuSmFmbW1GYk92N0J5N1Y5Qk03Rld5N0xBaUZEY3pqUVp6RUxyOGF5S1EtdFZVRzJ6TzhQUElsb01aNGNMSDR0OXpEWUJxSGdYS1ZWQdIBeEFVX3lxTE9UR2VCZE1BSXJDTFpXZkMtRHFWYkFGdm5BVkJzcjJjOFh6bGxyeV9mMGZqNkpnWkNHNkFySjZSMGdTbHZ6SkMtVGhhUF80ZXNLVTY2Mjc4OXl5OWJfbUFXZzQzYVRYU2JkOTRJWnZqUjB6YjB3eWFUWQ?oc=5",
+   "source": "뉴시스",
+   "time": "2026-11-29T00:10:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  }
+ ]
+}
