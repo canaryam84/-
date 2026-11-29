@@ -1,6 +1,6 @@
 {
  "label": "11월 29일(일) 국내 종목 뉴스",
- "updatedAt": "2026-11-30T00:55:56.297608+09:00",
+ "updatedAt": "2026-11-30T07:23:16.926017+09:00",
  "items": [
   {
    "title": "두산 박정원家 선산개발회사 '원상', 주가급락에 지주사 주식담보 3배로 |",
@@ -317,6 +317,24 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "[제약공시 책갈피] 11월 4주차 - 한미사이언스·동국제약 外",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrUDFyZlQzLW9QWHhGSGt3OXZFdFdFckMtOEZxNEZ5ZDlpMmQtd09BQThYNGNCMVZRMHBaQUg4LXIzMFh0V0RkRmN0WDNIS21sUmdzZWRZbFhlZWJzYTZsalo5VWFGRU1nclpr?oc=5",
+   "source": "메디파나뉴스",
+   "time": "2026-11-29T06:00:00+09:00",
+   "stocks": [
+    {
+     "name": "한미사이언스",
+     "code": "008930"
+    },
+    {
+     "name": "동국제약",
+     "code": "086450"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "10조원대 증안펀드 가동 채비…공매도 금지엔 당국 난색",
