@@ -1,6 +1,6 @@
 {
  "label": "11월 27일(금) 국내 종목 뉴스",
- "updatedAt": "2026-11-29T07:17:33.867358+09:00",
+ "updatedAt": "2026-11-29T12:07:36.569163+09:00",
  "items": [
   {
    "title": "SK하이닉스, 자사주 하루 매수 주문량 2배로…주가 하락에 대응",
@@ -1036,6 +1036,78 @@
     }
    ],
    "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[리포트 브리핑]에이피알, '두 번째 영웅이 되어줘' 목표가 500,000원 - 다올투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0weGZxZXNKQVVNTVFwQTBoUTU5dW93V1dBTFpiUjAtSW5xWWQtX0hob2IwblJmaGxQOC1XREwwNlQ3Q2pQZXdYdkVCM1VpdlVsQ1hCN2t1bGNwQ2NC?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-11-27T13:40:00+09:00",
+   "stocks": [
+    {
+     "name": "에이피알",
+     "code": "278470"
+    },
+    {
+     "name": "다올투자증권",
+     "code": "030210"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[리포트 브리핑]LG씨엔에스, '견조한 본업 성장과 AI DC 확장' 목표가 90,000원 - 다올투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KbjlyblpvMmh3R0Q3SnZKVk1UZU95RndBTzNBQTR2cG1vU3pocGNqWURjblRRVXdHZjBvTE9mNlhVMHBjWGpaZGNWMGRhUzhIc2NSd2cxQU5xSF9S?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-11-27T13:40:00+09:00",
+   "stocks": [
+    {
+     "name": "LG씨엔에스",
+     "code": "064400"
+    },
+    {
+     "name": "다올투자증권",
+     "code": "030210"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[리포트 브리핑]심텍, '영구 CB·BW 3,000억원 발행 관련 Comment' 목표가 170,000원 - 다올투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oOVhFTzc4bnRoaXE1bDB6RGJrRzE2WTBYN2xZbVY0Qk52eEQtTndCZVhrdXdOd3JVTngtbXZwMkJQS0VWeV9EdDNtSFRIbmpxcjIxeEwtcVExLVYz?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-11-27T13:40:00+09:00",
+   "stocks": [
+    {
+     "name": "심텍",
+     "code": "222800"
+    },
+    {
+     "name": "다올투자증권",
+     "code": "030210"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[리포트 브리핑]삼성에스디에스, '본업 성장에 AI DC 매출 한 스푼' 목표가 270,000원 - 다올투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wUF84a3NvODI4eDBOdldZcDFIVFRyOWNlUGlOU2tnU3ljeU9BQTR2MzdXSDZGRy1KVFQ3QnhEV3NQMndmcENjVUlpX2dhaGdoSGI4Q3pOU1FQeFZP?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-11-27T13:40:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성에스디에스",
+     "code": "018260"
+    },
+    {
+     "name": "다올투자증권",
+     "code": "030210"
+    }
+   ],
+   "thin": false,
    "dir": "none"
   },
   {
