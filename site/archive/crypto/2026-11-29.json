@@ -1,0 +1,59 @@
+{
+ "label": "11월 29일(일) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 5.82,
+   "text": "+5.82%",
+   "exact": true,
+   "source": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ObHBFVHRKNjYwMGdvem54Yjc3M2Myam56NjI5SklaNjlsZlkzY3RKSWxONmxTZE93ZEhqX1BXUjc5a2RfNWdJWTdTSzZaRjZhWXBQb1R4RkQ5dk1lclNsbUE5QnEtWVJSZ09xVE1Pa1FGLThh?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "엔비디아",
+   "sub": "NVDA",
+   "pct": 30.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[서학개미 레이더] 엔비디아(NVDA) 30% 급등…젠슨 황, 12월 1일 의회 면담",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QelpZa2xxamU4R3JUQVRHUTVyNVlib25Idk5xdGlYMmR5MHNSZWhtYkFUWF94d3JvXy1zQ1NobzUyZEdZZHlvVVhn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-11-29T07:04:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "오원익스체인지",
+   "sub": "O",
+   "pct": 29.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "오원익스체인지(O) 29.00% 급등…업비트 원화마켓 88% 종목 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1nX1JncUV0c2hzdGZ5R1Judmh3d25EbTM1NmhHQjFnR1VkeTJwa19DdjV6OGtKUUtCV2Izb0JLMW9rTFBzRFJORGlB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-11-29T08:01:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엘프",
+   "sub": "ELF",
+   "pct": 25.71,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[업비트 TOP10] 엘프(ELF) 25.71% 급등 1위…상위 10개 중 3개 10%↑",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1uVUpESmhqZUFNeFJUSkZrNVFZaFZySTEtMFV4VkdRNHh4R281VWppdUlXZlhEZkVZV0hucTJ0RlM5VGJ5cW5nZVVR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-11-28T12:00:53+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-11-29T20:42:00.351553+09:00"
+}
