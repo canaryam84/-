@@ -1,6 +1,6 @@
 {
  "label": "11월 27일(금) 국내 종목 뉴스",
- "updatedAt": "2026-11-29T12:07:36.569163+09:00",
+ "updatedAt": "2026-11-29T12:38:00.817411+09:00",
  "items": [
   {
    "title": "SK하이닉스, 자사주 하루 매수 주문량 2배로…주가 하락에 대응",
@@ -165,6 +165,28 @@
    "dir": "down"
   },
   {
+   "title": "SK하이닉스·삼성전자 공매도 집중…레인보우로보틱스 급등에도 공매도 확대",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5zaDRybVNkY2U5d1ZqVEVQTXhCYVVQX0hhVFhoVVF4YlFRS3BJTmRYVGNMaXI0R1RldkFTMjhjMGwxd1lCenRDbzg4Y2RKdlNYM2oxV2FkdVdHenBIMnJlRWVuYmxTVnVDaDhQZFNzSERLZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-11-27T19:17:05+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    },
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[오늘의 특징주] 주성엔지니어링·앤로보틱스·라온시큐어",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JQzl0aXc2ZjNlaUhVWnBzYlU5ZXFPcHU3UnJjU3ktZVZMRUZvWEFEZ0J1ZDRVb1RYQkREYUZkWTBPWEcxOEl3ZnBxUy1UWlhyRTRtSElKV2p1Sy0wVF9uZWVpSS1EdG8?oc=5",
    "source": "빅터뉴스",
@@ -301,6 +323,24 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "한세예스24홀딩스(주), 한세엠케이 주식 1045만5564주 ↑…지분율 80.60%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxYkhxUzFsNk85VFJHNmJNVWUxLVNrWHZvd0hEVktPRFJ4ZGVaWFpVajdFa0pXSnFFT0NBTmRHOW5iMkRaSmRlVUdXRmRJV0FLZ2R3ZU1TSmxOYnlxODBaOGp6dGI5cU8tSllzZTZkbGtQVjg?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-27T17:04:41+09:00",
+   "stocks": [
+    {
+     "name": "한세예스24홀딩스",
+     "code": "016450"
+    },
+    {
+     "name": "한세엠케이",
+     "code": "069640"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "한화갤러리아, 종로 보령빌딩 인수 추진…250억 조건부 투자확약",
@@ -889,6 +929,28 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "GS건설·대우건설·DL이앤씨 등 건설주 '장중 급등'...이슈는?",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56enhCeTNhZzBFYjRPOVZvVkNTQVluVGQzQkZSeVVxT0ZuWGZVczd2bkc3ZUJjVkZwVno3dlI5NEZtZVNTRDF4WlVoZUhTR1BiNHRWTldPZGN3dGhBdlRuaHh0eDZqNDFna3YwaThlM1nSAXNBVV95cUxNWl9lSVlXT1ByS0h1V0JXcmFxMVhDeUFSQVRxS2wyTGNtVWpmaERvampyMWQxVzNFSU9nSk5tQjk1R1NWZGQtVWZES3BLWml6QWV6VW83eVZETUNNYzlzbTRDdGZjSjFTSi1fY3RiRlp3UUdj?oc=5",
+   "source": "초이스경제",
+   "time": "2026-11-27T14:16:47+09:00",
+   "stocks": [
+    {
+     "name": "GS건설",
+     "code": "006360"
+    },
+    {
+     "name": "대우건설",
+     "code": "047040"
+    },
+    {
+     "name": "DL이앤씨",
+     "code": "375500"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "[특징주] 백화점株 동반 약세…신세계·현대百 장중 8%↓",
