@@ -1,7 +1,25 @@
 {
  "label": "11월 27일(금) 국내 종목 뉴스",
- "updatedAt": "2026-11-29T12:38:00.817411+09:00",
+ "updatedAt": "2026-11-29T21:39:02.962580+09:00",
  "items": [
+  {
+   "title": "[특징주] 알테오젠·펩트론 급등…글로벌 제약사 협력 성과에 바이오주 강세",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tRTlkSUlHUmRacmZWYnVsOFVYTUt2ZlNqNERTdERjWmdBSW1RenRtWnFtdXZBMVRLaC1EWE5JaVVWTE5GSlJuMWI1RTBSNlRPY3lIR1lscTBzRWR5Tjh2Z1d0R2NIR2xHb3c?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-11-27T23:27:06+09:00",
+   "stocks": [
+    {
+     "name": "알테오젠",
+     "code": "196170"
+    },
+    {
+     "name": "펩트론",
+     "code": "087010"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
   {
    "title": "SK하이닉스, 자사주 하루 매수 주문량 2배로…주가 하락에 대응",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OeVVjS0ZJY09BbTU4QmVmZVU4ZFpZQlVzZ1NfOV9uWFNyM2VkVl83UG5TVms0REQtQmJ5T095T2wwM1JVNk9sa3NpZldtd3V2YzJiTnYtYVJZaUlKMHVQcVVYMGQwSHp6akE?oc=5",
