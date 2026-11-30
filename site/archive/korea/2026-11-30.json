@@ -1,0 +1,745 @@
+{
+ "label": "11월 30일(월) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": 6.21,
+   "text": "+6.21%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ObEM0dUY5akszUE1QOTI2TEw5Uk93Y3dESUktSF9pa1ZOekxfcTR6a2VVejZUYWJSQVVLWGZXZy13dDdWLWdqRl9hc0lYLTZjSW4tQVhCcU53MkxKU28tUi00YTZlWU0?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": 3.89,
+   "text": "+3.89%",
+   "exact": true,
+   "source": "파이낸셜뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JMDZ1Wk9mSWs3Q2F4Q2NHeGtmeU9MWW00bjJNV2NuU2J6bjFmQzVmT0NPUmwzV1podEdObXA5b21IOXFJSm0xcWxHXzZiM00zSWloeUVTbkZuZw?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "형지엘리트",
+   "sub": "코스피 · 093240",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 7,
+   "articles": [
+    {
+     "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테크, 엘디티 등 관련주 무더기 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aXA4TDFPbURwM1R1bnpSLVB5UzVsNjRpQmJRLUtDMVAtQUM4b1pLY1BpaXFNMzh3OXlSV2ZpSmNWVGNPMU5JY1dfYkZlMEkyT3NwSkhITzl0aGw0bzk1a0I1TGc0aHc1MGc?oc=5",
+     "source": "금강일보",
+     "time": "2026-11-30T19:40:00+09:00"
+    },
+    {
+     "title": "상폐 규정 완화에 … 형지엘리트·한성기업 상한가",
+     "link": "https://www.mk.co.kr/news/stock/12221965",
+     "source": "매일경제",
+     "time": "2026-11-30T17:40:06+09:00"
+    },
+    {
+     "title": "퇴출 위기 중소형주에 볕 드나…형지엘리트·인디에프 등 4개사 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xYm5WOHlrQTU5QkJndXk4bFItMUZlOWxmRk5ocjFiYWZPSnRscGZnQzVCM0E3U1BCRjVXV3d0eGJDVnVldDd4MlROOU1JSU0xZjFOYk9tb21DMnRfWGpYbGZmeFdFdw?oc=5",
+     "source": "제민일보",
+     "time": "2026-11-30T16:38:27+09:00"
+    },
+    {
+     "title": "형지엘리트, 1791원 상한가…7~9월 영업이익 44억원",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzVmZOanVPcUZHX0pqNW5jUWUyRjFFVGs0WHNpRDhvX2ZtcW5HdmZBblpHMk9BMm9FLU9SZGpPWXlHa3RBeVpWMVdlMmFyeDkwWXU2a1ZGNTBza3JRb1o2UUpmVUh4YXJuaHAzbXh30gFyQVVfeXFMTTRoYWdOQ2JESF9NR19maDhpaG5CVW5RZGlLekVlMTg1ZVE0Y0ZlTmdxczBuRldzek1FMl9sLXNEWTdsejBnT05Ka0FJUTd2b0pmYzdoYTRhamlla2t0V1R3b1hjcGlTc0w3eUlxQTBadHJn?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:49:08+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아이씨티케이",
+   "sub": "코스닥 · 456010",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 7,
+   "articles": [
+    {
+     "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종목]",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxR2ZRSjhycDVMVkxUUmlJbTRraVZ6TW5BSnRxNlh1RHdyUktYd3RYWjBNNmhZbXRCanNOMlBnZzBOdzlKdXRxVnd3RFF5bERsTHlKeGZlckt5ZVE?oc=5",
+     "source": "뉴스1",
+     "time": "2026-11-30T17:03:55+09:00"
+    },
+    {
+     "title": "아이씨티케이, 장 초반 상한가…2만3200원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tdjhpQk1qWFBwdi1VZUdjUWpYS0pabkhVRGZtWjhrVEZZUVh2VlJhUjRTMDlpZWV4YWRKRTZTZXk5by1fLU1WS010azdQTENXaWwwMEZnckhNTTI1T0lQVnZhNWM1Zw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-11-30T12:48:59+09:00"
+    },
+    {
+     "title": "아이씨티케이 주가 장중 상한가, EU 양자내성암호 의무화 추진에 보안주 강세",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vblZkazd0Qk9NUnZxajdLNnFJaGFjd280V0ViUWI2Q0tWdFhYU0NEUGJIQ1BKMUt5MmlWNVFIbVJyRlNHa0QwaWg5Mmg4V2wxRVAwQ3RZQVk0RmF5U3lyT1ZUdXN4MlZwbU40blc5b0JNVGc?oc=5",
+     "source": "비즈니스포스트",
+     "time": "2026-11-30T11:31:01+09:00"
+    },
+    {
+     "title": "[특징주] 양자암호·양자컴퓨팅 관련주 ‘불기둥’…아이씨티케이·파인텍·한국첨단소재 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbVM5YXpKLXc0WVl6M3Fvd0J6Q2tEcjQ3MkhqNElJMGQwSFR0UURlRHdiU01na2ZNUm9VVkUzVFU3TkFDRHRKOC1pY0ktZDd5VEhUUjR6eW5JeUFKbjZfcFFCWktSZE1M?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-11-30T09:35:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이노스페이스",
+   "sub": "코스닥 · 462350",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "세빛 시험비행 성공에 이노스페이스 장 초반 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SYlUtR1dRQmNWY1JPSUhMSDhKRVpXNEZsRjl4N3BLdDF2alZ3ZE5JMFFWdVRoMVY2SVdBTHl5SzR4ZVJrLVlQbzA3TDFpTnlHTUZsUVV3aHFOaUdyUGZ2aHVNWXZsQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-11-30T12:47:00+09:00"
+    },
+    {
+     "title": "[특징주] 이노스페이스, 준궤도 로켓 ‘세빛’ 시험비행 성공에 18%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04THNzTGtkeXJWc09GNWlfZUd0M1pSQ1JuNHpBSXIxOEkzWkQyeVZ4Y2RDSlo1dFdHcnVxVGRfQWRScHVZdURIeVpoRWk5LVhoZlU3dGhWeTJPdw?oc=5",
+     "source": "브릿지경제",
+     "time": "2026-11-30T09:38:00+09:00"
+    },
+    {
+     "title": "[특징주] 이노스페이스, 준궤도 로켓 세빗 시험비행…주가 19%↑",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EVkdaTXBCVHZmczZ4bHJKMnVfM0pRTW1zVE5vOENrWW1CVjg0TW5Gak5SRGZ5SUpSTHJyWEM2WEFZZmdsMy15dXVxT0g4R2kzNHh5N1hRbU1CTjdOYTFLUnpNTDF4c2UzTXfSAW5BVV95cUxOS3otQnJTOWR4Ui1vOUwza3BJYUhZdjdRSGdNdWlLa05nNkRlbE1admhBQWRSVzIyZERKcnFuU1p2bWNwLXowVnhGOU9vbUl2d2diV1kxN2hZeTE5QnM4RlRaWUllaDZ3bmxKb0FqZw?oc=5",
+     "source": "뉴스드림",
+     "time": "2026-11-30T09:32:19+09:00"
+    },
+    {
+     "title": "로켓 '세빛' 시험비행 성공 소식에…이노스페이스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTG91MGRwT2JsTXhjSGthSDBrQlF5SUtMbTVjcVU3Si1QTHFFVkJwU0JDcWo0VmFndFB2VGlmSURJUnNEcXNqRC1rNHdEeEQtRm0xOHc5ZGFRZw?oc=5",
+     "source": "한국경제",
+     "time": "2026-11-30T09:14:35+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국첨단소재",
+   "sub": "코스닥 · 062970",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "한국첨단소재 2420원 상한가…1~9월 매출 48% 증가",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rNW9yc0tTYjlfYnFrRDhDUEtGVWFLYWJfRUg0WFdkV19ORGFzdTV1VjJoeGpfalQ0NVZ2akxSVTFsUG55N0d6SHZwQU5YMkVHVFpFRU10Q1N6dmdBRE9YaS1CamlsQmlQVFVpQXF6R2NYd9IBckFVX3lxTE1rNW9yc0tTYjlfYnFrRDhDUEtGVWFLYWJfRUg0WFdkV19ORGFzdTV1VjJoeGpfalQ0NVZ2akxSVTFsUG55N0d6SHZwQU5YMkVHVFpFRU10Q1N6dmdBRE9YaS1CamlsQmlQVFVpQXF6R2NYdw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:55:13+09:00"
+    },
+    {
+     "title": "한국첨단소재 장중 상한가…2420원·거래량 356만주",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LeXZLWi1RTzdha2l4NUllV2tWS09GaFhISWNFZnBjc0JINVlyOENrVkpWdHpyVHo0Q2M1aWM5cTdkRGpmQ2VoMW5EZ0V5QmQ3Q2ZaRDRlcVlwMGdlM3NsQzVsUlNRQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-11-30T13:04:10+09:00"
+    },
+    {
+     "title": "[특징주] 한국첨단소재 주가, 상한가 도달... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14R0ducUJadWpvYlNKajduNG00SFVTeGdvZ2w0NnU4SXZJRl94VElYc05tTEl1bnZSeFVSSmtIUW1CeldzMDRBMWxwZ3VyUVRlRkk2MVg4LUhlSjNuRkZ2NC1vRTg2cWdnLUE?oc=5",
+     "source": "금강일보",
+     "time": "2026-11-30T09:54:43+09:00"
+    },
+    {
+     "title": "[특징주] 양자암호·양자컴퓨팅 관련주 ‘불기둥’…아이씨티케이·파인텍·한국첨단소재 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbVM5YXpKLXc0WVl6M3Fvd0J6Q2tEcjQ3MkhqNElJMGQwSFR0UURlRHdiU01na2ZNUm9VVkUzVFU3TkFDRHRKOC1pY0ktZDd5VEhUUjR6eW5JeUFKbjZfcFFCWktSZE1M?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-11-30T09:35:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "세림B&G",
+   "sub": "코스닥 · 340440",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테크, 엘디티 등 관련주 무더기 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aXA4TDFPbURwM1R1bnpSLVB5UzVsNjRpQmJRLUtDMVAtQUM4b1pLY1BpaXFNMzh3OXlSV2ZpSmNWVGNPMU5JY1dfYkZlMEkyT3NwSkhITzl0aGw0bzk1a0I1TGc0aHc1MGc?oc=5",
+     "source": "금강일보",
+     "time": "2026-11-30T19:40:00+09:00"
+    },
+    {
+     "title": "세림B&G 2340원 상한가…시총 미달 관리종목 기준 손질 예고",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBnTmpULVNSVkJBRUNiNDhBYy05Nk4tYUhtRDZZN1NIRFJSUEQwdDBsZURjS1lTeUU1VXJ4MjBxbVR6RDVQVk56TnZvSnNsOUtPT3dIYW1nM3R3NDBwVW50aXRDdFRBaFNUQmgyWFMzT1lvd9IBckFVX3lxTFBnTmpULVNSVkJBRUNiNDhBYy05Nk4tYUhtRDZZN1NIRFJSUEQwdDBsZURjS1lTeUU1VXJ4MjBxbVR6RDVQVk56TnZvSnNsOUtPT3dIYW1nM3R3NDBwVW50aXRDdFRBaFNUQmgyWFMzT1lvdw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:47:49+09:00"
+    },
+    {
+     "title": "[마켓줌인] “상폐 문턱 낮아진다”...세림B&G 등 관리종목 줄상한가",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54bWtfRUIxSHAxeEI2dExNRS1ObzFxV01wUlg2eW5KV1dvaDVoMkk1MVVoZ2w4RUdoNUw1ZnIxU2EzdjNVRHBqejFhUDRaNmhPVUVCLV9Dclo3cGZmdlRGT2ltd08zNDlhVnlwMmZRONIBb0FVX3lxTE54bWtfRUIxSHAxeEI2dExNRS1ObzFxV01wUlg2eW5KV1dvaDVoMkk1MVVoZ2w4RUdoNUw1ZnIxU2EzdjNVRHBqejFhUDRaNmhPVUVCLV9Dclo3cGZmdlRGT2ltd08zNDlhVnlwMmZROA?oc=5",
+     "source": "투데이신문",
+     "time": "2026-11-30T11:22:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한성기업",
+   "sub": "코스피 · 003680",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "상폐 규정 완화에 … 형지엘리트·한성기업 상한가",
+     "link": "https://www.mk.co.kr/news/stock/12221965",
+     "source": "매일경제",
+     "time": "2026-11-30T17:40:06+09:00"
+    },
+    {
+     "title": "상장폐지 규정 완화에…형지엘리트·한성기업 ‘상한가’",
+     "link": "https://www.mk.co.kr/news/stock/12221658",
+     "source": "매일경제",
+     "time": "2026-11-30T14:27:58+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엑스게이트",
+   "sub": "코스닥 · 356680",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "EU 양자내성암호 의무화 추진…아이씨티케이·엑스게이트 상한가[핫종목]",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxR2ZRSjhycDVMVkxUUmlJbTRraVZ6TW5BSnRxNlh1RHdyUktYd3RYWjBNNmhZbXRCanNOMlBnZzBOdzlKdXRxVnd3RFF5bERsTHlKeGZlckt5ZVE?oc=5",
+     "source": "뉴스1",
+     "time": "2026-11-30T17:03:55+09:00"
+    },
+    {
+     "title": "엑스게이트, 상한가 마감… 1만 8550원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44TVlNWFkyTlRveTJtNUx5TGdCMFNPQzJuZEZHeGhZNWc0T0RWd3hjYU85WkRZcDYxU0dSS0pTTFZ2M09WT3FLQ19Td0VTOUd1UmN3?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T16:26:01+09:00"
+    }
+   ]
+  },
+  {
+   "name": "썸에이지",
+   "sub": "코스닥 · 208640",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "썸에이지 2475원 상한가…유상증자·경영권 변경 계약 공시",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aSTVsNWs1b3NVLURSYWd6TzNrQzMtNlBka24xYW5pMjdwcEJRQWRoeGVhdXNNa2dWdk5Wc1hYbDdrajMza0lIb2hDQ0pVeVBHbE15X1pMYWl3YnN1VDY1YzlYWmNxc2V2V1hoN2hQdmJOZ9IBckFVX3lxTE9aSTVsNWs1b3NVLURSYWd6TzNrQzMtNlBka24xYW5pMjdwcEJRQWRoeGVhdXNNa2dWdk5Wc1hYbDdrajMza0lIb2hDQ0pVeVBHbE15X1pMYWl3YnN1VDY1YzlYWmNxc2V2V1hoN2hQdmJOZw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:53:39+09:00"
+    },
+    {
+     "title": "[업앤다운]게임주 하락…썸에이지 상한가·미투온↓",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YRmowNTh4SEFQQnF4X1BaamtnN2J0X1FZTEZJUDJqMnc3UjBGNkJKNU9wMkNQLTcwdVpqMnBNQmJmQmhKc185RmZwSXo3UWdQV1QxX2t0dF9OVVVQTk41RA?oc=5",
+     "source": "NSP통신",
+     "time": "2026-11-30T16:52:14+09:00"
+    }
+   ]
+  },
+  {
+   "name": "인디에프",
+   "sub": "코스피 · 014990",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "퇴출 위기 중소형주에 볕 드나…형지엘리트·인디에프 등 4개사 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xYm5WOHlrQTU5QkJndXk4bFItMUZlOWxmRk5ocjFiYWZPSnRscGZnQzVCM0E3U1BCRjVXV3d0eGJDVnVldDd4MlROOU1JSU0xZjFOYk9tb21DMnRfWGpYbGZmeFdFdw?oc=5",
+     "source": "제민일보",
+     "time": "2026-11-30T16:38:27+09:00"
+    },
+    {
+     "title": "인디에프 2760원 상한가…7~9월 매출 203억원",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FR2ZaM0RVeDNYQzl1YV9DMlNrQ19DUmJ2Wnd1YVRsLVZ0Vl9TRlBnX0NXdVF6T0NiMTY2aXdNTi15cXB5amF4Qm1yV3E4NG5DVkRYMmJFZE9lMHd0anA0aFNVeVVzbjlTWWZrSmVn0gFyQVVfeXFMUGdmRGoyVWtNMl9iOHVXOHp2XzRjUlN2dW1CVEh5SkNMYUVlQWk0S1h1YmZBY3pFQzJhMVFOTEtFYkVUQlU4QVg2RmZNTzRCY0FfeVMxekVaOHVxRExUblFVT093Y1BkTnpwcFh5WkZzTVNn?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:54:35+09:00"
+    }
+   ]
+  },
+  {
+   "name": "좋은사람들",
+   "sub": "코스닥 · 033340",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "좋은사람들, 30일 2055원 상한가 마감",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zTFVmLUNNTjFaVm1pc01JaTJSNEpka1ZLVENCTVp0S2pMQ0tCNnlheVdVMmdaZElXVWpKaFEzV3ZVeHdTM2VFSEtWNjQ5cEhVX0xiMnBKYm5JWTd5SmxNUkhfakdUZw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-01T02:15:41+09:00"
+    },
+    {
+     "title": "좋은사람들 2055원 상한가…1~9월 영업손실 56억원",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wNjdCMktjOENjV212MDF6SXRKRU5XOEJTMWxOWmdaSlNPVmh5WjA4Z0UzMlkyU3k5SDZHTm55eTVFeTZrcEtBN04wVGhIUHNHYl8yNnlNSjJOWkdhMkF4OThHcEdSY0dNOGh5ZUVnZVY2Z9IBckFVX3lxTE0wNjdCMktjOENjV212MDF6SXRKRU5XOEJTMWxOWmdaSlNPVmh5WjA4Z0UzMlkyU3k5SDZHTm55eTVFeTZrcEtBN04wVGhIUHNHYl8yNnlNSjJOWkdhMkF4OThHcEdSY0dNOGh5ZUVnZVY2Zw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:55:51+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파인텍",
+   "sub": "코스닥 · 131760",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "파인텍·뉴보텍·좋은사람들까지 상한가…동전주 투자심리 살아났다",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FWUM2Tl9ubVNQLUxHNFFveWZDZEN0VFBtcnU0a0ExYk15UE5KSEJfcnFSQ2NVZGtpd2VOQ00zRDFHa1pEYXdHNHpfc2FMV2I5RHhpbkZBNUVzUDBiTXdVNEN0cnl4djdrcGp0eDJheEJDRW51SElN0gF3QVVfeXFMTkVZQzZOX25tU1AtTEc0UW95ZkNkQ3RUUG1ydTRrQTFiTXlQTkpIQl9ycVJDY1Vka2l3ZU5DTTNEMUdrWkRhd0c0el9zYUxXYjlEeGluRkE1RXNQMGJNd1U0Q3RyeXh2N2twanR4MmF4QkNFbnVISU0?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-11-30T16:14:40+09:00"
+    },
+    {
+     "title": "[특징주] 양자암호·양자컴퓨팅 관련주 ‘불기둥’…아이씨티케이·파인텍·한국첨단소재 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0tbVM5YXpKLXc0WVl6M3Fvd0J6Q2tEcjQ3MkhqNElJMGQwSFR0UURlRHdiU01na2ZNUm9VVkUzVFU3TkFDRHRKOC1pY0ktZDd5VEhUUjR6eW5JeUFKbjZfcFFCWktSZE1M?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-11-30T09:35:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "뉴보텍",
+   "sub": "코스닥 · 060260",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "뉴보텍, 673원 상한가 마감",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YdXJzTFB5NWlpdWNwdDRFRllrbUxjSkxlN0RZckFJekszQWV0RXEzamswYy05d3VkLXNnYXNzSjkwczZIWUdNcWtnZHV3MVczNUFRYmtZcmJWc2NmM0tsanJYYjl2UQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-01T02:19:17+09:00"
+    },
+    {
+     "title": "파인텍·뉴보텍·좋은사람들까지 상한가…동전주 투자심리 살아났다",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FWUM2Tl9ubVNQLUxHNFFveWZDZEN0VFBtcnU0a0ExYk15UE5KSEJfcnFSQ2NVZGtpd2VOQ00zRDFHa1pEYXdHNHpfc2FMV2I5RHhpbkZBNUVzUDBiTXdVNEN0cnl4djdrcGp0eDJheEJDRW51SElN0gF3QVVfeXFMTkVZQzZOX25tU1AtTEc0UW95ZkNkQ3RUUG1ydTRrQTFiTXlQTkpIQl9ycVJDY1Vka2l3ZU5DTTNEMUdrWkRhd0c0el9zYUxXYjlEeGluRkE1RXNQMGJNd1U0Q3RyeXh2N2twanR4MmF4QkNFbnVISU0?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-11-30T16:14:40+09:00"
+    }
+   ]
+  },
+  {
+   "name": "에스앤더블류",
+   "sub": "코스닥 · 103230",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "에스앤더블류 상한가…9월까지 영업이익 9억3000만원",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42elZPc0k3cXVGaVlOSW45NExqTndYV0VtQ2toU01hR25INXlMd25kQzZ6MzJwUXdNWVIzbS00Wm1zZG5UZkUwNFNhVlh2MWtjNmcybmhocVBVSUN2Q1B4aHFrLU03SGVkY1Bocm5n0gFyQVVfeXFMTy15d290V0wzS1RGSW90cUt4SVhOYU1xTGhHTHN4bWdDS3lPNUhTQTFjMXZxUmQyWFdyN2RJWHdvbVk1WDQxbmJYbTh2UUhYWG1RVzFrQTlyOVBlTnZzQ0p4MW1YZWtlSHQ0cHNlLVUyY1p3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:51:29+09:00"
+    },
+    {
+     "title": "[특징주] 원자력발전소 해체 관련주 동반 강세…에스앤더블류 23%↑ 두산에너빌리티도 상승",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50VWl2ZXVmTjZWa3dPX1FXUXNhdnhqcFNQS2J2eVRiU2gzbEhDMFhvTnVuUXBIY0RuOTJqWDlSRkYtR3BaMUotbVhzWUFxaDc4bXFoM0tiRkJWZzJOZWk3Z2xfT2hLdHUx?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-11-30T09:11:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "국영지앤엠",
+   "sub": "코스닥 · 006050",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "국영지앤엠 상한가 직행…방산·전쟁 테마주에 수급 쏠린다",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WQ0VmQTJvUzRQWVFCLWxneklsZE9aME85Ty1lTlhlbHdrR1pQS1NYekI1ZWJGbktvUWRhelI0T3RKWHozMzFXc0I0OTlKVVVwa0t2U0dCZWw3U3R2U1dINVhjbklGUG9hQ3NYX2JlN3BsYXPSAXdBVV95cUxQWXNtMlNNYThlSTNaRE54MDdoSFpxR3ZUOGZnQ2RWQmhHTDVmN0tRWWM4MnFod3pMXzN6bjFWdjdteTN0VFU5eG1mYTZKS2w1VzRJY25wakZ6bVlWSnhEcVBBTl95cjlqNWtLOHZVNTZHdzRDS3g0VQ?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-11-30T17:27:57+09:00"
+    }
+   ]
+  },
+  {
+   "name": "예선테크",
+   "sub": "코스닥 · 250930",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테크, 엘디티 등 관련주 무더기 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aXA4TDFPbURwM1R1bnpSLVB5UzVsNjRpQmJRLUtDMVAtQUM4b1pLY1BpaXFNMzh3OXlSV2ZpSmNWVGNPMU5JY1dfYkZlMEkyT3NwSkhITzl0aGw0bzk1a0I1TGc0aHc1MGc?oc=5",
+     "source": "금강일보",
+     "time": "2026-11-30T19:40:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엘디티",
+   "sub": "코스닥 · 096870",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[주식마감] '상장폐지 요건 완화' 기대감에 형지엘리트, 세림B&G, 예선테크, 엘디티 등 관련주 무더기 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16aXA4TDFPbURwM1R1bnpSLVB5UzVsNjRpQmJRLUtDMVAtQUM4b1pLY1BpaXFNMzh3OXlSV2ZpSmNWVGNPMU5JY1dfYkZlMEkyT3NwSkhITzl0aGw0bzk1a0I1TGc0aHc1MGc?oc=5",
+     "source": "금강일보",
+     "time": "2026-11-30T19:40:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "영흥",
+   "sub": "코스피 · 012160",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": true,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[전날 애프터마켓] 영흥, 애프터마켓서 상한가…삼전·SK하닉 추가 상승",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iY09QVldQX1pQM3VCSlpsU3ZlTzk4bTVCYU8yOU80UFFub2cxOElLZE9wWW1YNkNvSXR4bHRBYkJFTnRuRWhTU1ZLZ1hWRmozNmpSNg?oc=5",
+     "source": "이투데이",
+     "time": "2026-11-30T08:02:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "인탑스",
+   "sub": "코스닥 · 049070",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "인탑스, 고가·저가 모두 상한가…1만8790원에 장 마쳐",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1vek1ScXliUTYyUTJnNng4X2k0cFJaUnhYOFUwaW5wYmphU0g3Qk0wUEdUQUFqNWdrcS1OdDV6bnY4aURQQVBjSEVUY2ZTdmpyN1dxSmNfcFRvMzNjRXZQZEFCTnhsQ0hvRTJsX25uenFFUdIBckFVX3lxTE1vek1ScXliUTYyUTJnNng4X2k0cFJaUnhYOFUwaW5wYmphU0g3Qk0wUEdUQUFqNWdrcS1OdDV6bnY4aURQQVBjSEVUY2ZTdmpyN1dxSmNfcFRvMzNjRXZQZEFCTnhsQ0hvRTJsX25uenFFUQ?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:52:27+09:00"
+    }
+   ]
+  },
+  {
+   "name": "SG글로벌",
+   "sub": "코스피 · 001380",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "SG글로벌 703원 상한가…자동차 시트부품 매출 비중 78%",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE42RGxYdFZQRk0zRDUwc3J4YVFxc1BZakZVd0FpWGRKaTJXeDQwamtqZzFsWFotRmdkQzBVczNlQlZfUFJjX2JGVUNjNzY5dFpSNmpsbW9Jbnh5LUl0dWxyR1RoMmhITEYxbEVfTDlqLWVhZ9IBckFVX3lxTE42RGxYdFZQRk0zRDUwc3J4YVFxc1BZakZVd0FpWGRKaTJXeDQwamtqZzFsWFotRmdkQzBVczNlQlZfUFJjX2JGVUNjNzY5dFpSNmpsbW9Jbnh5LUl0dWxyR1RoMmhITEYxbEVfTDlqLWVhZw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:52:07+09:00"
+    }
+   ]
+  },
+  {
+   "name": "휴럼",
+   "sub": "코스닥 · 353190",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "휴럼 1545원 상한가…운영자금 50억원 단기차입 결정",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zcTJFY2kyeS1SMlNCYzZSWmlKOE83OGpoeFdaOXFNTURrNXFOOWV5RHpsRjRueXJRYVNma3RId3B3d1NGTmM1Ym40REVmS1lEcWhTemlQMS1ZQWpSUUhiOXl2R0VSX1M3MVFQZmRSSkYyZ9IBckFVX3lxTE1zcTJFY2kyeS1SMlNCYzZSWmlKOE83OGpoeFdaOXFNTURrNXFOOWV5RHpsRjRueXJRYVNma3RId3B3d1NGTmM1Ym40REVmS1lEcWhTemlQMS1ZQWpSUUhiOXl2R0VSX1M3MVFQZmRSSkYyZw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:53:04+09:00"
+    }
+   ]
+  },
+  {
+   "name": "에이전트AI",
+   "sub": "코스닥 · 060900",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "에이전트AI 1487원 상한가…120억원 전환사채 납입 일정 주목",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uNTBVRFFodE8yOUtBV2t0QnlPNG56ZEdiSjk2aUJmYzVCVTl1VVdHX1FfZGhoUVl4ODRIRGdoZDc5NXZRdlBjM0gtZmZLNEZhSWNPN3RFQXNEZGlOcy1COVBrZG9EZGRKRzJvTTl30gFyQVVfeXFMTlIzUTBmSmpDdVhneTlzbV8tOVZRU2RseFN6UGJrbFBDbzFJdzhTckhnWDhVV05ldVBFdEJZemhpZWNYOGJIUWZNMWZZaGdMQWFFSWFGNHVhSkx0MWctQmtwQ2ozai1ybEVETWVNbWxsckRR?oc=5",
+     "source": "잡포스트",
+     "time": "2026-11-30T15:48:29+09:00"
+    }
+   ]
+  },
+  {
+   "name": "범한퓨얼셀",
+   "sub": "코스닥 · 382900",
+   "pct": 28.78,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 범한퓨얼셀 28.78% 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB5WnV0UWpYVHR0WWtVT1huSnduZmxxc2hULUlxcDFRcHVubVhOV0xnRGhUYXN3c1VuVVg2Zk1GZTZvcVNkR1JyUG4xVVhwQkNGRFpV?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T16:04:01+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아톤",
+   "sub": "코스닥 · 158430",
+   "pct": 26.68,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 아톤, 26.68% 급등하며 6,600원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE03UjJtZEpuWWd4emR3cmx3cS1obFpEOFNpWDA5N2tWTXc0cGpYbm1rMzFDQ3RqLVpjVEt6ampLamt3T2lUVEJMWmlIM3RfM0tlc2RR?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T15:54:01+09:00"
+    },
+    {
+     "title": "[특징주] 아톤, 장중 19%대 급등세 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BZ1RnTWUxRzc1Qk93ckVNMWlPNkJOX29vbzlra2loc0RQMnpjZjU1WVZzajBUdDFDSkdIVHA3SEs5djk2NjZBZ1hNaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T10:22:56+09:00"
+    }
+   ]
+  },
+  {
+   "name": "KH바텍",
+   "sub": "코스닥 · 060720",
+   "pct": 24.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[마감분석] KH바텍 17%대 급등 1만6280원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4Mmk2N0tNUEM1ZG9kZmRMWFl3ZzVVUUVCcFFad0M4YW1XZ19NOFNLRHYwcWtQdjZNaXVnTjRhZFRrZjJ5c3Q5Zkljb1hjaUg4cVRv?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T15:50:01+09:00"
+    },
+    {
+     "title": "[마감분석] KH바텍 17%대 급등 1만6280원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9hNWN3WUNXQnhlOGRJRFlzaV9fVWdMVXRENG9vRzVaNGpEd2J0Z3FxV0lnSmRCQjNZb1pSMnJRYzhyU0tnSGw5OFlZcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T15:49:14+09:00"
+    },
+    {
+     "title": "[특징주] 삼성 휴머노이드 기대에 로봇株 급등…KH바텍 23%↑",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQRE54SGI5MVQ1MUd3SF9neHFyeXZlRl9yNVY0U2N2VUF5c0Vfd1U4R0tQUkZ2elpVcWY0ZzRrWVE1M25UZ1JNWVQ4bDhWMUZiNEJaNElqclJFZDAy?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-11-30T10:50:00+09:00"
+    },
+    {
+     "title": "[특징주] KH바텍, 가격 변동성 확대되며 24%대 급등 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93aU5iYmw5OXFWeHFWRkJkem40RVhNVlFTbklTMnVYcUU3RElQT19iNVlKbXpuaHZuNWpyR1dSNXgxaGZhbXBFSjFFdw?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T10:22:29+09:00"
+    }
+   ]
+  },
+  {
+   "name": "드림시큐리티",
+   "sub": "코스닥 · 203650",
+   "pct": 24.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 드림시큐리티 24% 급등 마감 보안 섹터 주목",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GTUw1ZHVqQm5wRjByc1NlaDBGdU1jMER0cW1TMTJTcndfOUJGamRhWkNuT2dsYk5XYVlTeXVQMUtCNDBPM0tMZWFpWXRrcHlPaWhJ?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T15:53:02+09:00"
+    },
+    {
+     "title": "[마감분석] 드림시큐리티 24% 급등 마감 보안 섹터 주목 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BNkh5TlhDZDA2Z0VTY1lpU21KbXlVRXdvZzl1MkJfemNJbmhnR0ZQYUoxSkxBX2FYWDAteW55NlJsUlc2R2xxdTNtTQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T15:48:38+09:00"
+    }
+   ]
+  },
+  {
+   "name": "SK하이닉스",
+   "sub": "코스피 · 000660",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[ETF 시황] SK하이닉스 레버리지 20% 폭등…MLCC 테마 8.41%↑",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtRHhBTHJtM1EwRGROUGVsa3BxSzdZTnNHWmYwb1dub1gzQ1p2Mm9JVnhYc0VQN1Bkak0yNmY3TWZ2dU8tRU1YMksycE4wTnlVWldwWk1LSzA1dFo0?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-11-30T16:13:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엑시콘",
+   "sub": "코스닥 · 092870",
+   "pct": 18.13,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[마감분석] 엑시콘, 18.13% 급등하며 6만 1,900원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBbnFoeUZsdnRGZ3NpZTR3RF8xRURKSzU2Q0hxZTcyUEt5U1Q4aHJ4N0JXNGZ6UlUxWHVWNjAyYnJfQnN2NmNHRkhmSjlBcExwZnZZ?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T15:51:01+09:00"
+    },
+    {
+     "title": "[마감분석] 엑시콘, 18.13% 급등하며 6만 1,900원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBoTGFLaWs1dERkQjZ5UnlVSkE3YXpzcVdNXzY0cUl6MkxjRG1YbTJPTzQxRTBYR2hZREtXOFJkMENzaXZ6S3pZUTJYVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T15:48:55+09:00"
+    },
+    {
+     "title": "[특징주] 엑시콘, 장중 15%대 급등하며 6만원선 돌파 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZTXFFYzNSakNZMFZLbFJtTmtRY3NVZUo0OElUWlpzVFBuQW5fLWJxN094STdjam8wMm1XSDVmZnFyU0JlaWxEOEVLaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T10:23:50+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엘티씨",
+   "sub": "코스닥 · 170920",
+   "pct": 18.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "엘티씨, 장중 18%대 급등하며 강세 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvSnN0cXd3SXFaSlBNUngwc2d2Vk43cDVtMUxRdldKOVRRR09LVVRiZVJtY0FUc3p5SGdTd1Z5dVFxSUkySERhc01ERQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T10:23:33+09:00"
+    }
+   ]
+  },
+  {
+   "name": "가온전선",
+   "sub": "코스피 · 000500",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 가온전선 특별한 공시 없이 17%대 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9aQkdBZkhyZkFfZlRwbWhvcGNic0dfSVlrSWhfbzRrYUVIaWE2TUZuZ2pCcWs0em1qVmNSZ2pPNks1ZmV2Mm43dVBnTG5rNU1XeDBF?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T16:02:01+09:00"
+    },
+    {
+     "title": "[마감분석] 가온전선 특별한 공시 없이 17%대 급등 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5OU2lDY1JyY0F1SGFJODRWM1Bpa1VhTmpwdmtBQWFvR0ppWFI5T3lQOFpJSzBFQzh1TXBNSEJXNVk5bDdKVTl2d1Nsaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T15:49:46+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비아트론",
+   "sub": "코스닥 · 141000",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 비아트론, 특별한 공시 없이 17%대 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJYS11emlCY1JQUE5ET3ZrVklzS0czR09KNDZHbm53UjRQSHZwQ1FZRTc4Q3pWWU0wZ0hnVGtUNUZGcWxFZjFLanFpdVRpUDdxc1Nj?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T16:03:01+09:00"
+    },
+    {
+     "title": "[마감분석] 비아트론, 특별한 공시 없이 17%대 급등 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12Q21rdDVUM1hNR1NHTmFsdmVUUVJPckF1RGtrd3lHb3NubmdTOU82ODNoV1VBcUt3a1Y0VWZGdmxiMWg5My13MzhHNA?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T15:49:29+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파두",
+   "sub": "코스닥 · 440110",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 파두, 뚜렷한 공시 없이 장중 17%대 급등세 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBWYmVxcjZDRnRtQnJYU21DaEF3ZDZEZWxQMmNDLVF4ajMyUjFwaGVseWpNTFoxOGR0ZW5iaXl3bFNRZV9jbUpRQ2Znaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T10:23:24+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지니언스",
+   "sub": "코스닥 · 263860",
+   "pct": 16.73,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 지니언스 16.73% 급등 마감 4만7800원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwV3pjVDZVakhtY213MFM1dzNpLU9hbHBIaS11Rmptd0x4dkFkRXVBaFloa2NuejhTanM2RWQ2Q2ZRQUtlZW5rUmdiVk1IZnl3bDNN?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T15:56:01+09:00"
+    }
+   ]
+  },
+  {
+   "name": "원익홀딩스",
+   "sub": "코스닥 · 030530",
+   "pct": 15.16,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "원익홀딩스, 15.16% 급등하며 33,050원에 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JWmpHMGtRM2JjVVAwTXlSU0I3azN6aHR1SGxCSWxJWDVIR1hLZDlGR2ZONFRocnVyZGNUbGFDdmQwTldVNE9tNXBSeVJOZDBCVWk0?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-11-30T15:59:01+09:00"
+    },
+    {
+     "title": "원익홀딩스, 15.16% 급등하며 33,050원에 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNOGpVbnFOckxqTm5HanhEYzJaQkVYdzAzYzI2VHBnX2h6bVFRLTBkbGlrbzktSUtZWGZhQzZQNnNuOS0zakJ6LWwzVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-11-30T15:50:17+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-01T05:27:35.278866+09:00"
+}
