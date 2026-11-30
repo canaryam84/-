@@ -1,6 +1,6 @@
 {
  "label": "11월 30일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-01T00:23:27.597484+09:00",
+ "updatedAt": "2026-12-01T04:49:23.097845+09:00",
  "items": [
   {
    "title": "네오사피엔스, 스케일업 팁스 선정…음성 AI '네오나' 고도화",
@@ -15,6 +15,34 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "DL 주가, 이해욱 '심야 갑질' 논란에 8%대 급락…노동부 조사 착수",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nZ3dwejZIWnA1bEJYY3piQUNQOGYxcTRFc1A4NUUtWlAyN0NoUGZiQ3Z3Q3NfbmQ5djE5bzVGZFVoU2dzZUdrT2VwVFBlRy1nd1c2UnJZQzRzQ0lOSktlQjRkNjlmZHIwRnowSTRn?oc=5",
+   "source": "서울이코노미뉴스",
+   "time": "2026-11-30T22:09:46+09:00",
+   "stocks": [
+    {
+     "name": "DL",
+     "code": "000210"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93bHlFTk5PZkhsUE10WU9LRmtBd0FyZTB6ckVUa2JtRHNjWkRFT09weC1rZXBxTlZhTUVHcnJ3NjNIenJEekhKbFlEM3NReHV2U1I3QUNjQV9ZUUU?oc=5",
+   "source": "KBS 뉴스",
+   "time": "2026-11-30T22:07:00+09:00",
+   "stocks": [
+    {
+     "name": "DL",
+     "code": "000210"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "유캐스트 상장 첫날 주가 27% 급락 배경, 남은 보호예수 해제 물량과 재무 리스크는?",
@@ -45,20 +73,6 @@
    "dir": "down"
   },
   {
-   "title": "DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRXF2LUNhMUtFazdJSGphSHVkekd5Zm9IV1ViOEhHWkVuRS1rTThqUWlPQ1V5R3hiNmhfenA1dkI4eVRDMXdLZWcxMUtOQzE5dF9SZjdsUTVoOGtiQXNTMnZNdEtkQQ?oc=5",
-   "source": "KBS 뉴스",
-   "time": "2026-11-30T21:40:00+09:00",
-   "stocks": [
-    {
-     "name": "DL",
-     "code": "000210"
-    }
-   ],
-   "thin": false,
-   "dir": "down"
-  },
-  {
    "title": "[상한가 종목] 인디에프-아이씨티케이 이어 인탑스 등 마감",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1BLUJhS0FhVUYxM1RkVzNubUtLdlZ3b2JZVVZfN2loQ1hndFlnaDhfczFlNkhqNDBPekVGZjNEblpCWTFnaGdlc2ZEMGlpSHBiek1jNV9HbHdOWXB1d1Z3V0hFR2FKVHFfckN3ZkNHdw?oc=5",
    "source": "이코노뉴스",
@@ -79,20 +93,6 @@
    ],
    "thin": true,
    "dir": "up"
-  },
-  {
-   "title": "DL 이해욱 조사, 주가 급락…노조 \"갑질 왕국\"",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rWExHQ3ZHR3IzRV9vTllpcC1qU0lfV25RaURoNGhxTExOaHJhYVVOWWVFa3d2TTZkMmRXYV92MmRrbDA5N3lJajZ3ejNQRnA4Z3ZfY1l3SWp4ZmljOWU5NzA5b2RqM1BJUUHSAWZBVV95cUxPaWtvVUtiTlN0M0V6bVVOSmRQMjRicy00dnYzQTBJUm0wOUQ3dlNKdjZxeGN3b013RUtMY2J2Unl4NWx4NG9FSmI5d0gzY0M2NEhGVWVPaVh4RFVKaUF6OGQzcDF5M1E?oc=5",
-   "source": "SBS 뉴스",
-   "time": "2026-11-30T21:28:46+09:00",
-   "stocks": [
-    {
-     "name": "DL",
-     "code": "000210"
-    }
-   ],
-   "thin": false,
-   "dir": "down"
   },
   {
    "title": "DL 회장 심야 회의 뒤 내부 폭로 잇따라…노조 ‘갑질 왕국’ 비판…주가 8.42% 급락 : 경제",
@@ -339,6 +339,20 @@
    "dir": "up"
   },
   {
+   "title": "서정인 이사, 신흥 주식 52주 ↑…지분율 0.05%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtRG1HSWdDaVFVUjFMV29icDB3LWQ1dVBLT0R2emJJdVVNclVMd1hEODE3V1NuN0xTbkdIWlU2M3h0anBpX0dhSHFDaEZnSGx0SlE1cXlCWVVwOU5aZk5uOE02bGNBUU00dlNBOXpLS2E1bEU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T17:32:35+09:00",
+   "stocks": [
+    {
+     "name": "신흥",
+     "code": "004080"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "국영지앤엠 상한가 직행…방산·전쟁 테마주에 수급 쏠린다",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1WQ0VmQTJvUzRQWVFCLWxneklsZE9aME85Ty1lTlhlbHdrR1pQS1NYekI1ZWJGbktvUWRhelI0T3RKWHozMzFXc0I0OTlKVVVwa0t2U0dCZWw3U3R2U1dINVhjbklGUG9hQ3NYX2JlN3BsYXPSAXdBVV95cUxQWXNtMlNNYThlSTNaRE54MDdoSFpxR3ZUOGZnQ2RWQmhHTDVmN0tRWWM4MnFod3pMXzN6bjFWdjdteTN0VFU5eG1mYTZKS2w1VzRJY25wakZ6bVlWSnhEcVBBTl95cjlqNWtLOHZVNTZHdzRDS3g0VQ?oc=5",
    "source": "핀포인트뉴스",
@@ -361,6 +375,34 @@
     {
      "name": "롯데관광개발",
      "code": "032350"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "조승범 상무보, 동양 주식 1000주 ↑…지분율 0.02%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZaDlXR1dkU1F2Z19WZTA2LWx5OEduckIxSlhYY1lfTkk0cDZ4ZFBLYlZka1NFcGQyM3EzdUJ3ZWJwclBRbEdxdkFyZmgyNHVUYWI1ZUtSOG5xel85YWQya0pLSGRGTGZUUzRsRFBSQVJaMzA?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T17:21:36+09:00",
+   "stocks": [
+    {
+     "name": "동양",
+     "code": "001520"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 청약 미달 유캐스트, 코스닥 입성 첫날 28% 급락…공모가 '굴욕’",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vZTVGYXROYzFHbENsczJVUktnbzc0VGJpZnp5cDZmdlY4dlRjZ1NJNFNQSlh2SEl4dno3RUNXNTlyN3hlMFMwNEZlT09UYjkxU1oySnBOLU9xSC1pWjdQOExTV1lfa3hGZ0E?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-11-30T17:12:56+09:00",
+   "stocks": [
+    {
+     "name": "유캐스트",
+     "code": "0175C0"
     }
    ],
    "thin": false,
@@ -543,6 +585,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "양홍석 부회장, 대신증권 주식 1만287주 ↑…지분율 6.58%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lOEt0TGlRZkNYOVdvNjd6QWlHLU9Sc2tZWG43T1k3NFl1QzYyOUR1XzNaWkJ4YllGbkxqMTBoZTVYX1NjRVJnWlFhMUxHUzU2aXZZMW8teXZUckxkVE1kbFhPclBjT0FIX1FZZ0NITmU0Y3c?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T16:34:10+09:00",
+   "stocks": [
+    {
+     "name": "대신증권",
+     "code": "003540"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "최대주주 지분 78% 담보로 묶인 파버나인, 경영권 매각 추진",
@@ -1121,6 +1177,20 @@
     {
      "name": "에이전트AI",
      "code": "060900"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 범한퓨얼셀 28.78% 급등 마감 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE84TnMwUnZjLVRmTXRBOUFkVlNsaWxiRDBhYldYUXZDU19LV2Y0TXpCOXA5TXd0QXB2ME1qaV9vYXhDbDljcXlmU0F0UQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-11-30T15:48:10+09:00",
+   "stocks": [
+    {
+     "name": "범한퓨얼셀",
+     "code": "382900"
     }
    ],
    "thin": true,
