@@ -1,0 +1,53 @@
+{
+ "label": "미국 11월 30일(월) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 0.09,
+   "text": "+0.09%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEZJcXFFWHRhZ2VFU29pSTRSUVpSbE5aalI1Szg4eTN5bTAzdTZ6SjFMTElTU0VCQWpyRVBwQ2JiY2dnMm85ZkMzc2dzaTZtWlUwcGtiZU13UG55VnQ3cnJfcHJRdlhmZW9jVVJaYVlaYlcwVUVKX1lNRm9OQVRSeDZMSUx6N0VzM1RnWUdMZWU5WWNnRXZ3UDJnOWZDQUVQZVZvU1Ztc0ZQODIwcVdCZGlHN05lY09JcHVRTVpiSFUtclRGeFE?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 1.45,
+   "text": "+1.45%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9INFc2YWNVVTNwc2NIZGxnWTYzVGRMNjJWb0ZJY2ktSEpaSENEaEVuTFQzcVZmenlBUmM2VU0xRml3Sk5zVFZzT1k1ejdBOWx0aU5COEhyOUF4dkZvaWs1aE9aeW1fWU0?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Summit Therapeutics",
+   "sub": "SMMT",
+   "pct": 90.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Summit Therapeutics (SMMT) stock surges 90% as cancer drug outperforms Keytruda",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOek5VMF9HSTdKLWpDTEhlNHgxQW9VSFo5SWVXMy0tRHF5SGxOaVpvOHVndVIzbFh4cWtBMHdtUHloV0hLUmhhQUh0Mm9neUp0SE45a0dRbU0teTlRWjAxZWM4eU5EcUNVcGticDZiQy1yYV8tNDhXMFZWVWlnLWpYbFowNzFzOHFMT2w4bGlDNU1jTnM?oc=5",
+     "source": "Beinsure",
+     "time": "2026-12-01T04:25:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Applied Optoelectronics",
+   "sub": "AAOI",
+   "pct": 31.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Applied Optoelectronics stock jumps 31% in a we...",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSXJ3TjU4YkdybVQ3dGdjOVhXcjRuYUhETnU1Snl6dDgtYjRMVVNyVFJXeXBPWS13dXJrbU5Yd0dWZ2FNU1ZBNVRZVkEwOExxWE1peXp1THBzX3RRNWdkZU0ydll3TDYyQ0ZlSTJKaU1IZTZ0eGdJUkZkcnFVaC1CSDh4NUVMcmtEUEVsT1phSWJCNk0?oc=5",
+     "source": "Pluang",
+     "time": "2026-12-01T00:25:45+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-01T19:29:17.021950+09:00"
+}
