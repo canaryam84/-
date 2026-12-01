@@ -1,6 +1,6 @@
 {
  "label": "11월 30일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-01T18:09:47.674479+09:00",
+ "updatedAt": "2026-12-01T20:40:38.964638+09:00",
  "items": [
   {
    "title": "네오사피엔스, 스케일업 팁스 선정…음성 AI '네오나' 고도화",
@@ -21,20 +21,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nZ3dwejZIWnA1bEJYY3piQUNQOGYxcTRFc1A4NUUtWlAyN0NoUGZiQ3Z3Q3NfbmQ5djE5bzVGZFVoU2dzZUdrT2VwVFBlRy1nd1c2UnJZQzRzQ0lOSktlQjRkNjlmZHIwRnowSTRn?oc=5",
    "source": "서울이코노미뉴스",
    "time": "2026-11-30T22:09:46+09:00",
-   "stocks": [
-    {
-     "name": "DL",
-     "code": "000210"
-    }
-   ],
-   "thin": false,
-   "dir": "down"
-  },
-  {
-   "title": "DL ‘한밤 갑질’ 논란에 주가 급락…정부 상황 파악 나서",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93bHlFTk5PZkhsUE10WU9LRmtBd0FyZTB6ckVUa2JtRHNjWkRFT09weC1rZXBxTlZhTUVHcnJ3NjNIenJEekhKbFlEM3NReHV2U1I3QUNjQV9ZUUU?oc=5",
-   "source": "KBS 뉴스",
-   "time": "2026-11-30T22:07:00+09:00",
    "stocks": [
     {
      "name": "DL",
@@ -363,6 +349,34 @@
    "dir": "up"
   },
   {
+   "title": "정승욱 상무, 글로벌테크놀로지 주식 2700주 ↑…지분율 0.01%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeVBZT1gtVFQwOGh3U1pVLWJneE4xdFc1YmZXUEp5YnFpc2dfOFFSd0hXbTRtS25Gc2xFYVlJSGd0Z1AxUi1kUEhPXzF4c2pfbkVKZ2loSlN2dG9vQkN2eHhJN1loZWp6QU9lNUVBTV9IYkU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T17:43:56+09:00",
+   "stocks": [
+    {
+     "name": "글로벌테크놀로지",
+     "code": "486510"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "황이석 독립이사, 동양 주식 4325주 ↑…지분율 0.06%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUWmdtT2s0ekhqOUNnYXlJUTdIWFhTQVpvR1d2UHMxWU52Wk5JaEF5YmVyc3U0Y0VtX2c1Z19GLXhEdzJaZF9jb0Jobk1LaDRPWTVlejVwQzlNREJQbVprZ0VMOHVfX3kxMnRjbEtKZ1hPZnc?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T17:40:49+09:00",
+   "stocks": [
+    {
+     "name": "동양",
+     "code": "001520"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "상폐 규정 완화에 … 형지엘리트·한성기업 상한가",
    "link": "https://www.mk.co.kr/news/stock/12221965",
    "source": "매일경제",
@@ -379,6 +393,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "이상헌 이사, 신흥 주식 99주 ↑…지분율 0.12%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YWZmX1MxcVVyeXNQcGpmMzJmd19teUNzR2ZPUkx6cGtKbWtSdGJuTVFoLUw0akZSOGRoQ2ZDbVBZdDlVMnAtaWtBVWRzUEd2emNKYnUzTkVOM24zbXdkR1JBanJzTGJzT3VVR3VNdEFKNWs?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T17:39:02+09:00",
+   "stocks": [
+    {
+     "name": "신흥",
+     "code": "004080"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "서정인 이사, 신흥 주식 52주 ↑…지분율 0.05%",
@@ -1355,6 +1383,20 @@
    "dir": "down"
   },
   {
+   "title": "카카오, 임직원 RSU 지급 위해 113억원 규모 자기주식 처분 결정",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5paE1BUkwySXAxQUxqLVdybEl5Mzlaa3dNQTg4T1RydXh6ZkljY1U0MG8xeUIzWU1yTVdCTmdUUW52dnBEWjVBQlI5UmFhMTllN3lQak9MSXZlNGhwOWROZzhjSVJqUGZTTHpWdWYwZXlkWDA?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T15:37:25+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "코스피 5200선 탈환…SK하이닉스 8% 뛰어 120만원",
    "link": "https://www.hankyung.com/article/2026113093946",
    "source": "한국경제",
@@ -1505,6 +1547,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "알테오젠, MSD서 4000만달러 수령 예정…주가 19만원대",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IM3hfTnBmQTNYUmVKVnk4NGFUaVhVN1o2N1RxODlCd0phb21wY3JBVDlvRm0xUmxBeFBBSUcxS1NmdG8yalRPYUdVdHR4cU1YS0JCaGU5T3ZrUHUtTjVWNGJ3anFtTG5MWnBKZktR0gFyQVVfeXFMTVVLMk1iWkJkT182RndSYTZYQnhfVUkwd192WjFxUy1zUkhaaFJoYVZHWlgzLW9fN0hIUDdvN1dGU2xCMXJYNHhHam90ZXhrcTYtS1kwT3F3UEdpS1gzaE15YmVkLVQ3OUZyNVVvU3o1RlV3?oc=5",
+   "source": "잡포스트",
+   "time": "2026-11-30T14:09:21+09:00",
+   "stocks": [
+    {
+     "name": "알테오젠",
+     "code": "196170"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "GS 허태수 \"선도기업 AX 성공 방정식, 제조현장 기본공식 돼야\"",
@@ -2031,6 +2087,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "이선문 상무이사, 엠오티 주식 1000주 ↑…지분율 0.04%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6Ul9FRTdwU0pOSDNDanNqeG1IbXZ5UFdqZzNKX19QYkZjWlBZYmxFWE9KMU1TVFhsUkMwT3pwQ0NYR2JjeC1FS0lqb05uUjY1OEdPcW5fMV9EdllQVVIxUW55Vm9RUmRwakVvdzVCd2Nka3M?oc=5",
+   "source": "데이터투자",
+   "time": "2026-11-30T11:12:25+09:00",
+   "stocks": [
+    {
+     "name": "엠오티",
+     "code": "413390"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "삐아 ”中 매출 3~4배 증가할 것“ 총판 요청에 추가 마케팅 계약 추진",
