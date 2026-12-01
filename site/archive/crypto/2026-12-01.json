@@ -1,0 +1,63 @@
+{
+ "label": "12월 1일(화) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 8.7,
+   "text": "+8.70%",
+   "exact": true,
+   "source": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mWWF1WENLUGs0TXVlcDZISHY5SnE5YVlQQjRaTEdvOTloNldGNkR3N1dnajZtLURSME44UmlhZjlIaE9CeEtjVVo5NjlmV3FJeXA2eTctOTlvMlZFcjlmMEctNjNjU2JESDltRUkxMy0yNW1N?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "오일러",
+   "sub": "EUL",
+   "pct": 113.78,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 7,966만원…업비트 오일러 88% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFVjJQWUt1TzB1NG9PZ0NfZEtlMDNmTi1uMGtJcmlJWXlPcF9FUTk0TjVwVWprVkIxRVlCLXM3MHU3YTVfQmRUTWhuanNsV2pkYUtTYTdGZndla3dpQm9hUNIBZkFVX3lxTE5mUGYybmlTN09JaWRfc1J1eFAtZXA2ay00TEJuWTNsbGJTdVltZlRuY2YzeFZJblRiVWg0ODZ0dERUN0JrQnd5NGw2ZWJfS3JpdDFkU2dhRkM5Q3FRZ1VUaTBqWEZOZw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-01T07:30:53+09:00"
+    },
+    {
+     "title": "리플 XRP 1,266원…코인 거래대금 47% 증가, 오일러 86% 급등",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Mb2ktTW9STFBPQVc0dWFfQ3ppcGctcVQ3YzFyai1QUUd1THd5RktWSlRwOGhKZWdyRnl6VHAwbDlBaVAwNXRCTDl5V3lRVFAyUndwNDhld2w1VkxJTkk0aEFSX19IaWdQY01hTk5fMFFwZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-01T07:21:12+09:00"
+    },
+    {
+     "title": "오일러(EUL) 113.78% 급등…업비트 거래대금 1,128억원 1위",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE50R21nVHVlWEVWTDdmbkpodjFLTDRzQUtSN1pPQ0t1Ym11SVUxZjU0SnA3TEsydURia2NjdXRmeUJFNmlsa1lkSG9R?oc=5",
+     "source": "코인리더스",
+     "time": "2026-11-30T20:02:21+09:00"
+    },
+    {
+     "title": "오일러(EUL) 39.40% 급등…비트코인은 0.31% 오른 8,171만1,000원",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE94NTBlZVBoU2o5ZGR3RWkwa1liZ2tLcnhoZ3pGYXp6MWJGODNxX0ZIVHFKMVBFZ2JiTGpramFMcW5TNnZEeFM1T2xB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-11-30T13:01:17+09:00"
+    }
+   ]
+  },
+  {
+   "name": "퀀텀",
+   "sub": "QTUM",
+   "pct": 23.6,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인(BTC) 약세 속 퀀텀(QTUM) 23.6% 급등…극단적 공포에도 알트코인 차별화",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PNWRCdmJUQ0h4Ynl0LTFtQ3ltN3RZVmlFei1KaE81NGpVOFZYeEExSkdBQUdvZmluclV0NmFSRnhhdTd4MGJmZ0FGb2lwZDZVdEpNUEh6M2F3NlZjV09nY2t1ZDJoOWVp?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-01T11:09:42+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-02T05:42:24.073759+09:00"
+}
