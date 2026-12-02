@@ -1,0 +1,71 @@
+{
+ "label": "미국 12월 1일(화) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 0.22,
+   "text": "+0.22%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFZ3QldOeU9yYTM2V3RoNEZEV0VfMUNBN0o0eHA0aW1uMnhkb2kyOU1LOXBaMWtfZmdNQ3pMZldqTU5ycmtRd09QdjNiYjIyS0FJSG5jT0VaN21nVzV1cVdPRlpTUnl2YkE3MTFxSTFGMnpMMkpWN1lmakRoa19WSDFBUUJiVWVBelF5czhGbF8wdVN4ZUtHNm1GejZ6eVh6VFIxQ3JlX0hNRFV2aHZJcTFVMl9GWWJvdnE0bnRfcG9tVHJBZGc?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 1.31,
+   "text": "+1.31%",
+   "exact": true,
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTMWtPRHdmRjBNVzJUZmkyOXVZQVluMlVKSDQ0cmsyblp6WWRtb2RmLThiRTFtSXlXVlItNlVucGpKb05FTm1mY2hQdUVhMkZqWU1TN1NxazlMOGR3UTVleHpXVUw?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Cerebras",
+   "sub": "CBRS",
+   "pct": 26.0,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "Cerebras jumps 26% after Nvidia deal to split AI inference",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNjhaZzI4NUFBdHppekhIdEdOZW9jN0J2V0F0bzRfR1BDR001R1YyQ2VkQWlVUXZqT1JhSVpCX08yR3ZiZzlpeU13ZjV2dUpCQnZ2aExEQ1JhbTVXdHBBb3psYWJRekJLRmpjMFlObmdCaEJfTm9FN0lZV2JEeHAxZE15Wl9lWUkzdGpYTkh1QUMwcE5qSFdhRQ?oc=5",
+     "source": "MLQ.ai",
+     "time": "2026-12-02T01:40:45+09:00"
+    },
+    {
+     "title": "Cerebras Systems shares jump 20% after NVIDIA partnership accelerating AI",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXBLTXFPZXkxb3lRNzl5NmdybFV6eGxnUFVDaEp3RGNjeThfazZQVk9DQUM4SUN0MmtiUTF3SGQ3S3RGR1NXckY0a2plRTZUMWdxaEdhR21pRXJmNVp2TkQ5bDRjQmZPQjE2QVBIbFNLQlY0SnU2MHBVYm9rdDBQTEVPcFpaQThONUhEbXdWQnM4Tmw3c05uakc2ZWdOMlJsVnRJdlN1V0JvOWh0NDF5U2xKcUMzOFFYc245dg?oc=5",
+     "source": "NewsBytes",
+     "time": "2026-12-01T23:08:46+09:00"
+    },
+    {
+     "title": "Cerebras stock jumps 20% after Nvidia partnership to speed up AI inference and expand chip technology | Hindustan Times",
+     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUmZXLWlwb1laQ3hkUDBtWDc5bUFtZGNsNWJhSUcybWE0LWRzVUVxcXV2Z09YLWpYaDhXaUVTaER1ejJUVlk0cGNFT1BoYTNCTk9jQkNUb3VIUXg4SVBzTnd1cTJwTVVtN1o2M253WGtkTFc3a3JCbGJMenAyTEw4b1VLLTVfMXFSX05iSFkzdktZZVdwd1FNanlJbVQwMHJjOEZucW95LW9GU2dWNndPUEstQl9xbVpLLUtNa2ZhbHpZdnJUT1czcWlRVHdMdHg2SW1zMzl0YTNwaWRWWG1DVmhScng1dlZyMUluOG44TUJEZTdYLXB3Qlp3OFo0MFRz0gGGAkFVX3lxTFBsaHhlTEZNb01tMTRnVGsyU193WnZnbXVpM2pfdDNzaktxTUxzU015LVJ5RUk0ZEh3MkFSSzFwb0tPdmxkY2Y4UWNrNWFidGVfMGEzbm9ERkNjelVjNjZoaDgycTlDcks4WENXNEtVVmdLT2JBcXdBc043VkFtT1gyUG1OSzQyaG5ET2cxbC1IUDJKamlHVzYzcmx4TzZLOUpKUXgwZ21MdTQyRDRYTS1tbVU4amIxVXVGNGdaWDNuTno0ME9mSlpiNHRISGF6bWdwX1lSZ2Q3UHJyODJ2LXpRWFY2U3hiS0RlM2I2UHVNVlQwMEw0cGpWdnp5ZEZtdnA1WURIZXc?oc=5",
+     "source": "Hindustan Times",
+     "time": "2026-12-01T22:51:44+09:00"
+    },
+    {
+     "title": "Cerebras stock soars 20% on news of team-up with Nvidia",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNU0xYOE42T093THVFYUROVTVaZEpZU195bEdTUDJrWDJmTTFMdTBqamZCcVJCNmctT0hhUGtxMU45Z1VNYTM3VmJIc1BjVlJVd1R2YUtVRWtBV0tJZE9aN1cxM2NKOXF6MFhpaHdSWDZBbFUzc1ZIN0V0LWF5bUFiNTlsejVUbXpMR3QwOUNTVFdXY2VWTm1vY3JoLTFqNEtLblZ3bmxXUjBjRUZkMHFqTm5ycFQ?oc=5",
+     "source": "Yahoo Finance",
+     "time": "2026-12-01T22:13:25+09:00"
+    }
+   ]
+  },
+  {
+   "name": "GitLab",
+   "sub": "GTLB",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "GitLab stock jumps more than 20% after net ARR growth hits 56%",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbkE5TzVleXNzMncxRW92RVNzdVF2TlZrQlJMZ3VSTE02Q0hhOTBEMTVaZ2puMkhyQTZ3VVRqZEhES1ZSMXdiSWppU3VwdnZyMmF2cTd0aGpxeHJvVXJXWTVMV1U3SzRST0hDZWY5TTZNSDhDNUY5UjJBMmJlbXc4Y0tVOWlkRldMcGRVaF9GRFhNUQ?oc=5",
+     "source": "Startup Fortune",
+     "time": "2026-12-02T06:54:19+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-03T02:18:36.043049+09:00"
+}
