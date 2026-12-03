@@ -1,6 +1,6 @@
 {
  "label": "12월 2일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-03T18:15:33.948362+09:00",
+ "updatedAt": "2026-12-04T07:03:08.617990+09:00",
  "items": [
   {
    "title": "케이지에이, 2일 상한가 마감…1066원",
@@ -73,6 +73,62 @@
    "dir": "down"
   },
   {
+   "title": "[마감분석] SK스퀘어, 전일 대비 3.85% 오른 83만 6000원에 마감",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CSEhUNFdrVW9hbFc0N01qZWVlZlAyZGthcW9CbkpPNVhpc0NnR0MtVXpJS2tOaHZ4N0ZIdVhnazY3N0RSakJxeGxyTV8zQVA5T2FB?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-02T20:24:02+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전기, 5.74% 상승하며 99만 5천 원에 마감",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fajYtZGtzTmROcWg2SnFUU3czQ1ZHTU9EdXdGZnVoMlloTVI2WDlzUlRzUGxPdnhZenJtRVRkUFM0TnpKeURJMkpNRjJzcnc5NGhv?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-02T20:21:01+09:00",
+   "stocks": [
+    {
+     "name": "삼성전기",
+     "code": "009150"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 삼성생명 2% 상승 마감하며 28만원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tVzdwdzVWbTZQdVdVTHJWWG0weEYwS2ZROVlxbEpJaTRKU2E4ZlhDaWQwRmpielZTX2k0OGtIMlp0eFJiMnZ4RDgzaGNxUTNtYVo0?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-02T20:15:58+09:00",
+   "stocks": [
+    {
+     "name": "삼성생명",
+     "code": "032830"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "통신비 올리는 美·日…SK텔레콤도 5G 요금제 새로 낼까[클릭 e종목]",
+   "link": "https://view.asiae.co.kr/article/2026120216200322597",
+   "source": "아시아경제",
+   "time": "2026-12-02T18:31:00+09:00",
+   "stocks": [
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
    "title": "더코디, 30억원 제3자배정 유상증자",
    "link": "https://www.yna.co.kr/view/AKR20261202172200008",
    "source": "연합뉴스",
@@ -85,6 +141,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "\"GS건설, AI DC 성장 기대감 확대…목표가↑\"[클릭 e종목]",
+   "link": "https://view.asiae.co.kr/article/2026120216285468593",
+   "source": "아시아경제",
+   "time": "2026-12-02T18:11:00+09:00",
+   "stocks": [
+    {
+     "name": "GS건설",
+     "code": "006360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "코나아이, 애프터마켓서 10%대 급등",
@@ -183,6 +253,24 @@
    "dir": "up"
   },
   {
+   "title": "퀀텀레일, 앤로보틱스 지분 6.91% 취득…50억원 규모",
+   "link": "https://view.asiae.co.kr/article/2026120217270497926",
+   "source": "아시아경제",
+   "time": "2026-12-02T17:27:04+09:00",
+   "stocks": [
+    {
+     "name": "퀀텀레일",
+     "code": "070300"
+    },
+    {
+     "name": "앤로보틱스",
+     "code": "138360"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "휴온스, 3일 중간배당락…기준가 1만5950원",
    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04067206645674584",
    "source": "이데일리",
@@ -259,6 +347,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "최윤범 회장, 고려아연 주가 하락에 메리츠 담보 추가 제공 [시그널]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNVR0QWE4RGJfU0Raak9ic19fMGJZRFJMbU5NSmlTTWxlZThlYzJGZi1sakU1clB4cFlyaGNQdU5JdjRSUFIyOEpvLTVfWW5yZFRILTdB?oc=5",
+   "source": "서울경제",
+   "time": "2026-12-02T16:54:54+09:00",
+   "stocks": [
+    {
+     "name": "고려아연",
+     "code": "010130"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "선도전기·대원전선우 상한가…AI 데이터센터 전력망 투자에 전기장비주 '폭등쇼'",
@@ -363,6 +465,20 @@
    "dir": "up"
   },
   {
+   "title": "성호전자 임원 'ADS테크 인수' 미공개정보로 200억대 차익 혐의",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jbjVOQVlKM3ZWeFhybVZRTDJQS2lpQU1tZWxDdFUyUEhmSk1MMTlfRDRKQkl4SDFQbzZSTEJKWEQwY0N5akxBS05RRkg5bVZCeW5xUnhCY09Sa2gyU3d3akQ2Y0VsOHN0cjd1UdIBbEFVX3lxTE9jbjVOQVlKM3ZWeFhybVZRTDJQS2lpQU1tZWxDdFUyUEhmSk1MMTlfRDRKQkl4SDFQbzZSTEJKWEQwY0N5akxBS05RRkg5bVZCeW5xUnhCY09Sa2gyU3d3akQ2Y0VsOHN0cjd1UQ?oc=5",
+   "source": "필드뉴스",
+   "time": "2026-12-02T16:10:23+09:00",
+   "stocks": [
+    {
+     "name": "성호전자",
+     "code": "043260"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "[마감분석] 성호전자, 특별한 공시 없이 15.31% 하락 마감",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iT1dGakc2LUhjbFFDMldvWFZoR1VaREZxaTBpUjh3b1ZjQ3BFLVBxdThLU1g1TkI4dVpLOGtrZmo0TGdMWmw0ekNEQ0hHenlQUzAw?oc=5",
    "source": "شبكة تواصل الإخبارية",
@@ -393,6 +509,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "[마감분석] 두산에너빌리티, 단일판매 공급계약 체결 속 4만 8700원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GNktjdDl2RzFLTFhOTkZlQ3hFMHF0WUhveUU2eFlFTWhfTVY3NENzeXBMczJVUlFxeE1KZDctNkJGNHR0Sk40c2VuRVg0RlZTUkxR?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-02T16:05:02+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "에이전트AI 2510원 상한가…1~9월 매출 34.9% 감소",
@@ -893,6 +1023,20 @@
    "dir": "up"
   },
   {
+   "title": "NH투자증권 \"3년 연속 퇴직연금 우수사업자 선정\"",
+   "link": "https://view.asiae.co.kr/article/2026120214475864426",
+   "source": "아시아경제",
+   "time": "2026-12-02T14:47:58+09:00",
+   "stocks": [
+    {
+     "name": "NH투자증권",
+     "code": "005940"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[단독] 미공개 M&A 정보로 수백억 부당이득…상장사 임원, 성호전자 소속",
    "link": "https://biz.chosun.com/stock/stock_general/2026/12/02/D66JYTQJUBE7ZDFT6RCL5TONXY/",
    "source": "조선비즈",
@@ -989,6 +1133,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "미래에셋증권 런던법인, 英리테일 ETF 시장 유동성 공급",
+   "link": "https://view.asiae.co.kr/article/2026120214053271179",
+   "source": "아시아경제",
+   "time": "2026-12-02T14:05:32+09:00",
+   "stocks": [
+    {
+     "name": "미래에셋증권",
+     "code": "006800"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "OCI, SK실트론과 8065억 규모 반도체용 폴리실리콘 장기 공급",
@@ -1255,6 +1413,20 @@
     {
      "name": "SK텔레콤",
      "code": "017670"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "곽동신 한미반도체 회장, 자사주 100억 추가 매수",
+   "link": "https://view.asiae.co.kr/article/2026120211533953851",
+   "source": "아시아경제",
+   "time": "2026-12-02T11:53:39+09:00",
+   "stocks": [
+    {
+     "name": "한미반도체",
+     "code": "042700"
     }
    ],
    "thin": false,
@@ -1785,10 +1957,24 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] SK하이닉스 장중 5%대 상승세 132만원선 기록",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5c0Y5ZGFJU1BIN2RSZlBRTFMwR0lkVG9JelQ2WE1vRGpGVnRLSmwyUm04TmI2dnNZVS1CY0R0RGhLWnQxLW5IVGQtWWQ5ZEp3TktZ?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-02T10:21:03+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "보해양조, 5억 자사주 매입…주가 반등 신호탄될까",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nUzQ0cVE4ZlZneE1UVVhTTjJPWkY5R01QZkRWV09qQ0VLd3J3dXBLVWl4SUlydFRqeENVVTV5a2k4REw0cndpS0ZTbVpzOU9iTzUtM24tM2g4dWk3VHFvVTczRXdlRlFTNlByWtIBb0FVX3lxTE9laUZPaG1fNkVucVpPS0pPZ2lKUEFwaWNDdE5qd3B4YWxpSDZFNGNZY3ludUJNRUt4alNuWkZFQ1lZSkpXa0FhaGY3dXBwb3RhMnl0OFhTWTdXOXpjcWk0XzBUalZTbHplbjA3ZDdhOA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9laUZPaG1fNkVucVpPS0pPZ2lKUEFwaWNDdE5qd3B4YWxpSDZFNGNZY3ludUJNRUt4alNuWkZFQ1lZSkpXa0FhaGY3dXBwb3RhMnl0OFhTWTdXOXpjcWk0XzBUalZTbHplbjA3ZDdhONIBb0FVX3lxTE9laUZPaG1fNkVucVpPS0pPZ2lKUEFwaWNDdE5qd3B4YWxpSDZFNGNZY3ludUJNRUt4alNuWkZFQ1lZSkpXa0FhaGY3dXBwb3RhMnl0OFhTWTdXOXpjcWk0XzBUalZTbHplbjA3ZDdhOA?oc=5",
    "source": "한스경제",
-   "time": "2026-12-02T10:07:32+09:00",
+   "time": "2026-12-02T10:15:03+09:00",
    "stocks": [
     {
      "name": "보해양조",
