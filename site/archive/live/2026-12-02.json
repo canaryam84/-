@@ -1,6 +1,6 @@
 {
  "label": "12월 2일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-03T03:06:52.876243+09:00",
+ "updatedAt": "2026-12-03T18:15:33.948362+09:00",
  "items": [
   {
    "title": "케이지에이, 2일 상한가 마감…1066원",
@@ -307,6 +307,20 @@
    "dir": "up"
   },
   {
+   "title": "자진상폐 아니라는데 급등...미래에셋생명 '미스터리'",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53N2ljNG92Y0UtWXZGcmhNSFR1anhuQUFrWVJpNVhrY005Uzl0Z3dXazFzaWpWejNpdTA0VDd6RldiQ0ZIbGZVT0RqWlZEa1lSV3VMZUt6enZmQQ?oc=5",
+   "source": "한국경제",
+   "time": "2026-12-02T16:34:32+09:00",
+   "stocks": [
+    {
+     "name": "미래에셋생명",
+     "code": "085620"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "엘앤에프, '메자닌 돌려막기' 악순환?...CB,EB 마구 찍다가 주가 폭락",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81ODVKWmdiaFplT0tJUk9ROWZvTmF3TFpONGhOb1BoMzcwcDZqOERHMjdPeFhUOUVkY1MxSVZabXFTM0dmSkVwQ3hKb0h1U09HbWh6T3FYYU1YYk03TWNkZzVyeDM3Ym5pU0E?oc=5",
    "source": "금융소비자뉴스",
@@ -595,6 +609,20 @@
    "dir": "up"
   },
   {
+   "title": "[마감분석] HPSP 주가 4.92% 상승 마감하며 4만3750원 기록 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAzTkVOSWtwMTVFbXBOeXEyWE5EZkVzSEFsQ2JrQ2ZYNjd3ak5NaG00OWdsMzBXUE0wUVJFeFRtNEtPc0hvWUg3TWd4Yw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-02T15:50:49+09:00",
+   "stocks": [
+    {
+     "name": "HPSP",
+     "code": "403870"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[마감분석] 안랩, 특별한 공시 없이 7%대 하락하며 17만 원선 턱걸이 : 기업주식정보",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1XeV80OEFWRHQ2UTZaTTQ5XzVoV3E1V29kc1JMN2FiWDdzTExSUU9vWXozNmNnX1Q1WTIzZ1V6Nkx5Mm5FU25DZkhHNA?oc=5",
    "source": "재경일보",
@@ -733,6 +761,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "성호전자, 주가조작대응단 압수수색 소식에 15%대 급락 마감",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BaXE4Nnp0d205NmdaQnFJbFlrLXZzRmloRzZzdUx2aTUyM1hrRkJ5WXZ1ejhIVlVsbGdWek1GQm0ySjlTRjVvQ1hYSG1tZmx4TjBtUmtuOTVIbzlCa21HZtIBeEFVX3lxTE81RXlrX0h1WE5lQmZuYXhjX3FSZzQzQzdXUkdBX2VIWl9EMGkzcWlCMmg0YjhMNDZoa0RpeTFlMGQwVFZhbkNVM2U0ZkVHdEdEV2JGc1c4OG52R3NfYXRDbDJKYnZDNERub3kwVWFzOG5vdUk0NUN3cg?oc=5",
+   "source": "뉴시스",
+   "time": "2026-12-02T15:36:22+09:00",
+   "stocks": [
+    {
+     "name": "성호전자",
+     "code": "043260"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "방미통위, 'YTN 청문'에 노조·우리사주조합 참여 승인",
