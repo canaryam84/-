@@ -1,0 +1,23 @@
+{
+ "label": "미국 12월 3일(목) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.0001,
+   "text": "하락",
+   "source": "서울신문",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UOFo1Yzg4V2lTb0h0QTJ0WU1Ec0VkdVV4SHdocUFoQzVDalQ0TlgzVU5aVXh2NmtLZmJ3SkszemNQdXBsaEJ6ajFLQUY1ZXRSdmFNWHhwMEk2c2hiQlVJcW9vVGFjdUhqY2Vnck50WGZZajY3Z05QclhDSENJUQ?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 0.34,
+   "text": "+0.34%",
+   "exact": true,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ucXdQS3JiWjQ3d0JjWEVqXzNsZ3hITHR4NG04aFQtelN5WWw2QWJMZjZ6YktYN2Z6NURRN2R1YjJma3hXV3AtRTRXRTZ2S21tVEd3aQ?oc=5"
+  }
+ ],
+ "items": [],
+ "updatedAt": "2026-12-04T06:24:22.321068+09:00"
+}
