@@ -1,0 +1,85 @@
+{
+ "label": "12월 4일(금) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -12.27,
+   "text": "-12.27%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16U0VKU2NoRzFaR2ZoeGlXM3l6OTFlNmRDZHNZejcxbXJZUmVpNFZUMk5GaFhyem84MDFleUdKNUVvRTZvZW1sQlZ6aWNRQk9QWXRTS2pBdXRBSWlGSmRIcWNaaHZsVUND?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "폭락하는데",
+   "sub": "가상자산",
+   "pct": 150.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인 폭락하는데 150% 폭등한 암호화폐…양자컴퓨터 시대의 새로운 승자는?",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5jUGhmZG9aQ1VaclBEZDdBX3IzUnNJZGxMYXlPVlpKa2owd3V6aDNWeTh0ekk1TXR0N2lFMHk1MDZoM0VkMjFHMmlR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-03T21:53:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "멀티버스엑스",
+   "sub": "EGLD",
+   "pct": 43.61,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "멀티버스엑스(EGLD) 43.61% 급등…업비트 원화마켓 71% 종목 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE82Uld5S2h4aUc3MUpDQ254OG8wZGgtRUJUanA5RDViMGk5c0tTWkI1M3VQTVNoU09GaDhvbGt4U0Qzak85SnVvVE5R?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-04T08:03:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "스타크넷",
+   "sub": "가상자산",
+   "pct": 39.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[12월 4일 코인 가격] 비트코인 12.27%↓, 스타크넷 34.81% 폭등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE16U0VKU2NoRzFaR2ZoeGlXM3l6OTFlNmRDZHNZejcxbXJZUmVpNFZUMk5GaFhyem84MDFleUdKNUVvRTZvZW1sQlZ6aWNRQk9QWXRTS2pBdXRBSWlGSmRIcWNaaHZsVUND?oc=5",
+     "source": "IT타임스",
+     "time": "2026-12-04T11:32:13+09:00"
+    },
+    {
+     "title": "[코인시황] 스타크넷 39.00% 급등, 아스터 14.17% 하락",
+     "link": "https://www.etoday.co.kr/news/view/2656825",
+     "source": "이투데이",
+     "time": "2026-12-04T09:14:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "알고랜드",
+   "sub": "가상자산",
+   "pct": 30.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "비트코인 폭락에도 알고랜드 30% 급등…‘양자내성 암호’ 부각",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NdW1tckdwbC12QnJDdHdqWU5uV3VGa1VQSlFVT19qYkdzeXlDSkxOcnoxcXFZSzZMVVA2UHFucDhKbGtuT1ExZk1TaDRLRE5KOXVjc2tSajk?oc=5",
+     "source": "블록미디어",
+     "time": "2026-12-04T07:25:34+09:00"
+    },
+    {
+     "title": "비트코인 무너질 때 지캐시 20%·알고랜드 24% 급등! 양자내성 기술에 쏠린 시장의 눈",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9yRjF5VTlzT3lOWHdNdU9JNnJZTzZjN0JweTd2cEtqOU5fMDlLUGhTamgtUVBlbThWeXJZbXplOG8wMVFIeHpuaHFn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-04T06:24:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-04T13:01:38.770142+09:00"
+}
