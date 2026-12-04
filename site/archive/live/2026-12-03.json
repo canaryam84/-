@@ -1,6 +1,6 @@
 {
  "label": "12월 3일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-04T07:03:08.617990+09:00",
+ "updatedAt": "2026-12-04T15:58:57.356180+09:00",
  "items": [
   {
    "title": "[상한가 종목] 에이엘로봇-케이씨에스 이어 코나아이 등 마감",
@@ -205,6 +205,24 @@
     {
      "name": "삼성전기",
      "code": "009150"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "주가로 읽는 K-뷰티 ODM주: 코스메카코리아 매수 vs 씨앤씨인터내셔널 급등",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB4Z1doU3JBaVpBODZXQnROdFN1V3lVYWJTd3lua202SFpyc3RkRk1VZzF0cExDdHQ0eDhHVnV2d3AtVVBSVGx3VklUNXZKT01mbjdBTGpyN2xYZE5VeDYtSzV5QUlPZ1duRXc?oc=5",
+   "source": "뷰티경제",
+   "time": "2026-12-03T19:06:32+09:00",
+   "stocks": [
+    {
+     "name": "코스메카코리아",
+     "code": "241710"
+    },
+    {
+     "name": "씨앤씨인터내셔널",
+     "code": "352480"
     }
    ],
    "thin": true,
@@ -771,6 +789,20 @@
    "dir": "up"
   },
   {
+   "title": "[마감분석] 하나에어로 16.94% 급등 7800원 마감 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tWU1ZWTl5UWhUM25UVzRhRHY1REdMUzJUN1czaHhWSi1ZMWVrWHV6TjUyWk5NdlhkeVZRc1JBQWQ0U3RoOF9xVS03Zw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-03T15:50:52+09:00",
+   "stocks": [
+    {
+     "name": "하나에어로",
+     "code": "271160"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "코나아이 2만5150원 상한가…하루 고가·저가 같아",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ERk5icmVoZHpCbl8yTks2UHRBdnNNdWRyOXZRYi1jMVFOOVZ2TjU0X3Zwd0hfY0g2MVh2RU03MG1FdUdIcFBlQVNtTm5FLTM3TzhTd3ZRbXljUXRqNnZaVS04c2Rod0hFR1BYcDlB0gFyQVVfeXFMUFZOVllGMXMwZHhHckIwVjJWNjg2X25IWXJySG8wUDJ4b1JXVmk0TEphS2ZRMXhZemM4WTI4c2g2b2RDSHJrODZKUVRoRVo0MU5VdHFOTEtZYmpmOWFVQ0hUQTBfWmk4c0pGak1vck9DTlFR?oc=5",
    "source": "잡포스트",
@@ -1157,6 +1189,20 @@
    "dir": "up"
   },
   {
+   "title": "\"美 전력기기 수혜 기대\"...LS 주가 '장중 연일 급등'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMZzQ5eGJRTElCNExGRnJrdVM4UEotU0JMS2pkanJTWnk5SVFhSml5dGY4NU1DYkZ4QzlUSy1HMVBhbkVoelFaY0FjR2FHQXFuMmVkdDlOYzNpVUxObTY1Y1ZXVDlpSV95Ny1qRWJ5WGs?oc=5",
+   "source": "초이스경제",
+   "time": "2026-12-03T14:28:28+09:00",
+   "stocks": [
+    {
+     "name": "LS",
+     "code": "006260"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "우리넷 장중 상한가 1만1200원…313만주 거래",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5abWliYjBrbmhsdUJwYjdWa2dLTGV6WFNhSUJOZGtoV21jQzE5Ymh5cHF4WWdNcENqMXpqcnBtZXhtZ3hUcU1NcUV5aU9FYUhJVTZ6cHBKVHUzMlZBclRfMEtqZG5kVWIyeGNQSnlB0gFyQVVfeXFMTVEzZmdaRXdHNjZuMW05cUc5M2pmNUhXODFheXF1SEt4d1dTQk9sWTAyVnJXZnZTdUI4M09HVkJhb2ptZ2dEclFnVndveUxZWVhiZkRyQy1KM09lZWgwVHRuNXk0NnQ3TloxRzZRQ3QzZ0t3?oc=5",
    "source": "잡포스트",
@@ -1231,6 +1277,24 @@
    "dir": "up"
   },
   {
+   "title": "에이엘로봇 상한가 직행…두산·벡트로보틱스까지 로봇주 매수 뜨겁다",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hQXJkdnZnSEFMTzBCRDVabGllVnZzV25wZUFROUdvUUdpMU50U2hjZmN3Qm1GQm1Pa0J3R0h6Ty0tQjdIbHg4THNDTHhmQjc0V3MtcGdoekxTZTN0azBqLTBYTWxWWnZkR3NJemRDcUUteEZWU2xB0gF3QVVfeXFMT2FBcmR2dmdIQUxPMEJENVpsaWVWdnNXbnBlQVE5R29RR2kxTnRTaGNmY3dCbUZCbU9rQndHSHpPLS1CN0hseDhMc0NMeGZCNzRXcy1wZ2h6TFNlM3RrMGotMFhNbFZadmRHc0l6ZENxRS14RlZTbEE?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-03T14:11:22+09:00",
+   "stocks": [
+    {
+     "name": "에이엘로봇",
+     "code": "471800"
+    },
+    {
+     "name": "두산",
+     "code": "000150"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "대창, 주가안정 위해 30억원 규모 자사주 취득 결정",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzSk5pMUthN052T2F0S2p2cXdaeVBGZWxQNTlSNnlBZFU3VEVGbW9NOGwtNlFqR2Y4M2hKakRvQnVlRV9JMVNkODg0T2tEZ2F0cVdNOEpseTFOZlJDNU9MVFlkSWl6TkFTQk1RVF82bXFHYXM?oc=5",
    "source": "데이터투자",
@@ -1267,24 +1331,6 @@
     {
      "name": "기아",
      "code": "000270"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "에이엘로봇 상한가 직행…두산·벡트로보틱스까지 로봇주 매수 뜨겁다",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE50Ti1rRFBCcEFuY0FGR2pRZlV4MVBCZDQxVVJzMm9McWRTREpMRXh4bS10eEpXY3VwbkxsaXZkb1N5VTBES19wOU44b3BfY0ptVzk2V2lMdEhwbjl6RVRhZzhIbjNMLWYweXNHTDFIY1ljNkHSAXdBVV95cUxPYUFyZHZ2Z0hBTE8wQkQ1WmxpZVZ2c1ducGVBUTlHb1FHaTFOdFNoY2Zjd0JtRkJtT2tCd0dIek8tLUI3SGx4OExzQ0x4ZkI3NFdzLXBnaHpMU2UzdGswai0wWE1sVlp2ZEdzSXpkQ3FFLXhGVlNsQQ?oc=5",
-   "source": "핀포인트뉴스",
-   "time": "2026-12-03T14:04:05+09:00",
-   "stocks": [
-    {
-     "name": "에이엘로봇",
-     "code": "471800"
-    },
-    {
-     "name": "두산",
-     "code": "000150"
     }
    ],
    "thin": false,
@@ -2115,6 +2161,24 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] 알멕, 오르비텍 항공사업부 인수…주가 24% 급등",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YN0lMX3JZUUVRYnhEUjE4QzcwS3JncDJkOXR1Z3pvWThrQW9yWXQ1XzZWQXBVUktIdkF0LWkzQ1pJeU1MeUo5NkZfRDlZaFpHbFQ1amYxNEpjNTU5STdzZWxpQUthSVV3THfSAW5BVV95cUxNRV9QdHNwQ0lRU1FXRGVQcVBObWhPUXlLX1N0R3MtSWlkU0pRRnN4R0xnb3VGQlg0ejJWU0pGWTZOTFRhLUdoRzdPcGVGemVwZkZfX3E3VktKSi00eV9VcmdXNjVicFRiSnVCaURSZw?oc=5",
+   "source": "뉴스드림",
+   "time": "2026-12-03T09:54:04+09:00",
+   "stocks": [
+    {
+     "name": "알멕",
+     "code": "354320"
+    },
+    {
+     "name": "오르비텍",
+     "code": "046120"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 우리넷, 양자암호·광통신주 강세에 9%대 상승",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vM1R6dURNd1ZuOUlaZGgwSVd3Y1hfQ1VsUU5abHVta0N3b0Y0OG5YQnpLaXhsN09uNEFmWFk5TlpFZDlZT19memNBTm5JSHVqWGtHcGtGeG4xdw?oc=5",
    "source": "브릿지경제",
@@ -2253,6 +2317,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[리포트 브리핑]인제니아테라퓨틱스(Reg.S), '이제 Tie2 확장에 주목' 목표가 40,000원 - 신한투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41cTdGOTVvcl85MEc3a0V1TVU0R3JJS2dkWUxaZEFoWUFHX2xxT3Zwc252ZDdvV3JsLUQ4UkpaZFhXS1h6ZzlBY04tX0dpa3dDZHVwOGtJaXE1c2NV?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-03T09:42:00+09:00",
+   "stocks": [
+    {
+     "name": "인제니아테라퓨틱스",
+     "code": "950260"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "코나아이, 지역화폐 예산 확대 수혜에 상한가[종목NOW]",
@@ -2803,6 +2881,24 @@
    "dir": "none"
   },
   {
+   "title": "에이전트AI 상한가 근접·오르비텍 급등…에너지장비주 매수세 확산",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Id29LYnFFU0hSWUhJWjBITGNiV0FNc1RyR1pvUjZISXUxMGJ4XzV5TnJHcUJnaHNXUldvdGp6NkpFQXZuMzF0cU92cTVRbzlUeEdlTUR5ZWNyWU9PMm5XNE0xWTNvQTl0N3k3RldOLXNFaS1MWDVF0gF3QVVfeXFMTkh3b0ticUVTSFJZSElaMEhMY2JXQU1zVHJHWm9SNkhJdTEwYnhfNXlOckdxQmdoc1dSV290ano2SkVBdm4zMXRxT3ZxNVFvOVR4R2VNRHllY3JZT08yblc0TTFZM29BOXQ3eTdGV04tc0VpLUxYNUU?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-03T09:22:58+09:00",
+   "stocks": [
+    {
+     "name": "에이전트AI",
+     "code": "060900"
+    },
+    {
+     "name": "오르비텍",
+     "code": "046120"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "유라클 주가, 상한가... 이유는?",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93Tm5mNFkzeVZNdkVBTW8zQVZIa2s4eEhheUMzVnBSOXpvR2ptYThMWWhYWjRRMGpzclpfVi1VeWlzbzl1dThGOHRLOGJQWFpvMmxCMXJ2a193eGFXeVROZGdTcDZCdm1ETXc?oc=5",
    "source": "금강일보",
@@ -2828,24 +2924,6 @@
     }
    ],
    "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "에이전트AI 상한가 근접·오르비텍 급등…에너지장비주 매수세 확산",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtVkFrWVppMkk1NzlrUnd2dXhLYzE2UnBfbGNBVmlkRU5XTWNnQkp5NjR3enJER1hudDRkQ3N1Y3F5MnQxcExldGxISEhlMlQzcE5SVFQ2ZWlLdllNV2pEVEh3clRUTUxUUmFmcTNVSTZ0ZGvSAXdBVV95cUxOSHdvS2JxRVNIUllISVowSExjYldBTXNUckdab1I2SEl1MTBieF81eU5yR3FCZ2hzV1JXb3RqejZKRUF2bjMxdHFPdnE1UW85VHhHZU1EeWVjcllPTzJuVzRNMVkzb0E5dDd5N0ZXTi1zRWktTFg1RQ?oc=5",
-   "source": "핀포인트뉴스",
-   "time": "2026-12-03T09:17:59+09:00",
-   "stocks": [
-    {
-     "name": "에이전트AI",
-     "code": "060900"
-    },
-    {
-     "name": "오르비텍",
-     "code": "046120"
-    }
-   ],
-   "thin": true,
    "dir": "up"
   },
   {

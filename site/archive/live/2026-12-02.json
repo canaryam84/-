@@ -1,6 +1,6 @@
 {
  "label": "12월 2일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-04T07:03:08.617990+09:00",
+ "updatedAt": "2026-12-04T15:58:57.356180+09:00",
  "items": [
   {
    "title": "케이지에이, 2일 상한가 마감…1066원",
@@ -349,6 +349,20 @@
    "dir": "none"
   },
   {
+   "title": "[증시다트] 현대차·기아 목표가 동반 상향…실적 온도차에도 ‘로봇 프리미엄’ 커졌다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lYWZ2b3Q1QWtBQXpXN2tyZUQ0MTlvN2p6TVBRWFd5ZmZRMXpMRU15YXVFaGk1dlZrLTVLQkdzaXQ1MEJlWEg3NHp0VnYtNUJzRnFiVA?oc=5",
+   "source": ":: 위즈경제 ::",
+   "time": "2026-12-02T17:00:00+09:00",
+   "stocks": [
+    {
+     "name": "기아",
+     "code": "000270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "최윤범 회장, 고려아연 주가 하락에 메리츠 담보 추가 제공 [시그널]",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNVR0QWE4RGJfU0Raak9ic19fMGJZRFJMbU5NSmlTTWxlZThlYzJGZi1sakU1clB4cFlyaGNQdU5JdjRSUFIyOEpvLTVfWW5yZFRILTdB?oc=5",
    "source": "서울경제",
@@ -361,6 +375,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "[특징주] 석경에이티, ‘로봇 눈’ 렌즈 소재 공급 소식에 상한가 직행",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vOC1KZ2ROanlLcTBoeFZZajdPTXM2bnJIVVJQYnFiamxKbkdiR0FJcFJTX0VKNjZTYTljWExHQnhiSHlrbTZKSE40YnM5V180NVJOWkxGQ3RvVWVIRW5LUDZGNDFRM2RpQnc?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-02T16:50:03+09:00",
+   "stocks": [
+    {
+     "name": "석경에이티",
+     "code": "357550"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "선도전기·대원전선우 상한가…AI 데이터센터 전력망 투자에 전기장비주 '폭등쇼'",
