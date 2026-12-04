@@ -26,7 +26,7 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 12,
+   "newsCount": 11,
    "articles": [
     {
      "title": "[마감분석] 엑스게이트 22.63% 급등… 3만 1,700원에 마감",
@@ -283,6 +283,22 @@
    ]
   },
   {
+   "name": "그린리소스",
+   "sub": "코스닥 · 402490",
+   "pct": 23.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 그린리소스, 장중 23%대 급등세 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aaWh3RkNsSXBDNF9CNnFRaWY1bU9VMll2bWpXM3IyRGxaemo2eHBUZlRCVHlDa2UyZTdkbVYwQ0hiY3ZzQTFpcDktbw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T10:23:12+09:00"
+    }
+   ]
+  },
+  {
    "name": "한컴위드",
    "sub": "코스닥 · 054920",
    "pct": 22.0,
@@ -359,18 +375,40 @@
    ]
   },
   {
+   "name": "LG씨엔에스",
+   "sub": "코스피 · 064400",
+   "pct": 19.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "LG씨엔에스 주가 19% 급등…VI 발동 이어 9만원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxWUNxQ3BlbHFGdDF4Qk9ZYl91cDNSWTBFQk9XcmZjYzRNRnZqRENlSkZ0MHpOcG1qZ0E1bmdTV1l6aEZVMU1pcm1hYklhamNzeElDMVdxM3dlYkVoTk5OYjFKX3BfN0tx?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-04T20:08:02+09:00"
+    }
+   ]
+  },
+  {
    "name": "파수AI",
    "sub": "코스닥 · 150900",
    "pct": 18.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 3,
    "articles": [
     {
      "title": "[마감분석] 파수AI 18%대 급등 1만90원 마감",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rd21GODhSenV3WDRlV2pkTDVrbW43TDNYU1VYVUdhS3BFSXpTcWlXX3l6T1VxWVZUNWhYR25iU2lYU0ZJbldqU1djVTRGQ1VBbDdz?oc=5",
      "source": "شبكة تواصل الإخبارية",
      "time": "2026-12-04T15:50:02+09:00"
+    },
+    {
+     "title": "[마감분석] 파수AI 18%대 급등 1만90원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqM1dyV0g5TkIyLUlWcU1LN2hDSmgySlkxektYWkRyeVFyVTJLN0dfSVEwNERNbUoxY3ViLUZiUS1DMDBPQkYwdEc0MA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T15:48:30+09:00"
     },
     {
      "title": "엑스게이트 주가 장중 27%대 상승, 미국 보안주 강세에 파수AI도 17%대 강세",
@@ -419,5 +457,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-05T01:18:38.616323+09:00"
+ "updatedAt": "2026-12-05T04:42:21.924535+09:00"
 }
