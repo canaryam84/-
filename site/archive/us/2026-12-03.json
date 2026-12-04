@@ -4,20 +4,50 @@
  "indices": [
   {
    "name": "다우",
-   "pct": -0.0001,
-   "text": "하락",
-   "source": "서울신문",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5UOFo1Yzg4V2lTb0h0QTJ0WU1Ec0VkdVV4SHdocUFoQzVDalQ0TlgzVU5aVXh2NmtLZmJ3SkszemNQdXBsaEJ6ajFLQUY1ZXRSdmFNWHhwMEk2c2hiQlVJcW9vVGFjdUhqY2Vnck50WGZZajY3Z05QclhDSENJUQ?oc=5"
+   "pct": -0.2,
+   "text": "-0.20%",
+   "exact": true,
+   "source": "퍼블릭타임스",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9idVZMcWJyNWpENzNTMk11YU5mZHh6LUxCcWd0MlVyeXRvYzNCY0c5OFk1STl2d3NJNjhKZW5Fb25rMmx1Z2tGRU9UdUpOYkQ5bkZIVGlITC0wZnFla2JIR19ILWVWb3Jya2fSAW5BVV95cUxQX0Jla0plUWdZd1NGNzB5ZTIwODRnLTNKN2xxR3BNWUxxekFxWTRiNXlaSVU2NU5jS1VVTHlfU3Z2eVlHWFZNb0Q2alUwbnBuMjYta1VfYzJJXzNfUjdTLUQ1OXFlZW9aM0tVQ2Fhdw?oc=5"
   },
   {
    "name": "나스닥",
    "pct": 0.34,
    "text": "+0.34%",
    "exact": true,
-   "source": "이투데이",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ucXdQS3JiWjQ3d0JjWEVqXzNsZ3hITHR4NG04aFQtelN5WWw2QWJMZjZ6YktYN2Z6NURRN2R1YjJma3hXV3AtRTRXRTZ2S21tVEd3aQ?oc=5"
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2blA0N1pINlI1Y3QzY0dEbHRQTmRHc1Zjb3ZmTENxYnNMTksxbGpsQUphMTJoc0xaNDEwNTFleHQ5Xy1VeFFXbUVMdlM3RXhON3lNT0NQU1RrTmF6UWtuUjB6ODg?oc=5"
   }
  ],
- "items": [],
- "updatedAt": "2026-12-04T06:24:22.321068+09:00"
+ "items": [
+  {
+   "name": "대비",
+   "sub": "미국 주식",
+   "pct": 30.76,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[미국 특징주] 넷스코프, 실적 호조·연간 전망 상향에 전일 대비 30.76% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yNmlrZlhEU2pMMEdCYUxzc2VHVkE1ZWxMWEM1YlNYS1gzM085MnJCSVFwenlBQW03blZzMXkwcGtCVnFRRmVUMzdfTVBoOXdaX0xnbG930gFbQVVfeXFMT09oQ1R2ZEdELWtCLVRidnhsMGJqaXV3NEJFc29Fbmhib2NoUGNDbHhMczZqUmFJQ2hVSjluYVc1d0NNcWpYbDd4TTJ1ZEhDd1Y0N000RGZGSGdLOA?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-04T07:51:15+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Netskope",
+   "sub": "NTSK",
+   "pct": 28.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Netskope shares jump 28% after earnings beat, with AI security helping growth",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVBycjFPZXUyUmd0UzdMd3RmRGJTSEZwVWdFSndILTZqbXAxcFdsXzBnU2JRbWZPcndZVllIXzlGc3M5Tm82UHk4U2VjTjhUQ1ZfZDU5M2V5RXpwcXNna08yeFZ1ajFJNzJwX2FJMlVLbnBtRm5GQ05VZjhuQWhSZ1NheGVHbGV0OTZUbE9iVnUxWjIwYlpBOGl3UjhEODZEM2JYX0RKOEx5RVUza2c?oc=5",
+     "source": "Superpower Daily",
+     "time": "2026-12-04T06:36:18+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-04T19:57:53.123218+09:00"
 }
