@@ -1,0 +1,423 @@
+{
+ "label": "12월 4일(금) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": -5.01,
+   "text": "-5.01%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVnlxeGRiVlQteEtPT2N5eV9QSC1NdEdBeFEtbXp3T0VWVEcxMmpQUExaYWlmR1NYeEs0ZWNvbTFVWjZJRkhzZ0VBLWRrNjI5YVJmWWRDV3FkOHMyemhjVHFzdnpoTVU?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": -5.92,
+   "text": "-5.92%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UTENDMnRCdkd1WlpxOUY2X2lfYnRzbGFnQ054NVZVY3BVVkpnamJ0RF9TaXRqWmtoemtDVTFWUHdrMWcyY0UtNl94VGw5T25kNmF6OE84emtYdDZqTjFZMHV2UGpxRWc?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "엑스게이트",
+   "sub": "코스닥 · 356680",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 12,
+   "articles": [
+    {
+     "title": "[마감분석] 엑스게이트 22.63% 급등… 3만 1,700원에 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QSV9BcG1wSFdLQUJxVlNUT1V1c2ttWWJ3c0VmanpLdnVuNU1MREJTV3JuMTktZXQzeUpQZU1nOHktSXY3bXM5cGhqWWdqOTJHRW1n?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T15:54:01+09:00"
+    },
+    {
+     "title": "[특징주] '양자컴퓨터주' 엑스게이트 '사이버 보안 위협' 우려 영향 +24%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wWG8zVGdNaGZONlVJMkxyclRQVGVxa0RmQVJreXQ5TFpyZm9fNHZiLXZpRTRCUV96ZkRxTktqSE0zOUV3N1o3SlZ0SzRCTk14R0pacFpyTThkNWg1cHNmWjV2UDZsb0hkOXdCSk9n?oc=5",
+     "source": "전국매일신문",
+     "time": "2026-12-04T12:35:29+09:00"
+    },
+    {
+     "title": "AI 발 암호 무력화 공포 확산에 국내 양자·보안주 일제히 급등…엑스게이트·라닉스·파인텍 상한가",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRDVBSWpfbml2clh4ZWRxOS1DbVk4S0Fhb3VTdUdoaXYtekpKRXh6WjFROU1BeTk3OUFUaVRKWlJFU2xnSno1UFZ0T3ZTcm1acnVYMU5GSWZFbWRYVS1IQVRKUTFKNnpGOGQxcQ?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-04T11:08:47+09:00"
+    },
+    {
+     "title": "미국 양자암호 전환 권고에 엑스게이트 등 보안주 줄상한가",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKdEYyMHoyMlFGOU43VURWZFV1dEg5NnUwckQtOVdfaG9UTEFta1dJUkdFNi1PU2UyeE1lSk1lNExMbjNVeEc1VmJ3NE0ySEVMTGRUWVRWMFU5eV90bjN4Qy1ZWGtMaTZQRGt4ZlVpamM0V1E?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-04T10:53:47+09:00"
+    }
+   ]
+  },
+  {
+   "name": "라닉스",
+   "sub": "코스닥 · 317120",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 8,
+   "articles": [
+    {
+     "title": "[오늘의 특징주] 라닉스 상한가…美 양자암호 전환 권고에 보안주 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfWllBS29DSS1KU0FyWk5yR3U0UXlQNlJuWG5LSVpVenpnbV9CUE0yM0tmVTF5eWRmbU9wZFNUZVNpWWNFR0dGUjZDUmFFeXltUVhGNkZLVDB6V3JBQ0NwVWhrLUY?oc=5",
+     "source": "https://www.ppss.kr/",
+     "time": "2026-12-04T17:50:33+09:00"
+    },
+    {
+     "title": "라닉스·파인텍 나란히 상한가…양자암호 테마에 폭풍매수",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43UU5nSXBTTE1fRVBZRzFhUHdhWUR6X0lFYnI0UDA2VFVkYUUyOFNpMjFESGJZWHh3Z2M3cjVzbnN4WDY1NEhiYmo1bTdDdkVwN005WmFRVllsLWNUNzhyd3BrTlBuMVllRVdLM2ZUMTJWMTRZbEZR0gF3QVVfeXFMTjdRTmdJcFNMTV9FUFlHMWFQd2FZRHpfSUVicjRQMDZUVWRhRTI4U2kyMURIYllYeHdnYzdyNXNuc3hYNjU0SGJiajVtN0N2RXA3TTlaYVFWWWwtY1Q3OHJ3cGtOUG4xWWVFV0szZlQxMlYxNFlsRlE?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-04T12:23:13+09:00"
+    },
+    {
+     "title": "AI 발 암호 무력화 공포 확산에 국내 양자·보안주 일제히 급등…엑스게이트·라닉스·파인텍 상한가",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRDVBSWpfbml2clh4ZWRxOS1DbVk4S0Fhb3VTdUdoaXYtekpKRXh6WjFROU1BeTk3OUFUaVRKWlJFU2xnSno1UFZ0T3ZTcm1acnVYMU5GSWZFbWRYVS1IQVRKUTFKNnpGOGQxcQ?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-04T11:08:47+09:00"
+    },
+    {
+     "title": "AI·차량용 반도체 수요 확대에 시스템반도체 폭풍매수… 라닉스 상한가 직행",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43c1FyWXB5dHhpakNnZ3E5aHJFcGJFZU11MEl1VnJBYWVjbzRSTmxaOEZoNlN1UWtjblgtNWFXRUJGUGJSY0R6WmVqLUtscEdTLTVMd3g0N21EWjFqWUd4aE1wcmxXVlFLMU14dXg0MXhuWUXSAXdBVV95cUxNd3Z3dU0zNWJuS1J2NU96UW9uRmJ4WVROd1NHYzNJNnFoc1R3S25SRUpIZDFvVXA5bFB2UjAzX3pqMzJFVWF4bE40VDBRX19LREJmcGpuZmNiY3hDX0o5NnpTa3J3NUQxTUpFRWxpUEdEM3BSOUZibw?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-04T10:10:39+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코나아이",
+   "sub": "코스닥 · 052400",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "코나아이 주가 21% 급등 뒤 하락…2만4050원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rVV92Q1VqQzBKbWRHSUdkZkZ5LWR1VDg0SkJlLVNfQ3FXNmltV2lRQkZxM2JqYy1MVkgtSF9paHg3cUNtSTRmWnVnMGM1NGpVNEk0?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T16:21:02+09:00"
+    },
+    {
+     "title": "코나아이 주가 21% 급등 뒤 하락…2만4050원 마감 : 금융",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qM3BFbGZZa1dKbW1ZcFdBMEM4SjVpZGJXb3BNX1RQcldPTkFlaS1uamtPZk5uWE5WS1BGaDZETl9jOG90cGsxQ0E2VQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T16:15:24+09:00"
+    },
+    {
+     "title": "코나아이 주가 21% 급등 후 하락 마감…지역화폐 예산 확대 호재 소진",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZT3N1Q2tpNHpsNHFfcDdhZ0FJeHgwNHg2UzY0UWR6ZlB0VUNWd3pZcEpmXzNsR3k3N3hhZ0ZMQ0FrM2xsTm5ST19mSS03YnZTdE5DSy1CLUsxV2l0MzlLM2JTZE9WbXNIVzEzbXFNVEJxMms?oc=5",
+     "source": "스페셜타임스",
+     "time": "2026-12-04T15:51:04+09:00"
+    },
+    {
+     "title": "[특징주] 코나아이, 지역화폐 예산확대에 21% 급등후 하락 마감(종합)",
+     "link": "https://www.yna.co.kr/view/AKR20261204043951008",
+     "source": "연합뉴스",
+     "time": "2026-12-04T15:45:03+09:00"
+    }
+   ]
+  },
+  {
+   "name": "신성델타테크",
+   "sub": "코스닥 · 065350",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[마감분석] 신성델타테크 상한가 기록 4만2500원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPOHB3SmRNSlB3VEtHRUNORDdHZUZKbTZ1SkF2SWRIY2ZPZEdBUTNoZXRnYXl6NHlyQVRTdG1tUlNxLU5XTnFnZlROaWhBclRaeWc0?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T16:09:17+09:00"
+    },
+    {
+     "title": "[마감분석] 신성델타테크 상한가 기록 4만2500원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXSkZPeHIySDdlV3ZCMUs2V3dvTGM0YUFIVGJlX256eGtCYmxKTG0yTkxoRUNzV2VpU0RXRml0VTVLQXphZ0tvUExjdw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T15:47:24+09:00"
+    },
+    {
+     "title": "신성델타테크, 장 초반 상한가…4만2500원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QOUFKVHRKU0tFZWFwSUd0TS1Vc1Z1b3BaQjF3LXZwc0NLUzlIbGpzWlM3eWx3TkNuQXVBaWVRbVhhRGNUb2YxVmdnc21sT2RLZDVtVU5Xa25MT3I2ZnNKZ2VrTjRDdw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-04T12:34:50+09:00"
+    },
+    {
+     "title": "[속보] 초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-04T09:42:24+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코위버",
+   "sub": "코스닥 · 056360",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[특징주] 코위버, 장중 상한가 8800원·저가 7690원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZOEI5V2RHYU8tUFdEOVVra2JPZW41RWx3NER1TWlmLWhSSzM3RnA2Q2FLMnNJSXhEaWVTbGlQSmwzNWVjR3lFazVzUmRWNXlYS3FGVVpXU0lZT0x5amJOb1RWNlZEQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-04T14:03:55+09:00"
+    },
+    {
+     "title": "[특징주] 코위버, 16%대 급등하며 7,900원선 상회 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KLVMya0d2NklQWWJOYldqcWN5VHZSeUk0UUNiTGJhNktEQzFibUZ5RF9CTmlIcXpibFhibS1ibUY0QWFjNFNlZkJESQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T10:23:58+09:00"
+    },
+    {
+     "title": "[특징주] 코위버, 양자암호 테마 1위 급등 속 25%대 치솟아…전일 이어 후속 상승 지속",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nQzNUUGh4SmlQTDVCWVo4YllKb25PT3p1Y2dabklQSjJ6LXFTS1NoeHJrVE1pZWZfY2c3YThiUTd6ekRvRUVUN29EQzdiWmFkVEtjMFJzY2lnTktZMzFEa0lONmh6Ml9oMThwRA?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-04T09:26:16+09:00"
+    },
+    {
+     "title": "특징주, 코위버-양자암호/양자컴퓨팅 테마 상승세에 18.02% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHSG10TjlQZHUyaWUxREk2LUd5eVFJMG9vdWdqOFAxZ3lHVEtOR2J5dVJLbXU1LXZWQjhpY1c4MHVzaWJQaFhtMG0ydHhEd2tsZ1E?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-04T09:24:51+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파인텍",
+   "sub": "코스닥 · 131760",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "라닉스·파인텍 나란히 상한가…양자암호 테마에 폭풍매수",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43UU5nSXBTTE1fRVBZRzFhUHdhWUR6X0lFYnI0UDA2VFVkYUUyOFNpMjFESGJZWHh3Z2M3cjVzbnN4WDY1NEhiYmo1bTdDdkVwN005WmFRVllsLWNUNzhyd3BrTlBuMVllRVdLM2ZUMTJWMTRZbEZR0gF3QVVfeXFMTjdRTmdJcFNMTV9FUFlHMWFQd2FZRHpfSUVicjRQMDZUVWRhRTI4U2kyMURIYllYeHdnYzdyNXNuc3hYNjU0SGJiajVtN0N2RXA3TTlaYVFWWWwtY1Q3OHJ3cGtOUG4xWWVFV0szZlQxMlYxNFlsRlE?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-04T12:23:13+09:00"
+    },
+    {
+     "title": "AI 발 암호 무력화 공포 확산에 국내 양자·보안주 일제히 급등…엑스게이트·라닉스·파인텍 상한가",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nRDVBSWpfbml2clh4ZWRxOS1DbVk4S0Fhb3VTdUdoaXYtekpKRXh6WjFROU1BeTk3OUFUaVRKWlJFU2xnSno1UFZ0T3ZTcm1acnVYMU5GSWZFbWRYVS1IQVRKUTFKNnpGOGQxcQ?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-04T11:08:47+09:00"
+    },
+    {
+     "title": "[속보] 양자암호·양자컴퓨팅 관련주 급등…라닉스·파인텍 상한가, 美 PQC 전환 촉구 주목",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JMDB5MzR2M1lDQ1BpQkRkVmpEUDdwa3R4Nk82dGNrTkJqbDFxVjVqUDVNMWRGRUZXMzZmaUJYRkd1QjA1aG5wREhfV0tFaGZOM0RKZHVHZ3h6NW1mQnpFU3VidmI0TTlm?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-04T09:46:57+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국정보인증",
+   "sub": "코스닥 · 053300",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 한국정보인증 상한가 기록 8420원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9HeEN2Mk1oN01YRnFhOTFlemI4eDVtZHEyZExIOFU4bHAzVXpVbjd0X1h1bzRLOWRZYVdpS2lFcGEtV2g5SXRrVjVrV19fdXdtcllZ?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T16:08:05+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파워로직스",
+   "sub": "코스닥 · 047310",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[속보] 초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-04T09:42:24+09:00"
+    }
+   ]
+  },
+  {
+   "name": "퀀텀레일",
+   "sub": "코스닥 · 070300",
+   "pct": 23.01,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 퀀텀레일-유심(USIM) 테마 상승세에 23.01% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9XdmZ6UllzdTlWa1dRc2kwakVoZjBXWGZ2RmpremtPOG5pc2k4bmFiT004X1FWVmpHWWsxVjdhTXJ3TjEtcmc?oc=5",
+     "source": "매일경제",
+     "time": "2026-12-04T09:25:39+09:00"
+    }
+   ]
+  },
+  {
+   "name": "부산산업",
+   "sub": "코스피 · 011390",
+   "pct": 23.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 부산산업, 23%대 급등…부산시 역대 최대 국비 확보에 수혜 기대",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xSmlsLWxBSTFyM2pRLWFQRmxGMmZnOEFwRHRnVEIyMHZTN1hUeURjWGZmazJmc0R0UXcyQW9DOHJqRnQ3c0JQLWxFcE9JWFdpVHFYcA?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-04T10:50:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한컴위드",
+   "sub": "코스닥 · 054920",
+   "pct": 22.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[마감분석] 한컴위드 22%대 급등하며 5900원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XWVNjekNUTVkzRWR2bDdtMFM5X3VBZTVtT3BxMDU4R1pmV21WM0pUUVN1VWdsU21YazhJTkNhY3o3cGhDR3hXblpRMHhsUERrZFJz?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T15:52:02+09:00"
+    },
+    {
+     "title": "[마감분석] 한컴위드 22%대 급등하며 5900원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDbl9sR19CUHgzUWVCWGNLZkFyRVpJb283WUdaSzFMX216Y3I5d05wLXpBRnpwdUdyTExmSDBtdHFOOE9Wd3RLMzVURQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T15:48:14+09:00"
+    },
+    {
+     "title": "특징주, 한컴위드-양자암호/양자컴퓨팅 테마 상승세에 15.2% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE14M040S0tOQzhSZGlrVEF1a3hxb0p6Y2FmYWQ1TGo1Qi1oOGg5TDVsQzZSVWRjY1dYSlBMMHYxWHc5Yk5sRmdVT3I1M2NMenlLRmc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-04T09:24:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "티이엠씨",
+   "sub": "코스닥 · 425040",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 티이엠씨 장중 20%대 급등 1만3000원선 돌파 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KWERuWHlBanprWFVsd2JITFJKZUF4dGVXbHo1bWM5TVlPTG9Lakh6cjY3T09Yc0pxcTVhdDE3NHY2Yk5yODdEaGd2dw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T10:23:51+09:00"
+    }
+   ]
+  },
+  {
+   "name": "하나에어로",
+   "sub": "코스닥 · 271160",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "하나에어로 20% 급등…코스닥 시장서 강세 흐름 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9neU4xeEJ6ZV9tcldud2lxRVlQV0VSaHY1Wm95b0U0NjI5VlBvRGFwaGpzSUtHdGhYaFpnLXVfd0dJa1YtbnR1Ty1vQQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T10:23:20+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지니언스",
+   "sub": "코스닥 · 263860",
+   "pct": 19.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 지니언스, 美 PQC 전환 권고·보안주 급등 속 19%대 강세…후속 상승 지속",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JQTZJRjlmdWFVNE9iS2xBLUxZdS1aa3pXUWtMLTJ2Ri0yeFlrT0pzQ1YwUkl4WVU1eU5oVU1LMEZ0XzEtT1ZsSHBUd1JWVUJZNFRkaGpHYWNsZnMzcmZJM1Bjek9QUVhVcER4Ug?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-04T09:47:17+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파수AI",
+   "sub": "코스닥 · 150900",
+   "pct": 18.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 파수AI 18%대 급등 1만90원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rd21GODhSenV3WDRlV2pkTDVrbW43TDNYU1VYVUdhS3BFSXpTcWlXX3l6T1VxWVZUNWhYR25iU2lYU0ZJbldqU1djVTRGQ1VBbDdz?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T15:50:02+09:00"
+    },
+    {
+     "title": "엑스게이트 주가 장중 27%대 상승, 미국 보안주 강세에 파수AI도 17%대 강세",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vMmpCNFpqUjFqNFpRQ2hfSWpPZHZkWmJhM3ZhaGt0V2FLZWotSm9vcmxwaC0yMGxHSGR5eERha1NPQUV0WGs2LUZsbDdzRWJpZ28wOXpaSWZxOHp4aFFiMEdTYkl0VTlEVGdBTlpGU1Y3Y2c?oc=5",
+     "source": "비즈니스포스트",
+     "time": "2026-12-04T10:03:07+09:00"
+    }
+   ]
+  },
+  {
+   "name": "알멕",
+   "sub": "코스닥 · 354320",
+   "pct": 16.26,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "알멕 주가 16.26% 급등…인공위성 테마 강세",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1jYzY2MDFjN1R2OUp3Unk0U0NDaFFzaVRtWUxidTNGcmtkZmI5aWxfOHJ5Zkl1ZldWemdBaDBZS2ZqNWZjeW1kTl9peVl1cGRSbEFN?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T17:34:03+09:00"
+    },
+    {
+     "title": "알멕 주가 16.26% 급등…인공위성 테마 강세 : 한국증시",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qRUNsWE0yRVFzWGhFNjlnaGluVjJJVEVjYWI3Rl9EaXd4aWszd3poVnNWQzNDRXhqbUpxMDdQYkRVNzNNUXFKem1PUQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-04T17:30:54+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국첨단소재",
+   "sub": "코스닥 · 062970",
+   "pct": 15.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 한국첨단소재, 양자암호 테마 1위 급등 속 15%대 강세…후속 상승 지속",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lZEwyVmhmY1B1eEhDV00yR0Y2U3ZyT3lmdXE0cFdnRHFuWkdGQ2xVZ1I0RVlLUkN4VUNaQXhJX1VTRUkxWE9pN3A4T2lETkl2Z2NiVUxTWEwtM3M2dnd1YzBNd2JLcHYydnNzQg?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-04T09:31:03+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-05T01:18:38.616323+09:00"
+}
