@@ -1,6 +1,6 @@
 {
  "label": "12월 4일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-05T22:30:22.131957+09:00",
+ "updatedAt": "2026-12-06T01:00:00.155750+09:00",
  "items": [
   {
    "title": "골드만삭스($GS), UBS ‘매수’ 상향…목표가 1010달러",
@@ -201,6 +201,34 @@
    "dir": "up"
   },
   {
+   "title": "[오늘의 특징주] 라닉스 상한가…美 양자암호 전환 권고에 보안주 급등",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfWllBS29DSS1KU0FyWk5yR3U0UXlQNlJuWG5LSVpVenpnbV9CUE0yM0tmVTF5eWRmbU9wZFNUZVNpWWNFR0dGUjZDUmFFeXltUVhGNkZLVDB6V3JBQ0NwVWhrLUY?oc=5",
+   "source": "https://www.ppss.kr/",
+   "time": "2026-12-04T17:50:33+09:00",
+   "stocks": [
+    {
+     "name": "라닉스",
+     "code": "317120"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "홍라희, 이재용에 삼성전자 주식 2조 3208억원 증여",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1iU2ZYaHlLRWRhS25jREF2U3NuZEVjdVBscmZiSTlldmJmOTJ2RUFlY1U3T3lZb3hlOG16ZzhMUGZCa29XUWVUZkRWeUJKdmVKNVRJZHRkc0cwY0dnOEc0ZEltV3Q3czh6Slp6TE9VendIdw?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-04T17:39:03+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "[마감분석] 삼성전자 6%대 하락 18만 8800원에 거래 마쳐",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Qd0tSLU9kQUhnR2NaR1pyQm5yTU90MVpLclFhT2k5NzFnQzhreE1RbXdJUDI0VTFzcW1xX1Rzd0VSeEVRZENHSDYzbEsycHFWMjZV?oc=5",
    "source": "شبكة تواصل الإخبارية",
@@ -240,6 +268,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한국정보인증 주가, 12월 4일 애프터마켓 8,420원 29.94퍼센트 상승 장중 상한가",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IUmpwUVk3U0VCMWJlM3JJcVJ6V2xqTjQ5ajJTZ1JYNXR3QUdtel94NW9FVVZpVWd1enlGUWhmUEVnb0phcW1qT1U5RllQWmtIS2lsdGUtUGhIX2ViMlFZNGZWbDRlQVpCdG9ZRHN1RkxWdw?oc=5",
+   "source": "중앙이코노미뉴스",
+   "time": "2026-12-04T17:30:24+09:00",
+   "stocks": [
+    {
+     "name": "한국정보인증",
+     "code": "053300"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
@@ -571,6 +613,20 @@
    "dir": "up"
   },
   {
+   "title": "[마감분석] 그린리소스, 17.92% 상승하며 6,120원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92WUlYb1c4ZnJ2aE01MGwwUlBmUnNQY0xsQlZaTWFNa1hJVXE1YW9WYVU2T1VLUlc1OE95bDEwdzltUjlCVjhjQmNISnVYNkZzMk5J?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-04T16:03:11+09:00",
+   "stocks": [
+    {
+     "name": "그린리소스",
+     "code": "402490"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[마감분석] 스피어 17%대 급락하며 2만1500원 마감",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnMF80QU9IX292aGRtVXJOTHA1d0M0MVJTWXVaT1RUcDNBS3dXblJBRmZla21zN3Jzdy00c083VDlVNnFaTkVvY0tWOVVsVkstcmFZ?oc=5",
    "source": "شبكة تواصل الإخبارية",
@@ -737,6 +793,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "[마감분석] 두산에너빌리티 9%대 급락 4만9500원 마감 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1paEhHSnBzUzJremtaMDdNSUZWWkxKUVRTQk83a3h5ZXpIMnRGbmxCLTVzN1l1VFdmaG9qTFJHZGNRV3l0TDRGM0wtaw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-04T15:49:37+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "[마감분석] 신성델타테크 상한가 기록 4만2500원 마감 : 기업주식정보",
@@ -1343,6 +1413,20 @@
    "dir": "up"
   },
   {
+   "title": "오파스넷, 2898만원 규모 자기주식 소각 결정",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fbHk1enlnbjhxY2xPcVFFdENxeU5Jc1lSQmlVMTBNTG5nU2dXZ19IUkJ6c1MweDIxWGZXdW5Vb2IwU0FETzF0TUtQaUF5Zk41QWsxSThqNnU3cVdmLTR2X3paOE4tQXE5NFZ6YnNna0dPVkxyTjNzRHlsNA?oc=5",
+   "source": "디지털투데이",
+   "time": "2026-12-04T11:50:04+09:00",
+   "stocks": [
+    {
+     "name": "오파스넷",
+     "code": "173130"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[오전시황] 코스피 2%대 상승… SK하이닉스 시총 1000조 탈환",
    "link": "https://www.hankyung.com/article/202612049614i",
    "source": "한국경제",
@@ -1755,6 +1839,34 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] 그린리소스, 장중 23%대 급등세 기록 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aaWh3RkNsSXBDNF9CNnFRaWY1bU9VMll2bWpXM3IyRGxaemo2eHBUZlRCVHlDa2UyZTdkbVYwQ0hiY3ZzQTFpcDktbw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-04T10:23:12+09:00",
+   "stocks": [
+    {
+     "name": "그린리소스",
+     "code": "402490"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] SK하이닉스, 장중 6%대 오름세 141만원대 기록",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wamZDekZ2UHE1bXdfWUw4MjhWY3YzLWU4YmhobUg5R08xTWNBVkNKOXdMMFQ2UHRrQU12S09qWjRpbEtqWEZsTldWXzI4LV94enNv?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-04T10:22:02+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] SK하이닉스, 6% 급등…한 달 만에 140만원선 회복",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91RTZXbXZuZnJ5QVhVd0duVldGSV9mbmJOUWl6ZUxQdzVQcW1sZ2FQRWozTHM2eF9MOGh4dHdpdWk2eGVibThXVjNHbHhNNWF6T2pGZU1OZDhMRjJiWkJERkJnN1hLTnN2UnZj0gFuQVVfeXFMUDNKMEdoQmdEYXNIcGVveXNYZ3FIOXYxcFdaakl3VU1YcGN6LU9ERzdIczhwdFQzWGZxZ2stQmROQnV0RVpSSjNDSGxLeTJ5dXpGaTBjSWFQc0VxUW15YXBqYmRsWDV4YlhWZjFvREE?oc=5",
    "source": "뉴스드림",
@@ -1763,6 +1875,20 @@
     {
      "name": "SK하이닉스",
      "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "AI·차량용 반도체 수요 확대에 시스템반도체 폭풍매수… 라닉스 상한가 직행",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13dnd1TTM1Ym5LUnY1T3pRb25GYnhZVE53U0djM0k2cWhzVHdLblJFSkhkMW9VcDlsUHZSMDNfemozMkVVYXhsTjRUMFFfX0tEQmZwam5mY2JjeENfSjk2elNrcnc1RDFNSkVFbGlQR0QzcFI5RmJv0gF3QVVfeXFMTXd2d3VNMzVibktSdjVPelFvbkZieFlUTndTR2MzSTZxaHNUd0tuUkVKSGQxb1VwOWxQdlIwM196ajMyRVVheGxONFQwUV9fS0RCZnBqbmZjYmN4Q19KOTZ6U2tydzVEMU1KRUVsaVBHRDNwUjlGYm8?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-04T10:15:11+09:00",
+   "stocks": [
+    {
+     "name": "라닉스",
+     "code": "317120"
     }
    ],
    "thin": false,
@@ -1911,6 +2037,20 @@
     {
      "name": "삼성전자",
      "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "현대오토에버 `데이터센터와 로봇, 자율주행 사업 모두 가시성이 생기다` 증권사 발표에 강세…3.73%",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yV3N0QWlaSzlVNjV4V09MTVhGVVQyaUl4b3NoMnAzV1YwdUg1ZUIyS25EVzUtVlNSTHRTQ1kwelROTjBianc?oc=5",
+   "source": "매일경제",
+   "time": "2026-12-04T10:01:50+09:00",
+   "stocks": [
+    {
+     "name": "현대오토에버",
+     "code": "307950"
     }
    ],
    "thin": false,
@@ -2785,20 +2925,6 @@
    "dir": "none"
   },
   {
-   "title": "\"현대오토에버, 피지컬AI 투자 수혜…목표가 50만원으로↑\"-삼성",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QSlV4Y0FJbFJMYWlLUEI1NTYyS01xMUtCNmNQYkVjSGk2aXotZkFpUmFUcUN6YjNNU1pKQTJNdUtNYkd1aGtNSTF0N1JQT0k3eW1ES3BUcGRfbVBhcDJQNWVUelBPQlFlb1BxT0d30gFuQVVfeXFMT1BKVXhjQUlsUkxhaUtQQjU1NjJLTXExS0I2Y1BiRWNIaTZpei1mQWlSYVRxQ3piM01TWkpBMk11S01iR3Voa01JMXQ3UlBPSTd5bURLcFRwZF9tUGFwMlA1ZVR6UE9CUWVvUHFPR3c?oc=5",
-   "source": "머니투데이",
-   "time": "2026-12-04T08:53:44+09:00",
-   "stocks": [
-    {
-     "name": "현대오토에버",
-     "code": "307950"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
    "title": "LS증권 \"코나아이, 지역화폐 예산 확충 수혜주 부각\"",
    "link": "https://www.yna.co.kr/view/AKR20261204029700008",
    "source": "연합뉴스",
@@ -3143,6 +3269,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[종목 브리핑] 원텍, 7일 변경상장 후 보통주 8812만6879주",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GeFdwbFNwZ0Vtb3JCUFRVYmpMaUJxOHF2TW9JNDNwVmVaOHhFa3FXbEltMlA3a1F4WlFoNGRNZ3VHVzJhRUZJZy16RU5wR19UeGJQbVhKMThuSkNtdnBneGFOcnVRWUNG?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-04T06:39:45+09:00",
+   "stocks": [
+    {
+     "name": "원텍",
+     "code": "336570"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "어드밴스드 마이크로 디바이스 주가 7% 넘게 뛰며 490달러선 안착",
