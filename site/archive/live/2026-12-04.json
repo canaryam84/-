@@ -1,6 +1,6 @@
 {
  "label": "12월 4일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-05T13:11:50.476949+09:00",
+ "updatedAt": "2026-12-05T22:30:22.131957+09:00",
  "items": [
   {
    "title": "골드만삭스($GS), UBS ‘매수’ 상향…목표가 1010달러",
@@ -181,6 +181,24 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "[특징주] 신성델타테크·파워로직스 상한가…AI 전력난에 초전도체 테마 재점화",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWXhjbmJHSi1sVGh3UXoyeDNUSHZwSzhWRWdvdnlNMW15RVhvYU9WNFFnT29ZRV9kVl9oZXdEUnMyeVQxSVN1c2Q3cGh0Ti1TNDczMThoYVBpNEMya0VkYzl2NVZFOEhGRkE?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-04T17:51:47+09:00",
+   "stocks": [
+    {
+     "name": "신성델타테크",
+     "code": "065350"
+    },
+    {
+     "name": "파워로직스",
+     "code": "047310"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[마감분석] 삼성전자 6%대 하락 18만 8800원에 거래 마쳐",
@@ -735,6 +753,20 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] 부산산업, 부산 역대 최대 국비 확보에 상한가…가덕도신공항 수혜 기대",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OVmhIWEtzdWJUMlg2YW5pbUZCNkdfQ05URWJoMHU2dDM3Vk9YQ1prTlQ1UWRzdXNhUmFKUkxJcDNiWENVWlU4dXdsUlV1U3ZfcXdoMXhGVjNvVDhxeUx5aXd0MHFkNmM4NHc?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-04T15:46:06+09:00",
+   "stocks": [
+    {
+     "name": "부산산업",
+     "code": "011390"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "LG에너지솔루션, 4.90% 하락한 310,500원에 마감 : 기업주식정보",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01dHFxV3l6U25pa1pSUS1SclZmRURyWkJudFQ4X0VlRkxmYk5VUGlXSjRWeVRDc0Jyb0dPQTRmY3dnakcxVlBwbEVXSQ?oc=5",
    "source": "재경일보",
@@ -873,6 +905,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "[특징주] 한국정보인증, 공동인증서용 양자내성암호(PQC) 상용화·테마 급등에 15%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83V05UdktmaTZvREt2d19QUm5neEdwTDdUNDZ0enVMLWppRklxclRqMWxmdGZTbGNUZzducFJESllDMEdBOExkRUhlZ2JXeElvMm9sNUV1NGg0ZHJyX2xuOTR0OFM4dzl1U2ZnXw?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-04T15:13:54+09:00",
+   "stocks": [
+    {
+     "name": "한국정보인증",
+     "code": "053300"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "자본시장 대전환위 “공매도·증안펀드 논의 대상 아냐”",
@@ -1280,6 +1326,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 코나아이, 연일 급등…지역화폐 예산 확대",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1UFJjM2ltbmFzV0ZRb2Faa2pMcUZ0QVRKaDNOT3hQZERaY2pydm1XcGNzQ3c2R2dzYUJLN24tbmxDalVIQUVNS0dOMTVtNjkwd3AtNlMwd19mZ3dzZkYySU9FN2pFUDdPT01Z0gFvQVVfeXFMTjVNbGJmUkszdFB1eUZSSHZKejV0WEk2OGl5c0xjeGpqeXJDNkp3SjJXQlI3TElYcUNlZTdwQmpMMEdnNGx5UlduZDYwYmZVNXVuZ2l2M19kMUliRFIyVEVfM29uTVRXYUl3NlFXdjdz?oc=5",
+   "source": "한스경제",
+   "time": "2026-12-04T11:52:34+09:00",
+   "stocks": [
+    {
+     "name": "코나아이",
+     "code": "052400"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
