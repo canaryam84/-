@@ -1,0 +1,73 @@
+{
+ "label": "12월 5일(토) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -17.84,
+   "text": "-17.84%",
+   "exact": true,
+   "source": "토큰포스트",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BQnhuUzV4Y25PUDJpZEFsSHdNQnpLdC03dnBEQWMxTDBuQUg4UnVpOE5qeE1uczYwYzNvcDQySFhDaGVoV21HRjFudWU0UjVpX2E4RXNsbnrSAV5BVV95cUxQNERfQzNwaWJlLUl1aHRkSDlpd1BRWjdhTUplX3FKSHMtcExpVGZhSkp3RGdzaDQyQ0R1VGZyX0FKLU1MaFQwY19hLUtuZ0d3MWhlOUt6UXNjOGJ6QXJR?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "지캐시",
+   "sub": "가상자산",
+   "pct": 24.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인 9% 급락할 때 지캐시 24% 급등…양자내성 서명 제안에 매수세",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fc0RmLXJXazFwUjdUd211UUgwZXBUQVpBX3dvX3B4OU5nc0g3VmhDX2lRd3FRSXRNYlFkRmxRa3h2QVAzdFQ0bXNkeHI0X0VlV19xc0JTUE5KUm5EY2JBSUsya1dnNHPSAWtBVV95cUxNX0sxaHF6bjkwR1ZvVVpGbTV3czBtZEJHVlI1aUZKQjMxNm8wVDNHZ0xTRXVVLVlEajIyeHhSUFRYZFZUVHRWSXd6RzVLSHotVGh0Qlg2eTI0cEhkSzRRdFg4cndHS2l0T284aw?oc=5",
+     "source": "비온미디어",
+     "time": "2026-12-04T14:01:37+09:00"
+    }
+   ]
+  },
+  {
+   "name": "업그레이드로",
+   "sub": "가상자산",
+   "pct": 24.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "지캐시 가격 예측: ZEC, 양자 내성 본사이 업그레이드로 24% 급등하며 비트코인 폭락",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNG5EUUZyaDQxbUJMVS1xNzVYU1NHYUZGSXhpTENvUzF1VjVYRE1mSUxFQ3dwb1FhR0U5WGN5VHNha1V2ZERteldfc1BTWWcxVzUyMHVObHdfVUtNSjdfRE04SzBWeTJKVnFOVlEwUkM0M2kyYjAzTFFzWVAzbFBNX21kc2JGT3hWN2ZGMWt1VUlMdlhYcEo4ajhsZXJKWWFfZVE?oc=5",
+     "source": "FinanceFeeds",
+     "time": "2026-12-05T01:55:36+09:00"
+    }
+   ]
+  },
+  {
+   "name": "멀티버스엑스",
+   "sub": "EGLD",
+   "pct": 22.56,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[업비트 TOP10] 멀티버스엑스(EGLD) 22.56% 급등 1위…유의종목 5개",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBBMEdrbEU4VEo3UVR5WjEwQlphRS1NNW9yMk1Fdk1fd1pRQVdqNXJQSVdQNW93YzFPRExRQVZpRElSbUp4VDZFcV9B?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-04T12:01:42+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아이온큐",
+   "sub": "가상자산",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "‘양자컴’ 아이온큐 20% 급등, 가상자산주는 추락",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDOHp1MlFydlJMd3JtZFVpdk5ZVTRRSzNjQ1NuR0hfVGlHSHJwTGU0dk9kZ0xBVXl4NXZWV0dQRkV5Y0dZWmV2ZFE4ekFKUUZXSG00QXRFcE41SzhwNXJLLWIzMmczMFhSOXUzQmNTX01uNTVI0gFmQVVfeXFMUHEteEZheHpwdnFiZTRsd0hpbTM4S21tRVFsMFRkWkh1ZjQzeTZIeERpcTdRU3BqXzVXVzEtYTRSVzZLcThkT2YwaDhDNjhid3Y4SUtRSjM1djZJNGJJSE9GZmcxaDhn?oc=5",
+     "source": "동아일보",
+     "time": "2026-12-05T01:40:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-05T20:40:10.613571+09:00"
+}
