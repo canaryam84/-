@@ -1,6 +1,6 @@
 {
  "label": "12월 5일(토) 국내 종목 뉴스",
- "updatedAt": "2026-12-06T01:00:00.155750+09:00",
+ "updatedAt": "2026-12-06T07:38:32.173310+09:00",
  "items": [
   {
    "title": "‘양자 패닉’ 10년전 비트코인도 이동⋯4만1000달러선 급락(상보)",
@@ -61,6 +61,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "\"삼성전자, 올해 영업익 327조 전망…목표가 36만원\"-KB",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJVDJhU25FZjNyN0NYYmZSNElwTy1HUUo3eFlmbDhuRW5nR19VTlBTZWM5aV93enlHSW42dV91R1JYRC1xcXpublk0OUhhcUs2Y1Mwd29iaU9LTWo5U1NQNU00Zm1mbXJW?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-05T14:38:31+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "한국정보인증 주가 최근 5거래일 8,420원대 상한가 마감",
@@ -229,6 +243,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "'주가조작 충격파' 성호전자…증권가 전망 뜯어보니[종목e슈]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNHZhSGxkeHliWkZYWE5zMG52MVM1b0ZJZ3p1NXZNUGNOYWlBZUZ6VkpOWmJPU212Nld6TTFKejMzUVFDUm5kSG5qd0Z1M0xmSTFibkdEMVdlSXFVS2RuekN6MENkMmZTaTZYTjdlaTRhSjdrSUJNMHpQUVRzdWFaRQ?oc=5",
+   "source": "이데일리",
+   "time": "2026-12-05T00:00:03+09:00",
+   "stocks": [
+    {
+     "name": "성호전자",
+     "code": "043260"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "label": "12월 4일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-06T01:00:00.155750+09:00",
+ "updatedAt": "2026-12-06T07:38:32.173310+09:00",
  "items": [
   {
    "title": "골드만삭스($GS), UBS ‘매수’ 상향…목표가 1010달러",
@@ -779,6 +779,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "[마감분석] 지니언스, 9.79% 오르며 5만4400원에 장 마감 : 기업주식정보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VbWFLNGVxWHBBXy1RcHRhQTE0NzRFN25XR1JrQ3NFZ3Nlb1FRNEUzYk8wT2FKWEVkZmp0MWIxdExaeEtIcVdhYW1oSQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-04T15:50:29+09:00",
+   "stocks": [
+    {
+     "name": "지니언스",
+     "code": "263860"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "[마감분석] 파수AI 18%대 급등 1만90원 마감",
@@ -2511,6 +2525,20 @@
    "dir": "up"
   },
   {
+   "title": "특징주, 퀀텀레일-유심(USIM) 테마 상승세에 23.01% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMZVl6ZUtjYmtwaGRJTDN2Q1lYRTRVM3pDdzczeDZWeUhpbHlGNXRDZDJMR0Vid3o1QkgtbHdzejFFaDZkajRQVzJZdk5lVURCNUE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-04T09:25:15+09:00",
+   "stocks": [
+    {
+     "name": "퀀텀레일",
+     "code": "070300"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "특징주, 빛과전자-통신장비 테마 상승세에 5.94% ↑",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhZmliLUtfUzlhaVlmS05hc2tMYkJEWUdnb1hYU3NMR0JmRlk2dzlBVGZGYUFWU3NiZnRfOTZVUDlWaGdsdE9SZk02Mjczd3NmcXc?oc=5",
    "source": "매일경제 마켓",
@@ -2631,6 +2659,20 @@
     {
      "name": "한컴위드",
      "code": "054920"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 비츠로시스-CCTV＆DVR 테마 상승세에 13.06% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1weDZRaHo2cU12UG1QNW00OWVzcnRvbjdRbklCWk5fek9CUHhJOF9hTkJxSUVZR0owREQ4VUxoM1F3OWJSNHpMcnB0dEF1N1REVWc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-04T09:24:45+09:00",
+   "stocks": [
+    {
+     "name": "비츠로시스",
+     "code": "054220"
     }
    ],
    "thin": false,
