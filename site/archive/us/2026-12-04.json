@@ -1,0 +1,24 @@
+{
+ "label": "미국 12월 4일(금) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.78,
+   "text": "-0.78%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbHZ0MTNmRFVFY2hCTVlHanhRei0wU3VYUG41Q2JGd2hHMVd4Y3ZxQm5MYm9OWEZZNUl4SmlVT0ZaWnVOb25DUTdTQ2JPTHo1b3pwMEFDNHdmd21zLXhtNVo5ZHJRNUl5R09kSl9icEFtOFFCQnhtWE5XTW1DVTJ2bzBSWW5CMUcwT1lxTFJ5ZkhDc0ZtSU91NGtkcEwtSFdTZEJvVjhSdElhZW5jd252eVAyV0d2eHpKbG8tYWxBWndxSTk5ZHJF?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -2.37,
+   "text": "-2.37%",
+   "exact": true,
+   "source": "산경투데이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmN3htMGc5MGhQdGt6N2tDNlBFc3ZpbjF3WlFVS1NtQXJwby1oUmR1bkRUQ2FmS3V0S0xZRFQ0bjNnSkFpbXV4aUtSdlgxMTduV1B6N0hiUFYxSEI2a2twX2VrZmE0UkM0LVh1eWZfdDbSAXRBVV95cUxNVzFnZGdhU3o1dmhLT0w0dktodWJ3bVN1cDFORUpjR1hfY0xmeW4xR3VwdDNVY0lyQVA5TVhZNEUybnd0akpUclM0ZUZlYnlheDF5MUEzNkMzdjlobnE3N0RWT2pLcWJ1S0k0RWg2OTg0RlBjcg?oc=5"
+  }
+ ],
+ "items": [],
+ "updatedAt": "2026-12-05T12:27:52.930461+09:00"
+}
