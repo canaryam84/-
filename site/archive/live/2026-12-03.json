@@ -1,6 +1,6 @@
 {
  "label": "12월 3일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-04T15:58:57.356180+09:00",
+ "updatedAt": "2026-12-05T13:11:50.476949+09:00",
  "items": [
   {
    "title": "[상한가 종목] 에이엘로봇-케이씨에스 이어 코나아이 등 마감",
@@ -41,6 +41,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "[마감분석] 셀트리온, 21만 9000원에 마감… 1.57% 하락",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5UeFU4djdjQk0zcm5FVGM0RXlOdngzSnpfbnlvQktPS1RMZGd5emlGdkNpd1hWS3VJdzlQNUwtSC1aWWRwQWJ3bkJkNy1Pam5ZTF8w?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "time": "2026-12-03T20:39:01+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "미래에셋생명 주가 일주일 새 61% 급등…상폐설 재점화 : 금융",
@@ -572,6 +586,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[주가] 12월 3일 주요 제약·바이오·기기 5% 변동 현황 - 메타바이오메드 등 3곳 상한가",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43MjhsamFYRWhQZmU2em1XM3ZKaGd4ZHJxcjhDcEM3WHE0bGZjZWdwQU9IS2R4SEtFNlpmcTRfLXk1aEVZamc2ZWN6Z2tqWTlFYThydXdLZGJpLTloRFRHVUgtSWxhSnlHS2Jv?oc=5",
+   "source": "메디파나뉴스",
+   "time": "2026-12-03T16:13:04+09:00",
+   "stocks": [
+    {
+     "name": "메타바이오메드",
+     "code": "059210"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
