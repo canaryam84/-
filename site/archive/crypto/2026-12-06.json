@@ -1,0 +1,65 @@
+{
+ "label": "12월 6일(일) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -14.42,
+   "text": "-14.42%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZYUZfeTRQR3c0NHo2YVpLeFN3SVpQS2x1V2d2am9pNHFhR04zSHI3WWVYZG5WMlZlVjg3a1dvUk40R3VXNDBVS2RIUnBETF9haEdaSWxVTmVoaVhnY0ZxRU9YWW9JZmlf?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "너보스",
+   "sub": "CKB",
+   "pct": 94.66,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "너보스(CKB) 94.66% 급등…업비트 종목 73% 하락 속 거래대금 몰려",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5XOURaYnRtTkZuMTFMWVJBNEZKeGlHSk9KYnlkbklZYjloODdYcDI3aUNrSnJITzE4RWVRS1pWNmhpQjhENnFkaEdB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-06T08:01:56+09:00"
+    },
+    {
+     "title": "[아침 시황] 비트코인 6,037만원…업비트 너보스 83% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PNlR5dHRxZE5kSFM1bHk2bUw1UFVObnByQmo4dzk3elg4Z25seEZnVDBheHFYbVBVQ2NVR25HTDlUM2pra1BIWW1Cd3U3dkhrMlVBaERvT0drbjdQZnJVOENWZWRTd9IBZkFVX3lxTE5PNlR5dHRxZE5kSFM1bHk2bUw1UFVObnByQmo4dzk3elg4Z25seEZnVDBheHFYbVBVQ2NVR25HTDlUM2pra1BIWW1Cd3U3dkhrMlVBaERvT0drbjdQZnJVOENWZWRTdw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-06T07:30:45+09:00"
+    }
+   ]
+  },
+  {
+   "name": "스타크넷",
+   "sub": "가상자산",
+   "pct": 44.85,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[12월 6일 코인 가격] 비트코인 14.42%↓, 스타크넷 44.85% 폭등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZYUZfeTRQR3c0NHo2YVpLeFN3SVpQS2x1V2d2am9pNHFhR04zSHI3WWVYZG5WMlZlVjg3a1dvUk40R3VXNDBVS2RIUnBETF9haEdaSWxVTmVoaVhnY0ZxRU9YWW9JZmlf?oc=5",
+     "source": "IT타임스",
+     "time": "2026-12-06T11:49:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "오원익스체인지",
+   "sub": "O",
+   "pct": 30.72,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[업비트 TOP10] 오원익스체인지(O) 30.72% 급등 1위…10% 넘게 오른 종목 2개",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLRGNtd3paTFljNTZtQ0kyVUJWMTlvRzhrUTljSXBra2dFUzFVMXY3bmRkUFdRWFhULW9jME9OS0N5WGd6U0NPVjFR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-05T12:01:24+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-06T20:36:47.467218+09:00"
+}
