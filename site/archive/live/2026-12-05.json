@@ -1,6 +1,6 @@
 {
  "label": "12월 5일(토) 국내 종목 뉴스",
- "updatedAt": "2026-12-06T07:38:32.173310+09:00",
+ "updatedAt": "2026-12-07T01:01:33.279023+09:00",
  "items": [
   {
    "title": "‘양자 패닉’ 10년전 비트코인도 이동⋯4만1000달러선 급락(상보)",
@@ -15,6 +15,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "보령 매출 8,494억·중국 3,765억 계약, 주가는 왜 8천 원대일까",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3hHNlpfQ2MyYzROcnJJV2JUVVZ3WndJT2Y1RDlFNDhMN0RMVjBaenl5UjlOVmlhVy1WX2ZUTm9TMW9kdWMzVDNoT083U1AxQ1Ztby1NekxYYTVVQ2J4MzJ5QmNQcUJTWU80MHNOQWJtUEs4WHdPcmQwRmpxaXJBRXlvNA?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "time": "2026-12-05T21:15:00+09:00",
+   "stocks": [
+    {
+     "name": "보령",
+     "code": "003850"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "삼성전자·SK하이닉스 급락에 어쩌나…증권사 VIP 자산관리 전문가가 꺼낸 ‘30%’의 의미",
@@ -35,6 +49,24 @@
    "dir": "down"
   },
   {
+   "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RM3pWNVFQLXZhTnlxM0lEcmtzQ00wdlFSYWxQRHB1bnEwdmtYZUNjM21DRi1ieEludnI2Ui1xZ0N4YWVuWkpNQVltRWlzemxuMjNoc0hIX3ZtRkd3R1pZUkE4dw?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-05T18:22:24+09:00",
+   "stocks": [
+    {
+     "name": "HLB",
+     "code": "028300"
+    },
+    {
+     "name": "HLB제약",
+     "code": "047920"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 한국첨단솔루션, 12월 31일 온라인사업부 영업 중단 예정",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5naHRkOE9VTGVwYkwyVGowZVVfR2ExNlFrUmpjcGJEMTRGb0oyZVFwYWpRazctNWV5dXRPb25GVkJfb0dSMjFsRlNpQXZrNFlfQmR1aW5yUzQ5eUdnZ0ZCeDBmaWVjZVhvMEE?oc=5",
    "source": "뉴스티앤티",
@@ -47,6 +79,24 @@
    ],
    "thin": true,
    "dir": "none"
+  },
+  {
+   "title": "[특징주] 서울전자통신, 298억원 제3자배정 유상증자…기존 120억원 증자 대상 변경",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NZDJheGJhZlJKb1lBY3FrdWxyaVBFMFhOM1hITV90SGFuczY1WVlOdGduUEZMZ2pPVVZJZ1NKVEIyZkRPbFB1QmVib2FtY0lpVlJmbXl4ZG9kQWxFLVlZZ2hweWg0NjR6TkE?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-05T16:33:01+09:00",
+   "stocks": [
+    {
+     "name": "서울전자통신",
+     "code": "027040"
+    },
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "AI ‘보안 공포’에 엑스게이트 일주일 새 134% 폭등 [이주의 Bull기둥]",
@@ -75,6 +125,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "SK Hynix, 미국 장전 거래서 6% 넘게 상승",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMmY1ZVJiMVIwc09kRS1DcmIwRHpLdGYyaTJRcFVVc053cV9vTVd5aHFZcFFSQ001eTIzVUFLUzM0LXFRS2ZaVmFVVG1NQmpEZUNOWXVISEh2Qml3X2FTdF85ZDdiOEZIaXBQMVVCTkJPQW1VcWtHSFpPNDRydS1GMA?oc=5",
+   "source": "remio",
+   "time": "2026-12-05T11:50:03+09:00",
+   "stocks": [
+    {
+     "name": "SK",
+     "code": "034730"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "한국정보인증 주가 최근 5거래일 8,420원대 상한가 마감",
@@ -161,6 +225,20 @@
    "dir": "none"
   },
   {
+   "title": "홍라희에서 이재용으로 바뀐 삼성家 주식담보…삼성전자 주가 18만원 아래면 담보부족",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LMkdiOXh1eGlwemxfakdXbFRmT3NVMTNHcFE5WWZwS2dVSlRvZ0RCbUQ4dEtsaldLTm9FVHR0NHNNNFVLY1lpQjduWXB4Q05HdjdrWmUydklmSVNuQ3paNFVkNElIRUozb0tidlk0TdIBc0FVX3lxTE9aRDFVWWE2Rnhxai1nekxQMnZyc3lhaTM2bm1qX2Z1LUhTME5pbzJJZi1GN1BYZ0I0UnFCSVFia0lnSzZVYmZSLTFRRDJObVJDSG5SUkxUWERrMDY3Mko1eV93Z2ZUcWRoZ3k2TTA0Y3ZnMm8?oc=5",
+   "source": "더 이코노미",
+   "time": "2026-12-05T08:16:49+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "135만원 vs 300만원…삼성전기 목표가 엇갈린 셈법",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fREZQWXYyQ3Q1R1U5aFZqWkJ4VGNHRzZCRkk5UU1kSjlYaUdSS1RoaFdRSE1XNDgwRVZjZTdUc0k0alJxZDZaYzFWZHc5RndpODFQSEkzbldOdjBFUUtLamZwcG0?oc=5",
    "source": "서울경제TV",
@@ -215,6 +293,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "메타바이오메드, 피인수 소식에 上…경영권 분쟁 시나리오는[바이오맥짚기]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWnp3eC05ZGRvVjd1bEhjSFNRaFV0R3NjanNZal90NUM2dG8yeGdTLThKSENIR1BaZXVPd2VRSExwbExYczZVZnZJRzZJd2RVeUhsTVROYVNNeGV3WTF4QjZTblp4c1FycVYzQjk1a0FYcUtJOXdqMVVfSmRRVmNhUw?oc=5",
+   "source": "이데일리",
+   "time": "2026-12-05T07:01:03+09:00",
+   "stocks": [
+    {
+     "name": "메타바이오메드",
+     "code": "059210"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[주간e종목] ‘이재명 테마주’ 코나아이···지역화폐 예산 확대에 급등",

@@ -1,0 +1,500 @@
+{
+ "label": "12월 6일(일) 국내 종목 뉴스",
+ "updatedAt": "2026-12-07T01:01:33.279023+09:00",
+ "items": [
+  {
+   "title": "오파스넷, 주식배당 단주 3389주 14일 소각",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iVHFyU21iZVV1aGk3QU9LUHEtM0ZiN2h5TjNORW9nT2U0Rkp4Z2dMeEIteHROdUlGZnpGWWdHY3gtMXRkYi1BS1FEeWVXdlBxS2wtdHp0UXBaT3d4ck1UVTR4Ni15dw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-06T23:54:36+09:00",
+   "stocks": [
+    {
+     "name": "오파스넷",
+     "code": "173130"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "비트코인 46K 터치, 양자 패닉셀 벗어나나⋯ 저점 대비 14.7% 반등(상보)",
+   "link": "https://www.blockmedia.co.kr/archives/1175345?utm_source=general&utm_medium=rss",
+   "source": "블록미디어",
+   "time": "2026-12-06T22:50:49+09:00",
+   "stocks": [
+    {
+     "name": "상보",
+     "code": "027580"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "한진칼 4일 22만3500원 마감…주간 11.49% 하락",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1CMnR3bFhEYk93TkpDNXVEZUtFeFZ1NjlGU3NnclltY0xrZW9EM21HUlAtTXNUeG1TT2VJcmJodS03NnJRa1RuQXF5TV9CMklKQnBmbU44djF2VmZSZkttQUt4N2xlQQ?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-06T22:44:48+09:00",
+   "stocks": [
+    {
+     "name": "한진칼",
+     "code": "180640"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "iM금융지주 보통주 169만4610주 감소…9일 변경상장",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mOHJDdVFueWVsZGV4TnpfMFBiVmdhRlFrMFVJVTk1RTA3VndfQ19uUUlkamR3Qi1SWWVXMmJpb1NNOFpLZ1lQWVZxSHA2c01oSkJybFhkU3BPanlkUEJUWExObGVSdw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-06T22:34:49+09:00",
+   "stocks": [
+    {
+     "name": "iM금융지주",
+     "code": "139130"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "한독크린텍, 보유 자기주식 23만5000주 소각 결정",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfVlNwVFNfQldCQnEtS1FIWmxVZ29RMzBqVnJtOWNRQTEtZkhGSThTUVdMaVRPVEJPNFUzUS1PaDI1WTZzbE1iTGpQQ3dmUEdET2ZwNko5dEE1RTVRV3RMY3ZYZ2Fldw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-06T22:26:27+09:00",
+   "stocks": [
+    {
+     "name": "한독크린텍",
+     "code": "256150"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "핌스, 자사주 8만2759주 장내 취득 결정",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aU0V5UXRWMkNCdWtqNUNaVjE3Z1kyWEt4UFJENnlrWFdlM1htMEZ6MzVPakFMakhDdXlyX3QzaTNxSlEyM2MyTGRwM1hUclFGeVVxdkVhU1ZFdklINlNuUmdhdWZzdw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-06T21:09:46+09:00",
+   "stocks": [
+    {
+     "name": "핌스",
+     "code": "347770"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "LG家 장녀부부, 미공개정보 주식의혹 무죄확정…공소청 상고 안해",
+   "link": "https://www.yna.co.kr/view/AKR20261206047800004",
+   "source": "연합뉴스",
+   "time": "2026-12-06T19:46:07+09:00",
+   "stocks": [
+    {
+     "name": "LG",
+     "code": "003550"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "HLB, 간암 신약 FDA 본심사 재개…연내 허가 불발에 주가 급락",
+   "link": "https://news.google.com/rss/articles/CBMihwZBVV95cUxPMTNKQmNSRFE4UFN0M2FkRnNDNmxxWHFoOHZweEtIaC1FbTZrc1VJaVJ0VmhEZVFVcFBtZlkwSUFuRWw1R1ZSeHJyeWg3Ykk3eE5Ec2l5U0l1c256Y2dJWmdhTjRGUWd4MkE2ZU1vRkhUMzlBRjNKZ2dDNkhiZ3IxcS1LaHRPVWhGUUFYNmhKcncxMlVfeFFoMHZkYWNxWXVMTlBQYkstSlg4R1BySG5GU094SzR6T0VtSXJUS1FsSG5WUGY0YzIzRkZiMFBxV1BlQk5hUG5QajJjcWl2ZjBucGpySVM5X01iM21uY1pzYVU3dG05Q2hjWkdfbWF1c3paTEZRNWhSSFpZWm5NRF8zeHgtWXVVRzMxTU1LUmRXTldTNUZtSDZuOWFKZzVxTGw5QmJCV3NEN3RJVmF6OGhkTzJFbGVydlgzOGlLQmZqOG9qa0IxcmJaR2ZPWGRBT3d6S0hJX1RZT1dQZzVJUmFuQWd5OUtGQmItT2swY0hOWWgtdmRacWpYWmppcmxZVjNMVVd3NkJBNEVVSC1iVDUwcFJHLUpKR25NM3FLSkt2elhNbUF6OVMtRVh3UWE5QTNacHNSNlg1THBucHIzUHFqSVhEcHROMERpejRad0NjQXdLSmpHOFJJQ05ZNi1fQ0ExQ3BpdlR6bDlCUDFuV0EyeU5paFNLeE03YUZ0cTNyc3B3eGVKeEZ1MFc4bllwSGJZclRiQTJ3LUMzWWRJZkc5amROVURNR1NmbWxKWFNJNXNYS3JmdGl6dllVSDZjSHE0SHc4UjZUUmdZTml0dlFhQnpleU1JRlJSV2hTaXROOHFJbngzUmQ0bnZpM2g3dVRyWU93NnNMcFZEdFJPOEEyVUg2c1FFa1d3R2RqM3AyOFQ1akdETzBWZ3lacm02YnNCX01hcmlja3pOUV9FUm9uaC04R2lETks2Ym5RelA3Nm9oZ0Q3Yy1ISmkycy1MOUZEc2tGbjJCY1NfdEJ1MzY4OHZRWjhLM0VURndiQnhGa0lMNXQzWGJj?oc=5",
+   "source": "전자신문",
+   "time": "2026-12-06T18:35:24+09:00",
+   "stocks": [
+    {
+     "name": "HLB",
+     "code": "028300"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "GS건설, 여의도 은하·삼익 시공권 따내…이틀간 1.6조 수주",
+   "link": "https://www.newsis.com/view/NISX20261206_0003897679",
+   "source": "뉴시스",
+   "time": "2026-12-06T17:47:11+09:00",
+   "stocks": [
+    {
+     "name": "GS건설",
+     "code": "006360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼양식품·KT&G·메리츠 주목받는 '한국판 버핏株'",
+   "link": "https://www.hankyung.com/article/2026120624021",
+   "source": "한국경제",
+   "time": "2026-12-06T17:45:28+09:00",
+   "stocks": [
+    {
+     "name": "삼양식품",
+     "code": "003230"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "美 허가는 더디고 中 추격은 빠르다…SK하이닉스 낸드의 시간 싸움",
+   "link": "https://www.etoday.co.kr/news/view/2657335",
+   "source": "이투데이",
+   "time": "2026-12-06T17:36:00+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 동국제약(086450), 의약품 받치고 화장품 끌고…성장 가속",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kMVpWVldiTnhjVGhrV3JGVEhSdjZWUDlfdkxGSkxqcjAtbU9YcFcwd2c4V1JwUzFlNXYzSUxHYkVacVRyblFadFgtME9maFhfNlBNYkVmV1ljZGFuRGxLb0hiOTNEeDdYUGxMVmtDbl8?oc=5",
+   "source": "인천일보",
+   "time": "2026-12-06T17:32:00+09:00",
+   "stocks": [
+    {
+     "name": "동국제약",
+     "code": "086450"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 에스피지(058610), 감속기 샘플 공급 경쟁력…양산·수주 관건",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NS2VseFl2MEVyQ1p0bXBPUEdENGQwRk1PdVpiNkdycDc3WXZqajRIMkJVUTVEaVFIMWRHemFjQTZzSFFMalIwbHdOazhJT2I5WWtVNVEycUlPSW1FUnFfRjZ3cWtvRVRMdFJrbkZWVWo?oc=5",
+   "source": "인천일보",
+   "time": "2026-12-06T17:32:00+09:00",
+   "stocks": [
+    {
+     "name": "에스피지",
+     "code": "058610"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "성호전자 주가 10.22% 급락…사흘 새 20% 가까이 빠져, 2만원선 지킬까",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpUmdNMlNrWEVQS3d4MVRuQzUtSktKSC1fU1RsVWNEUGNqU29iRF9GMUgxWlZ6U0QxaFc2RmJSX294Rkp0Vm53Yk5sM3BuNWRyZVpHU2xMV0dhQ2RKLVRSNFFGTlZmdU1R?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-06T17:25:00+09:00",
+   "stocks": [
+    {
+     "name": "성호전자",
+     "code": "043260"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "GS건설, 사가정·여의도서 1조6천억원 정비사업 수주",
+   "link": "https://www.yna.co.kr/view/AKR20261206028900003",
+   "source": "연합뉴스",
+   "time": "2026-12-06T17:23:31+09:00",
+   "stocks": [
+    {
+     "name": "GS건설",
+     "code": "006360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "미투온, 카카오게임즈 피인수 소식에 상한가",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DaTZfazRiaVh1OFZKZktsRlZDdGxrOUpGT2NtMlB5ZkZ3Y29EYjdUeXlRdHdqdjBvMEpBYmZuWHRSa1lMQ3VtOUFiUjFxWlpmVWJBamFEWFB0LU1BUEdLUk9LVk9uQ19G?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-06T16:01:30+09:00",
+   "stocks": [
+    {
+     "name": "미투온",
+     "code": "201490"
+    },
+    {
+     "name": "카카오게임즈",
+     "code": "293490"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전기 주가 8.96% 급락…6거래일 상승 마감, 100만원선 이탈",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzZ1AwUnlNZm1mUXhLN0d6UktHRlFMN3U5Zks1WXYxcnRXdU9wMVRqeW1QQ216VUdwdXFFQWxaTXUya0FyYzlKbGp4VkRyYlFKUFhwT1NlWFVmckhMRjN4aXI4OTlTbnl6?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-06T14:55:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전기",
+     "code": "009150"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "실적 눈높이 또 올라간 로봇주...에스피지 영업익 전망 20%↑",
+   "link": "https://www.hankyung.com/article/202612062091i",
+   "source": "한국경제",
+   "time": "2026-12-06T14:32:58+09:00",
+   "stocks": [
+    {
+     "name": "에스피지",
+     "code": "058610"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "근로복지공단, '산재 보건의료 대상'에 박지연 물리치료사 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261204157000530",
+   "source": "연합뉴스",
+   "time": "2026-12-06T12:00:13+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "보리·밀 늦게 심을 땐 씨앗 20~30% 더⋯정부, 비축 종자 푼다",
+   "link": "https://www.etoday.co.kr/news/view/2657279",
+   "source": "이투데이",
+   "time": "2026-12-06T11:00:00+09:00",
+   "stocks": [
+    {
+     "name": "씨앗",
+     "code": "103660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "휴온스 윤성태, 지주사 지분 19.75%, 자산 4천만원대 비앤디로 넘겨",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1mODJLUlRfT2o5YlJQbGpoQ0ZtcEg3RlNIaUZrMnRHUldfdWV2VUs5Wk5xSW1EQ1o2MG54TGNodDNoWHFKTjF0MGNCZlF2VjBZSVljNzR0MEhqRUhkakZWUU5Jb0l1U2VrU2t3ekZjUdIBc0FVX3lxTE5pWDNnVDBmWW9seTc1dEh2dDBqRHJYWWdZZGpNRXl1SXF6RklFdnBiZXJTcEthMS12MVhJN3VuUmNhUk95ZElMWkNJV1RzUzhJUHMzU1VCZ1hIZU5id3BRbGw0VENyUjBwQ2pGSEYzNThGTzA?oc=5",
+   "source": "더 이코노미",
+   "time": "2026-12-06T10:03:59+09:00",
+   "stocks": [
+    {
+     "name": "휴온스",
+     "code": "243070"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "삼성전자 성과급 갈등에 전삼노 DS 대의원 사퇴…노조 부문별 재편",
+   "link": "https://www.etoday.co.kr/news/view/2657295",
+   "source": "이투데이",
+   "time": "2026-12-06T09:58:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "HD건설기계, CDP 최고등급 2년 연속…기후변화 대응 상위 5%",
+   "link": "https://www.etoday.co.kr/news/view/2657281",
+   "source": "이투데이",
+   "time": "2026-12-06T09:20:00+09:00",
+   "stocks": [
+    {
+     "name": "HD건설기계",
+     "code": "267270"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "삼성전자 7만원·SK하이닉스 20만원 전망은 현실적인가…사상 최대 실적에도 급락하는 반도체 주가와 기업가치의 괴리",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHNnNXS1NFQ3JWOFVIbVQ0TFZPVmZ2cXptSWZKeVdTXzV4b2tXNkkybVNTNWxfeGl0TWFCZTQ5bHJxOHd5TXJSUGpHbDFxRG56VXFBTG9NNGpVdmpEaWY2c01mTTVFTURi?oc=5",
+   "source": "시사프리즘",
+   "time": "2026-12-06T09:03:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[공시] 퀀텀레일·애니메디솔루션 '거래정지 예고', 드림시큐리티·엑스게이트 '투자경고' 등...43건",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yQTNuc0NVdHExRjRaeHAwRV9qSlRScE8wWlJEdUxraW5TTndDTEVxRlVPejNUbjA0VndqdDh1N1ZyYnlCUndJbS1MQk9GbUlXV3UyMEZmcTdGRVpuOG9mTFdCekliLXBqLUE?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-06T09:00:00+09:00",
+   "stocks": [
+    {
+     "name": "퀀텀레일",
+     "code": "070300"
+    },
+    {
+     "name": "애니메디솔루션",
+     "code": "390110"
+    },
+    {
+     "name": "드림시큐리티",
+     "code": "203650"
+    },
+    {
+     "name": "엑스게이트",
+     "code": "356680"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "조선주 약세…한화오션·HD현대중공업 등 새주 주가 향방은?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mekg4ZmVKSDNkYmpmSDFFdXliRXBLVDJFRzAzMG5URzFzS0FLTWwtMDZXQ3RsN29sOGNwLTFpa0pVenVIV0huRG84dzdhWF9XVTBvaVJEaV9lNjBNaDVYcHJWZF9XMFJq?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-06T08:21:29+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    },
+    {
+     "name": "HD현대중공업",
+     "code": "329180"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "삼성전자, 미 AI 냉각업체 인수 막바지…성사 땐 한국 기업 해외 M&A 최대",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaHQxTXJ3aHpzaGFEdGJFd3lSLThoWHExRFp2c1ZScERBc0Z5b0xqSnRJUUVMQUR5Yk15VElZb0I1OFpQcThPLWd3bjZkeTcxYVc1ZnR4aTZKTGRKVF9fQzl0NW96SnRJM3BlN3RB?oc=5",
+   "source": "아시아투데이",
+   "time": "2026-12-06T08:08:25+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "양자암호주 희비…파인텍·라닉스 상한가, 엑스게이트 22%대 상승",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSzNQekNLTjFJX2E3S2MwZ2VCLXJWdDh1b3BLR3dtS3k2WUhUY1IxM3FpcXU2emd1X3ZvUjZJTlZOT3hqU1ZwWVJZcVljS0g1WG1kUGRmd0FHSjRCbXBiSkpPQU1tQmtU?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-06T07:48:00+09:00",
+   "stocks": [
+    {
+     "name": "파인텍",
+     "code": "131760"
+    },
+    {
+     "name": "라닉스",
+     "code": "317120"
+    },
+    {
+     "name": "엑스게이트",
+     "code": "356680"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "조원태 회장 지분 추격에 한진칼 주가 급락…하루만에 16% 빠졌다 |",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1UkZxTmJNXzFTeGp4SThzUTVZWTl2WkpZM1FqRDNXdk11RTRKajB0VnNDUW5qU1dDMjNkZnNBenN6dERSX2lQZ0Mzc2U0dlRITHpfaHlKY092YmdXZEh3cTBWZXlvZGluQ1FIWU5FYWdldDBR?oc=5",
+   "source": "연합인포맥스",
+   "time": "2026-12-06T07:05:13+09:00",
+   "stocks": [
+    {
+     "name": "한진칼",
+     "code": "180640"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "삼성전자 전삼노 노조, 반도체 성과급 지급 제동…DX 위주 전환",
+   "link": "https://www.yna.co.kr/view/AKR20261205039100003",
+   "source": "연합뉴스",
+   "time": "2026-12-06T06:13:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "이마트 에브리데이, 자체 브랜드 매출 117%↑…통합 효과 가시화",
+   "link": "https://www.etoday.co.kr/news/view/2657152",
+   "source": "이투데이",
+   "time": "2026-12-06T06:00:00+09:00",
+   "stocks": [
+    {
+     "name": "이마트",
+     "code": "139480"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자 덕에 '잭팟'…한 달새 39% 급등한 '이 주식' 정체",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LSy1iUzdzWlNPQ19fWHFsUWN5ZGk0a3RPZFBoTFhsQ2c1YVdYeXdOeUY3cXVyV0w2S040SHlDY2lPeHhZZkNCUG9TbDUyMEdyU1lfbkMzaVFTRzVsNzBJTnZjanFyZkRQ?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-06T02:08:51+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 블리츠웨이엔터테인먼트,",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95cEppVDVGbnhvZnZkSnlfNFBpSXYxT0EtOFMtYmFXck50bWdGdTRodVBFLXRxcE5UM3JnaVRFYVljVzY5QlNxZmRqRTh3a1h2aHVjcWhKLTRoSUtsTm5GREtGZDJ6cTRS?oc=5",
+   "source": "이투데이",
+   "time": "2026-12-06T01:00:54+09:00",
+   "stocks": [
+    {
+     "name": "블리츠웨이엔터테인먼트",
+     "code": "369370"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  }
+ ]
+}
