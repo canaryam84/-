@@ -1,6 +1,6 @@
 {
  "label": "12월 6일(일) 국내 종목 뉴스",
- "updatedAt": "2026-12-07T01:01:33.279023+09:00",
+ "updatedAt": "2026-12-07T07:51:23.721609+09:00",
  "items": [
   {
    "title": "오파스넷, 주식배당 단주 3389주 14일 소각",
@@ -29,6 +29,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "영원무역 발행주식 4322만4784주로 9일 변경상장",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PM2Fxc1B1eF9yS292TENoVHIwRDVNd0U1aWJyR0lfaU1Bb0hoUWNVLXJRRVhaM19WQklpbUNyQnlGUmd3OVdXcEZheGU1cE9zT2NjYkJaZjRpbHd0dUdrWFZTeW1iQQ?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-06T22:48:39+09:00",
+   "stocks": [
+    {
+     "name": "영원무역",
+     "code": "111770"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "한진칼 4일 22만3500원 마감…주간 11.49% 하락",
@@ -85,6 +99,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "InvestingPro 적정가치, 테라젠이텍스 45% 하락 전 고평가 포착 By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaei02YmV5X19xVmNqZTN6TUEzUkVfdjU1SlZjMVRmN1NHZlVfSXozbUhHcllqeFhwWV9FNVptaWo1NFA3UjVOU1RnWmtENUZ4TGhQLTh4LU1CdThMYlNVWk5NVTc1bDBHY0hzejJKMXZyRHlEQ0E?oc=5",
+   "source": "Investing.com 한국어",
+   "time": "2026-12-06T20:40:00+09:00",
+   "stocks": [
+    {
+     "name": "테라젠이텍스",
+     "code": "066700"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "LG家 장녀부부, 미공개정보 주식의혹 무죄확정…공소청 상고 안해",
@@ -256,6 +284,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 삼성전기, 장 초반 상한가…",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xcWpaQWRIN0k0YXFMVmtOWUU2RGRHUWZIZVZyUy1jcFBjc1RkYmtVUXdwVmVLQ1pqZ2VSbFpZRldBUVNsbGtHVFpvYXFaZV9RNVIwUXpmYU1faFlQVmQxZ3YyUm54QVhZ?oc=5",
+   "source": "이투데이",
+   "time": "2026-12-06T14:03:09+09:00",
+   "stocks": [
+    {
+     "name": "삼성전기",
+     "code": "009150"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
