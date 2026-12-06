@@ -1,6 +1,6 @@
 {
  "label": "12월 4일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-06T07:38:32.173310+09:00",
+ "updatedAt": "2026-12-06T12:48:09.822926+09:00",
  "items": [
   {
    "title": "골드만삭스($GS), UBS ‘매수’ 상향…목표가 1010달러",
@@ -613,6 +613,104 @@
    "dir": "up"
   },
   {
+   "title": "서울전자통신 2520원 상한가…유상증자 납입 일정 공시",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZTFM2eW5Ia3FXaVdzZEdlWmNSOTZ5cXNsdVlRWkVPdXVTTzh2ZXpVdGxiSktEdGI1Nll1YVpmX0tEUi1QSU9BZHZCdkNhakVBUXp5RjNEdi1aaFpBM080N0lSaHZodkFRN0hER1Rn0gFyQVVfeXFMTXBoT0F4bk1ub1BfWFU1NVJpd3RiR29jWGFYSWZaWWNpU1hOSWd4SVFvanhzc0V4SVh5WlBRWHRmcVh6a3E5UDVDY2F5TnBxcXVDTnB0S2NXaldFcDlVYlgyQWstOGU3b2pBcUJPa2J1QkJR?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:05:51+09:00",
+   "stocks": [
+    {
+     "name": "서울전자통신",
+     "code": "027040"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "부산산업 5만800원 상한가…3분기 영업흑자 기록",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0T20yc3hnMVozaHljWVh5TXpoUFZhdDVhX2xTb3FjdkROR3JTYVZrdUFvalN3QWxVMERtNGV6bW1JN3JlR21SQ0ZGZld6dDQ0RkNXbXNva3FINzV6VUJ0OWIzSHFJU2Q4Ukx2Yjln0gFyQVVfeXFMUDRQVC1ZLXA1dFQyQzhFbVd3czQ3YUdHblFtbTlsakZ2UHV0dUFXZEFPQlFzVWJWZkRDczJZZDRyaEIwVUJwYUllYXZZNmsyVVNtYnN6cmNmcnRZR2cxR3lYZmM3c0tNMlJhOUkyVGZrbzZB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:05:33+09:00",
+   "stocks": [
+    {
+     "name": "부산산업",
+     "code": "011390"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "비츠로시스 955원 상한가…임시주총서 무상감자 가결",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nXzNkY0x6bVFDVW5YYWV2QmVBVmxCckFIZl9kcnNYN3NOb1IycGM0YnlDMVZZd1JOS1owUEFreUJqNDlIN2pTckhWRlc3S281Vm9fRWVEdXZ0TFZJVVRfb0QwcVJyaUY2d2dhd3R30gFyQVVfeXFMTndvU3NsTzFzdVA3WEFzYl84c1B5Y3R6U3o4MVNYRjNoWlRDZUtiRWxHVzNTTmlYNE5lRlM1Zk9zOTZ4SEpJa2VZaWxTTHd0Nm5uYXUtZHNqbGhyMVp0d1NvangxTm5oOG16bXR5ZFJ2ZWdn?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:04:56+09:00",
+   "stocks": [
+    {
+     "name": "비츠로시스",
+     "code": "054220"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "파워로직스 3690원으로 상한가…카메라모듈이 누적 매출 77%",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xT2hGWkJvLXpMWFYwem4tbndBVVBPSFZ4YWQya3o5WlZIV3FwVHFZaW5KM0IzTzNDY2tEVXFzV0hWc1RnYms5ZzZzNGdfT3ppUG9CSWREb2h2alhWNjdLRERNcjZSOUxTbno1dFpn0gFyQVVfeXFMTUkxRGFFOVh1MnhlOWJ6Rm03aW9ZS3VBM2VrREtubE5BTEpsZ0dmVHR1OEdnUW9YRUFXcjZaRmxhOVRvV3M1Skk2TUhRS3F3UWVURVZNM2cweGgyeHdCNjdxRUlvckxJS0toclczM28tQXJR?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:04:38+09:00",
+   "stocks": [
+    {
+     "name": "파워로직스",
+     "code": "047310"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한국정보인증 8420원 상한가…거래대금 787억원대",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43S3BzRU9uLUVMTzRoX1l4WGp6dkRhRFNZQUV3REo2Vy1VdXpydmZCUVZLWXpEMWE5REdodHRYYWdYUVRCLUlYVFFuQWZxYndqaldLV2VjaE9wYTMwWHFEZnVjRGxYb3Y3NklDZm5GZ0VYQdIBckFVX3lxTE43S3BzRU9uLUVMTzRoX1l4WGp6dkRhRFNZQUV3REo2Vy1VdXpydmZCUVZLWXpEMWE5REdodHRYYWdYUVRCLUlYVFFuQWZxYndqaldLV2VjaE9wYTMwWHFEZnVjRGxYb3Y3NklDZm5GZ0VYQQ?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:04:20+09:00",
+   "stocks": [
+    {
+     "name": "한국정보인증",
+     "code": "053300"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "파인텍 1474원 상한가…누적 매출 늘고 영업적자 지속",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5TVhwX3FEZndNQTdQeFVWb0FLckdqVVNieTN1Z0RNcEpvZmNtMUpGaEVUV2tobTl5MVdsUjJROVhpX1BvOTN3S1FQYW5kM0xXNkdNbWYzMW5Ld3p0ZWxnUjZWMVdmWVlvV1RXRDBkX2tOZ9IBckFVX3lxTFA5TVhwX3FEZndNQTdQeFVWb0FLckdqVVNieTN1Z0RNcEpvZmNtMUpGaEVUV2tobTl5MVdsUjJROVhpX1BvOTN3S1FQYW5kM0xXNkdNbWYzMW5Ld3p0ZWxnUjZWMVdmWVlvV1RXRDBkX2tOZw?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:03:55+09:00",
+   "stocks": [
+    {
+     "name": "파인텍",
+     "code": "131760"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "라닉스 1738원 상한가…장중 거래 전부 같은 가격",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1rcURWSWxkaEpiaWhMdVF5YzY0R1JPWkp0SVhrWkNjenhVN0lvNWpFZGpzWHRibVV1ajJjUGRJSE1fdVJWOGFZcTFoZTNNRU95d2xDLUt6RFFiSTlVVTZRZU9ZcTd5UFF4clIzM2hiSVlpZ9IBckFVX3lxTE1rcURWSWxkaEpiaWhMdVF5YzY0R1JPWkp0SVhrWkNjenhVN0lvNWpFZGpzWHRibVV1ajJjUGRJSE1fdVJWOGFZcTFoZTNNRU95d2xDLUt6RFFiSTlVVTZRZU9ZcTd5UFF4clIzM2hiSVlpZw?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-04T16:03:37+09:00",
+   "stocks": [
+    {
+     "name": "라닉스",
+     "code": "317120"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[마감분석] 그린리소스, 17.92% 상승하며 6,120원 마감",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92WUlYb1c4ZnJ2aE01MGwwUlBmUnNQY0xsQlZaTWFNa1hJVXE1YW9WYVU2T1VLUlc1OE95bDEwdzltUjlCVjhjQmNISnVYNkZzMk5J?oc=5",
    "source": "شبكة تواصل الإخبارية",
@@ -1192,6 +1290,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "한독크린텍, 20억8250만원 규모 자기주식 소각 결정",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10bGw1R2U0Q1NkeXVtQl9MRFItT2lFUzl0NjlQX0t0M0Y0Y1F3UUpsbUNwelBGVHFNWEVWRHBndWJ3Y0lPemZHU0M2SGlRZTB2cnN4aEtfX09WcFd0Vktya0dNazRNQndaaWQ3WW9PX3hTcy03QXdjdWpFVQ?oc=5",
+   "source": "디지털투데이",
+   "time": "2026-12-04T14:02:01+09:00",
+   "stocks": [
+    {
+     "name": "한독크린텍",
+     "code": "256150"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
