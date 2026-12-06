@@ -19,6 +19,63 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBmN3htMGc5MGhQdGt6N2tDNlBFc3ZpbjF3WlFVS1NtQXJwby1oUmR1bkRUQ2FmS3V0S0xZRFQ0bjNnSkFpbXV4aUtSdlgxMTduV1B6N0hiUFYxSEI2a2twX2VrZmE0UkM0LVh1eWZfdDbSAXRBVV95cUxNVzFnZGdhU3o1dmhLT0w0dktodWJ3bVN1cDFORUpjR1hfY0xmeW4xR3VwdDNVY0lyQVA5TVhZNEUybnd0akpUclM0ZUZlYnlheDF5MUEzNkMzdjlobnE3N0RWT2pLcWJ1S0k0RWg2OTg0RlBjcg?oc=5"
   }
  ],
- "items": [],
- "updatedAt": "2026-12-05T12:27:52.930461+09:00"
+ "items": [
+  {
+   "name": "Bloom Energy",
+   "sub": "BE",
+   "pct": 39.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Bloom Energy stock jumps nearly 39% on SpaceX fuel cell permit filing",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHQmhNOVZSVm41Y3ZqcHVIYlBzdnk4OHNFbE5oSk0xUTY2ZlBRZl9lbTBkeXFKZkNlSWRDWjhmVk0yNUl1VEVxYVFHT2dOQjd5X0oyanRJaWdyYUo0M0tOYzItbDA1eEY4RWFOMTlLSUwyOHdrZ1lka3h3?oc=5",
+     "source": "Crypto Briefing",
+     "time": "2026-12-06T00:32:05+09:00"
+    }
+   ]
+  },
+  {
+   "name": "DocuSign",
+   "sub": "DOCU",
+   "pct": 36.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "DocuSign stock jumps 36% as Q3 revenue rises 9.6% to $896 million",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3oxVnR6ejExVnR5QU1yRC0yMVZyelA5VVphUk5sUnJreTZ0cDlDUVQyTXRyZHBPSFBSSzV5WXFfRDRFN0taaHlFb2tGMGZSeXpCSW1rcjZUNXUzbF9yQ2NwZW1RT0duWmhhb2k3WnJnaUhfNURDOU04Rk9lYnoyZjlyUW9Bcjk2UUlsQlhURFp3Q3VDNEQ1X3k4Z1dnUEtUWWphaHh5ZW1XTmhlbjl6bVJTWQ?oc=5",
+     "source": "scanx.trade",
+     "time": "2026-12-06T06:27:04+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Netskope",
+   "sub": "NTSK",
+   "pct": 28.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Netskope stock jumps 28% after earnings",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VcnpxbzJnZGlhZ25NOW9ZV3I0Yk5ISUhaUkRMS25KTnhOUkVXOTFsNGNreEMzRHcxeUpVNFo2X1FzbTFKVGNRSVNFcVQ2MnFvSTM3aXA3V3hTVlh2VTlXYy1BcHg0dFlTdU1SQ05nYTVXdjM2RUxmZVFR?oc=5",
+     "source": "Startup Fortune",
+     "time": "2026-12-05T23:31:32+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Quantinuum",
+   "sub": "QNT",
+   "pct": 28.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Quantinuum stock jumps 28% on NSA warning",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0yT24tWmxLSUJIbTEzM3UxRmtXYk9rVks2dlgyR0pVQTlFRlpFT3VZZXJZYW44SjltR1g1aW8zN0hldUtIbnVjNGFiU1BleE1DMDFLNG82dzZNYmNCOUNRa0JMYUY3SE9tUjgtQnRMaTlnUkc3MHRUN1gxMXg?oc=5",
+     "source": "Startup Fortune",
+     "time": "2026-12-06T04:43:45+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-06T12:04:18.958464+09:00"
 }
