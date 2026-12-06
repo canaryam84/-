@@ -89,40 +89,6 @@
    ]
   },
   {
-   "name": "신성델타테크",
-   "sub": "코스닥 · 065350",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 6,
-   "articles": [
-    {
-     "title": "[속보] 초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-05T20:21:30+09:00"
-    },
-    {
-     "title": "[특징주] 신성델타테크·파워로직스 상한가…AI 전력난에 초전도체 테마 재점화",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWXhjbmJHSi1sVGh3UXoyeDNUSHZwSzhWRWdvdnlNMW15RVhvYU9WNFFnT29ZRV9kVl9oZXdEUnMyeVQxSVN1c2Q3cGh0Ti1TNDczMThoYVBpNEMya0VkYzl2NVZFOEhGRkE?oc=5",
-     "source": "https://www.moneystorm.kr/",
-     "time": "2026-12-04T17:51:47+09:00"
-    },
-    {
-     "title": "[마감분석] 신성델타테크 상한가 기록 4만2500원 마감",
-     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPOHB3SmRNSlB3VEtHRUNORDdHZUZKbTZ1SkF2SWRIY2ZPZEdBUTNoZXRnYXl6NHlyQVRTdG1tUlNxLU5XTnFnZlROaWhBclRaeWc0?oc=5",
-     "source": "شبكة تواصل الإخبارية",
-     "time": "2026-12-04T16:09:17+09:00"
-    },
-    {
-     "title": "[마감분석] 신성델타테크 상한가 기록 4만2500원 마감 : 기업주식정보",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXSkZPeHIySDdlV3ZCMUs2V3dvTGM0YUFIVGJlX256eGtCYmxKTG0yTkxoRUNzV2VpU0RXRml0VTVLQXphZ0tvUExjdw?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-04T15:47:24+09:00"
-    }
-   ]
-  },
-  {
    "name": "코나아이",
    "sub": "코스닥 · 052400",
    "pct": 30.0,
@@ -144,7 +110,7 @@
     },
     {
      "title": "코나아이 주가 21% 급등 후 하락 마감…지역화폐 예산 확대 호재 소진",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZT3N1Q2tpNHpsNHFfcDdhZ0FJeHgwNHg2UzY0UWR6ZlB0VUNWd3pZcEpmXzNsR3k3N3hhZ0ZMQ0FrM2xsTm5ST19mSS03YnZTdE5DSy1CLUsxV2l0MzlLM2JTZE9WbXNIVzEzbXFNVEJxMms?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tWkNNTE5XdkZKdmVIZEVHbEdvbGhZSXR5ZXJJMFd6NnlhWEloTmZHVGFyUW8yU2g0ZXQzTjFYVXBvM3dMVXFjQlZTaFFWSVdKRmNfLVRNb3Q0aGJkWHR5Znp5cDYyTG5pdzNuYmRzSGcyZw?oc=5",
      "source": "스페셜타임스",
      "time": "2026-12-04T15:51:04+09:00"
     },
@@ -153,6 +119,40 @@
      "link": "https://www.yna.co.kr/view/AKR20261204043951008",
      "source": "연합뉴스",
      "time": "2026-12-04T15:45:03+09:00"
+    }
+   ]
+  },
+  {
+   "name": "신성델타테크",
+   "sub": "코스닥 · 065350",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[특징주] 신성델타테크·파워로직스 상한가…AI 전력난에 초전도체 테마 재점화",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWXhjbmJHSi1sVGh3UXoyeDNUSHZwSzhWRWdvdnlNMW15RVhvYU9WNFFnT29ZRV9kVl9oZXdEUnMyeVQxSVN1c2Q3cGh0Ti1TNDczMThoYVBpNEMya0VkYzl2NVZFOEhGRkE?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-04T17:51:47+09:00"
+    },
+    {
+     "title": "[마감분석] 신성델타테크 상한가 기록 4만2500원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPOHB3SmRNSlB3VEtHRUNORDdHZUZKbTZ1SkF2SWRIY2ZPZEdBUTNoZXRnYXl6NHlyQVRTdG1tUlNxLU5XTnFnZlROaWhBclRaeWc0?oc=5",
+     "source": "شبكة تواصل الإخبارية",
+     "time": "2026-12-04T16:09:17+09:00"
+    },
+    {
+     "title": "신성델타테크, 장 초반 상한가…4만2500원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QOUFKVHRKU0tFZWFwSUd0TS1Vc1Z1b3BaQjF3LXZwc0NLUzlIbGpzWlM3eWx3TkNuQXVBaWVRbVhhRGNUb2YxVmdnc21sT2RLZDVtVU5Xa25MT3I2ZnNKZ2VrTjRDdw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-04T12:34:50+09:00"
+    },
+    {
+     "title": "[속보] 초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-04T09:42:24+09:00"
     }
    ]
   },
@@ -233,16 +233,16 @@
    "newsCount": 2,
    "articles": [
     {
-     "title": "[속보] 초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-05T20:21:30+09:00"
-    },
-    {
      "title": "[특징주] 신성델타테크·파워로직스 상한가…AI 전력난에 초전도체 테마 재점화",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GWXhjbmJHSi1sVGh3UXoyeDNUSHZwSzhWRWdvdnlNMW15RVhvYU9WNFFnT29ZRV9kVl9oZXdEUnMyeVQxSVN1c2Q3cGh0Ti1TNDczMThoYVBpNEMya0VkYzl2NVZFOEhGRkE?oc=5",
      "source": "https://www.moneystorm.kr/",
      "time": "2026-12-04T17:51:47+09:00"
+    },
+    {
+     "title": "[속보] 초전도체 관련주 일제히 급등…신성델타테크·파워로직스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyX3NURFFSNWhYWkpieTd4cm9UU2NTTFRiNEpXLWwwZ0NEODBpaFZ5UVIzZFQxeFVnUlhmYmNEVktPMXNiNWs1RFFLZWZRNUJrZndHVXRZMnVJTmtrMHRyLTVheEVLZG5E?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-04T09:42:24+09:00"
     }
    ]
   },
@@ -262,7 +262,7 @@
     },
     {
      "title": "[특징주] 부산산업, 23%대 급등…부산시 역대 최대 국비 확보에 수혜 기대",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xSmlsLWxBSTFyM2pRLWFQRmxGMmZnOEFwRHRnVEIyMHZTN1hUeURjWGZmazJmc0R0UXcyQW9DOHJqRnQ3c0JQLWxFcE9JWFdpVHFYcA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CNkpCdVpCa0xLcWdNQmxFY0NSQmM1MUVlTWNENnZZUDl3OG5vTzhqcnUwM0VlVHduaUstSG5ORXBIbFRnTm9EcmlNZ2s4NVk5OVMwRmlyemdRcE1xTnQ4VklSaDF2T2JsVElsVjVVR2pKUQ?oc=5",
      "source": "이투데이",
      "time": "2026-12-04T10:50:00+09:00"
     }
@@ -371,6 +371,22 @@
    ]
   },
   {
+   "name": "삼성전기",
+   "sub": "코스피 · 009150",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 삼성전기, 장 초반 상한가…",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1xcWpaQWRIN0k0YXFMVmtOWUU2RGRHUWZIZVZyUy1jcFBjc1RkYmtVUXdwVmVLQ1pqZ2VSbFpZRldBUVNsbGtHVFpvYXFaZV9RNVIwUXpmYU1faFlQVmQxZ3YyUm54QVhZ?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-06T14:03:09+09:00"
+    }
+   ]
+  },
+  {
    "name": "비츠로시스",
    "sub": "코스닥 · 054220",
    "pct": 30.0,
@@ -380,7 +396,7 @@
    "articles": [
     {
      "title": "비츠로시스 955원 상한가…임시주총서 무상감자 가결",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nXzNkY0x6bVFDVW5YYWV2QmVBVmxCckFIZl9kcnNYN3NOb1IycGM0YnlDMVZZd1JOS1owUEFreUJqNDlIN2pTckhWRlc3S281Vm9fRWVEdXZ0TFZJVVRfb0QwcVJyaUY2d2dhd3R30gFyQVVfeXFMTndvU3NsTzFzdVA3WEFzYl84c1B5Y3R6U3o4MVNYRjNoWlRDZUtiRWxHVzNTTmlYNE5lRlM1Zk9zOTZ4SEpJa2VZaWxTTHd0Nm5uYXUtZHNqbGhyMVp0d1NvangxTm5oOG16bXR5ZFJ2ZWdn?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53b1NzbE8xc3VQN1hBc2JfOHNQeWN0elN6ODFTWEYzaFpUQ2VLYkVsR1czU05pWDROZUZTNWZPczk2eEhKSWtlWWlsU0x3dDZubmF1LWRzamxocjFadHdTb2p4MU5uaDhtem10eWRSdmVnZ9IBckFVX3lxTE53b1NzbE8xc3VQN1hBc2JfOHNQeWN0elN6ODFTWEYzaFpUQ2VLYkVsR1czU05pWDROZUZTNWZPczk2eEhKSWtlWWlsU0x3dDZubmF1LWRzamxocjFadHdTb2p4MU5uaDhtem10eWRSdmVnZw?oc=5",
      "source": "잡포스트",
      "time": "2026-12-04T16:04:56+09:00"
     }
@@ -494,13 +510,19 @@
    "pct": 19.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 1,
+   "newsCount": 2,
    "articles": [
     {
      "title": "[특징주] 지니언스, 美 PQC 전환 권고·보안주 급등 속 19%대 강세…후속 상승 지속",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JQTZJRjlmdWFVNE9iS2xBLUxZdS1aa3pXUWtMLTJ2Ri0yeFlrT0pzQ1YwUkl4WVU1eU5oVU1LMEZ0XzEtT1ZsSHBUd1JWVUJZNFRkaGpHYWNsZnMzcmZJM1Bjek9QUVhVcER4Ug?oc=5",
      "source": "와이드경제",
      "time": "2026-12-04T09:47:17+09:00"
+    },
+    {
+     "title": "[특징주] 지니언스 주가, '양자보안주' 강세 속 장 초반 17%↑",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9BaE5QV0F1YTlPR1FnM0FFMkp4NkdrMlhWeXVobFN1VDAtT1V4UGJnMnNkSDdZMGhlWEZrX2RrRzVzSHAwUnBBOHlDRlVXZkxFRkhHLVJuZGpoR3I3ZlFuSXRNMldRMWtiT1E?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-04T09:37:35+09:00"
     }
    ]
   },
@@ -559,5 +581,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-07T01:31:20.295135+09:00"
+ "updatedAt": "2026-12-07T04:15:10.183144+09:00"
 }
