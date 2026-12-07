@@ -1,0 +1,51 @@
+{
+ "label": "12월 7일(월) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 6.26,
+   "text": "+6.26%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TczVvTDJaZE9FR2N2YnFnTTZ5TE8wNnhIYVpiVzdhQnFjaHd0SkpyRUFFMlQwTkZhVGw5VExmYzNrRTdITzBvMTIxLVlmaUJZT3pCQUdQNnU0bXNseHRLQ09jS1FzNWNH?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "이캐시",
+   "sub": "XEC",
+   "pct": 36.03,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "이캐시(XEC) 20%대 급등…업비트 원화마켓 304개 중 263개 상승",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5MR0N2NGxyVW9aRHp5dzY0QjY5LV9wVXVCeE9odlJYb0JlNkRncTQwOWdWUERuTUw5WlRNZ1B4cnZLWFJqSVRfN0dR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-07T08:02:18+09:00"
+    },
+    {
+     "title": "이캐시(XEC) 36.03% 급등…업비트 304개 중 256개 종목 상승",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VRF85djlsQktYU3lWU09SdEVzaWEtYU5CbkJOOFBhMXRpZHRZR0ZPZ3FVaGJWRGJ5a0hITUFvMENJdzEtTFhHYmtR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-06T20:01:55+09:00"
+    }
+   ]
+  },
+  {
+   "name": "폴리스웜",
+   "sub": "NCT",
+   "pct": 23.76,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[업비트 TOP10] 폴리스웜(NCT) 23.76% 급등 1위…10% 넘게 오른 종목 4개",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUQzJ6dDlIdTg4TnU5WUpUQ2lxY2Jxb2pqUktWYy1EYnc4VFlrVklVY1lrTzlPYXA4VG1aYkNFVnNUUDBSc1MtWTRB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-06T12:01:26+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-07T21:56:00.410802+09:00"
+}
