@@ -1,0 +1,459 @@
+{
+ "label": "12월 8일(화) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": 2.0,
+   "text": "+2.00%",
+   "exact": true,
+   "source": "Investing.com 한국어",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xZm5Md1NnNkdyelIwcGgzUjR6UDlZRHlkZWMxZ2xISGc0U1VtUkUxMHo3SERlQ0xmNHhFR2JVb1AyMENEOVQtZjdETU9kLVJvOGtBNGpZMFh3eWZwNWJMNEp6WjROMlQ2TC15Wm9pU1o?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": 3.15,
+   "text": "+3.15%",
+   "exact": true,
+   "source": "BBS",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0weW9QYnBEVFY5OV9GdHRQS0I3Ykc0ZlVlOURyaWktaU5GMVdrMzFQQzllZE9RZkVoQ2F6Z29DdWsyMmJGY0Z1RklhS1FlYWtJbTJvVFlVOUtxa2VKd3dCaVNrREkwaVdXVk5j?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "빅웨이브로보틱스",
+   "sub": "코스닥 · 0035S0",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 6,
+   "articles": [
+    {
+     "title": "빅웨이브로보틱스 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90M3E5cHVYY1UzN1VvQnVLckcxQWY5WUtIZzd2ek5PWXNDeDNGcXUxTW5UeW5FSnhjWG95MVRnQ0QxNmFXNVNCMEJramdVN2hIRlhuV1F4NTJJUkVtQl91QVRmaG5mTWxG?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-08T09:32:12+09:00"
+    },
+    {
+     "title": "[특징주] 빅웨이브로보틱스, 삼성중공업에 휴머노이드 공급 소식에 상한가",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/08/BNYAMEFU55AAVB7X643BHWZGOM/",
+     "source": "조선비즈",
+     "time": "2026-12-08T09:26:56+09:00"
+    },
+    {
+     "title": "빅웨이브로보틱스, 삼성중공업에 피지컬AI 플랫폼 공급…상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MeTg0U2xxUW5UdzY5aW5fckoxSGgtdlhDY1dwZFRNRjZ3RFRKd1hPRGxFdzdrUEZta003T1pwVlNfV1JxZTAxU2kycEhWSnBmTTA1dE41Z0FNV1A0WXZ6eHFrc0FUZGxz0gFuQVVfeXFMUG1ibGJqclp5LW1Ed25lS04xZi0wQWJEbGNNaTNXdWtfdHJsZW85X1FkNXJnczRaOGFqbVJfa0VveW9JY1o3dklOSlo2U1VxdHp6R01EY2xPQldpMV8wcTBWekxlRUdZeFdxY3RSQmc?oc=5",
+     "source": "머니투데이",
+     "time": "2026-12-08T09:26:21+09:00"
+    },
+    {
+     "title": "[속보] 빅웨이브로보틱스 상한가…로봇주 전반 강세, 일부 종목 급등세",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bjJ6TEllMWdLX1IwTUZzcExBX2NXNTNKUXpNajI4NjUzX280WS1RdFFfajliZ0N6NVRjWlRudnBCRlNRX21ma1duX3JKcGdVOF9VSWVlZmhYbHhjTmVrSHNsRm44UTFy?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-08T09:21:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코난테크놀로지",
+   "sub": "코스닥 · 402030",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "코난테크놀로지, 1만5010원 상한가로 출발",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1scVBuTHJfb2dUdl96R0xqQjRTaUxhME5MYVhZZ0E1V1VBUVk3Z3FBaGxuS1ZVang2NEluM0NmTmZXcUhxWXRXejN4TzRzSDJTWk1qemFoOWJ5ZVNWR21Ic04ycHZnQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-08T12:58:38+09:00"
+    },
+    {
+     "title": "[특징주] 버넥트·코난테크놀로지 상한가…정리매매 '동양2우B' 99%↑",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rS3MxUDNnNi1pNnNySnV5eFZGQ1F6aDJpaFVPRU5YMGxaXzhFMXoweGUwNkd6M2Z3XzVzX0tuV2V5SDNWUWhybzRBS3lfZE1FU2k2UlNkMGYwZkRTY01rZGJsV3BqbTFISVE?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-08T11:32:24+09:00"
+    },
+    {
+     "title": "코난테크놀로지 주가, 상한가... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ObjNpdHBrMjNuV0FfZVFkWUN2bFVwa19GWDJEVGhjX2dZQXBIeDA3LW9qM3ZLN0FvbE9pZWMyS3dPUlU2ZElPQ2g4SURiWmtnVHlEdFFXYTd2MWNTdE9GOV9KMkFhR1c0VEE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-08T09:19:28+09:00"
+    },
+    {
+     "title": "AI 챗봇 관련주 급등세…코난테크놀로지 상한가, 에스피소프트·솔트룩스 20%대 상승",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkdpOHZJa2JacW53aTJNRXBaaTdlejNTdzJVR0dtV3R5UkdUbVphblVYUjNYTkJQMTF3dFJoR2dneEc1MXN3RnNyZ0h6Qk16ai0zdDhad1VwY0NvelF3LTN2STBiU0U3?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-08T13:40:47+09:00"
+    }
+   ]
+  },
+  {
+   "name": "버넥트",
+   "sub": "코스닥 · 438700",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[특징주] 버넥트, 상폐 기준 완화 기대감 속 저시총주 강세에 상한가",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wQW1JUThYSF9PV0lvTGMxdG5zT250VGJEUjkxS3VJbk1PcXU5WmJXYUJHMkgzWGFycUg0LWNkN21YYTdiRHNhdWpycjBicEJpNHkwSk00dXBIdU1TR2MybjhETFBGcl9lLUVCUQ?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-08T13:26:58+09:00"
+    },
+    {
+     "title": "특징주, 버넥트-증강현실 테마 상승세에 29.98% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04SW9SV0NScEZ1bjB3SG5zQzZ4clVvRkIxMFhJVlFGbm1BbVdjazRsMHRCeDFKRlpLMlJQZkJ4UFpnczY5Nkl5eE1FbkJLb2xQd3c?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-08T13:03:19+09:00"
+    },
+    {
+     "title": "[특징주] 버넥트·코난테크놀로지 상한가…정리매매 '동양2우B' 99%↑",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rS3MxUDNnNi1pNnNySnV5eFZGQ1F6aDJpaFVPRU5YMGxaXzhFMXoweGUwNkd6M2Z3XzVzX0tuV2V5SDNWUWhybzRBS3lfZE1FU2k2UlNkMGYwZkRTY01rZGJsV3BqbTFISVE?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-08T11:32:24+09:00"
+    },
+    {
+     "title": "버넥트 주가, 상한가... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE55OW1tSjgxUm5VUGtrMGhDNHV0dWNHbnRPOU5uUW02V0xNNk5QOElBWHFhaWo0MTY0LVlDbE50WkhZMjA1RFk2Y0dCcnNyRGktd2VTTTFZdEhiVkVjc0l4N3poWFZiT1E2NlE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-08T09:41:53+09:00"
+    }
+   ]
+  },
+  {
+   "name": "STX그린로지스",
+   "sub": "코스피 · 465770",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[특징주] 상폐 기준 완화 기대에 저시총주 급등⋯STX그린로지스 28%↑",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11UkxsU2hvRHRVcGFyTllPUlJvTVFOcVl6MUR4QW5FN20zZGJHSHhvNFQtOExuOGphZ3lROVBNVGQtOHdCaU9WWm1pd1FwVFlfd2hTZHJUOG1fdw?oc=5",
+     "source": "브릿지경제",
+     "time": "2026-12-08T10:45:00+09:00"
+    },
+    {
+     "title": "특징주, STX그린로지스-해운 테마 상승세에 28.75% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Cc29EN0EyV2NPa2FGRWJaTzVCbXFpQWhlY05scWg1LWZXdllsa3h5N040UWhDOWo3RjNWNWNmUUx1cDA2aHprVXd6UlZacUZXSUE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-08T09:53:11+09:00"
+    },
+    {
+     "title": "[서울데이터랩]코스피 거래상위 종목 혼조…현대제철 11%대 강세, STX그린로지스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5aQ3BpTS1WdVktZWxoSkE0YmpSOEw5Nm9VaFdTa2R2OVNTVFUyYkVxWjdHZlhhNHNJYkZkQWFOM3c0MU9sZWFSYlF1NGpJQjR1cFdMa1BJcVJMWUZMWmlsd2VWdXpraXg5QzF0U1RRbXFVZXlqOGgxTEJwTHdqdw?oc=5",
+     "source": "서울신문",
+     "time": "2026-12-08T13:48:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "카페24",
+   "sub": "코스닥 · 042000",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[마감분석] 카페24 상한가 기록 2만2100원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MUzJHZnYtbkdQUlgxT09aT04zNUh2N1FiTVZNTmVPU1RVQzNqaHVGNHpmeG5yd3JhRE16bWNDYXY5eDhjUXVKWl9YMA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:47:40+09:00"
+    },
+    {
+     "title": "[특징주] 카페24 장중 2만2100원 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NbWo1ZVo5NmFSV0hqUkNIbnNldkdIUlJvcEVRUVptaERjcmtmVHdTdnFlV0Z2endwRmFGQkt6cktWdGZqWnBTOUN1cXFsU2RPRHdFTEpjRTlrWWc1U3hBd29GTDlYQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-08T13:05:12+09:00"
+    },
+    {
+     "title": "특징주, 카페24-전자결제/전자화폐 테마 상승세에 29.77% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zR3FUc1hkRTh1cEQxQzhsS21peVVmOTluRXZ3MXdfQm5GTkVuMVJwQ19ISmN0dFh3UVJSQUkxTV9ENFFyUXpWd1RTYWtKTUJUREE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-08T11:33:17+09:00"
+    }
+   ]
+  },
+  {
+   "name": "에스피소프트",
+   "sub": "코스닥 · 443670",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "에스피소프트 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oeHl0aFBDd1lwTEdVNXhLbTNiVDEyb1QzSUtPYl85ZlNqdks1RjNpOVQ3TkJZNW8xVVNnTWRZUUxsNVpkTzJTWlVzb1hVelhESEdIVjNHUTQ5RmJCeTc0aEt0dm51UG94TlE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-08T14:09:31+09:00"
+    },
+    {
+     "title": "AI 챗봇 관련주 급등세…코난테크놀로지 상한가, 에스피소프트·솔트룩스 20%대 상승",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkdpOHZJa2JacW53aTJNRXBaaTdlejNTdzJVR0dtV3R5UkdUbVphblVYUjNYTkJQMTF3dFJoR2dneEc1MXN3RnNyZ0h6Qk16ai0zdDhad1VwY0NvelF3LTN2STBiU0U3?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-08T13:40:47+09:00"
+    },
+    {
+     "title": "[특징주] 에스피소프트 장중 20%대 급등 9280원 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAwa2pGYi04aFNKaWd5a01kVV82bG9UUnlUZE9Id3VTMl8yenlLdV9CTTl1QmNTckgwYU1YQ2FRSHN2ZUpPOHlKeEdZbw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T10:23:08+09:00"
+    }
+   ]
+  },
+  {
+   "name": "삼성중공업",
+   "sub": "코스피 · 010140",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[특징주] 빅웨이브로보틱스, 삼성중공업에 휴머노이드 공급 소식에 상한가",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/08/BNYAMEFU55AAVB7X643BHWZGOM/",
+     "source": "조선비즈",
+     "time": "2026-12-08T09:26:56+09:00"
+    },
+    {
+     "title": "빅웨이브로보틱스, 삼성중공업에 피지컬AI 플랫폼 공급…상한가",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MeTg0U2xxUW5UdzY5aW5fckoxSGgtdlhDY1dwZFRNRjZ3RFRKd1hPRGxFdzdrUEZta003T1pwVlNfV1JxZTAxU2kycEhWSnBmTTA1dE41Z0FNV1A0WXZ6eHFrc0FUZGxz0gFuQVVfeXFMUG1ibGJqclp5LW1Ed25lS04xZi0wQWJEbGNNaTNXdWtfdHJsZW85X1FkNXJnczRaOGFqbVJfa0VveW9JY1o3dklOSlo2U1VxdHp6R01EY2xPQldpMV8wcTBWekxlRUdZeFdxY3RSQmc?oc=5",
+     "source": "머니투데이",
+     "time": "2026-12-08T09:26:21+09:00"
+    }
+   ]
+  },
+  {
+   "name": "인스피언",
+   "sub": "코스닥 · 465480",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 인스피언 이틀 연속 상한가…장중 6270원",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ueUhkR3preV9kYkZnVWc5cnlPa0ZXaXY2YXdQWTNfS3pwYUc3alpOV1NjOWhRX3c3b1c4NnNZVGppMTdTSkx1alFoVEE2V01NVFpvOGZCcWRRTE1SZVNuWXI2N3JmZw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-08T13:24:52+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지니언스",
+   "sub": "코스닥 · 263860",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 지니언스 상한가 다음 날 12%대 하락",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJMWRlbUpzbHRYR2dYVDRTSlZNajA4b2RFeWtKNUFubUNJUkZadzQySk9pU2ZSdXdJekZrbGJJS1gtOWhUY3pMbW1uZ2dHRF81Tl9fTHpPTldTQ3pJejhGZ2dhTnpSZw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-08T13:18:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엔젠바이오",
+   "sub": "코스닥 · 354200",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "엔젠바이오 984원 상한가…정밀진단·제약유통 매출 확대",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zdEI4OVNKWjh0UE9RYVJ1OEJWLURJQ2paLVBmRWhqc0Q2OWVFZTgybUJwSTVKYkxJeDVkVW9Odm8zWExJNDFBcE52VTluSHdGZUZFZUlmcFpoYVdQWG9fMHlmQkprb3BRTGo0bEVnNDRtQdIBckFVX3lxTE1zdEI4OVNKWjh0UE9RYVJ1OEJWLURJQ2paLVBmRWhqc0Q2OWVFZTgybUJwSTVKYkxJeDVkVW9Odm8zWExJNDFBcE52VTluSHdGZUZFZUlmcFpoYVdQWG9fMHlmQkprb3BRTGo0bEVnNDRtQQ?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-08T15:46:03+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이글루",
+   "sub": "코스닥 · 067920",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 이글루 상한가 기록 1만2580원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11QUR6Z01TYXBCUkpRX1FkNEt1bUNBT0hRNmVqVTJORjVBWk5DeElYekxYOFdZQm9FR0RoSDBLbzQwWWpORWJaVl8zcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:47:16+09:00"
+    }
+   ]
+  },
+  {
+   "name": "솔트룩스",
+   "sub": "코스닥 · 304100",
+   "pct": 27.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[마감분석] 솔트룩스 확인된 공시 없이 27%대 급등 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkZTROdkxxN2xtemlxMmRUbmd5SHlGVnhSS2ZPa2dvZjk5aWc1RTVEalhtYUF1bTgxMkNtelAzekhDZGYwd1k0bnhkbw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:47:55+09:00"
+    },
+    {
+     "title": "AI 챗봇 관련주 급등세…코난테크놀로지 상한가, 에스피소프트·솔트룩스 20%대 상승",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTkdpOHZJa2JacW53aTJNRXBaaTdlejNTdzJVR0dtV3R5UkdUbVphblVYUjNYTkJQMTF3dFJoR2dneEc1MXN3RnNyZ0h6Qk16ai0zdDhad1VwY0NvelF3LTN2STBiU0U3?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-08T13:40:47+09:00"
+    },
+    {
+     "title": "[특징주] 솔트룩스, 장중 15%대 급등하며 1만5000원선 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01NXd6SmlXaWoxMEZEWXA2bjNUUVYwX292R0lRejJ0ZUxmVDREYkNxeUh6czM3eGNRUkxRMF9tWmZ5SlFyMmFISXN4TQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T10:23:49+09:00"
+    }
+   ]
+  },
+  {
+   "name": "휴네시온",
+   "sub": "코스닥 · 290270",
+   "pct": 24.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "휴네시온 24%대 급등 마감 확인된 공시나 호재 없어 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRTVl6XzZlY0Y2X2cxYkRrTkxjZ3dYdFJENzB0eGJnd28wWVdjYklNM2ppQjRMcDl0NDhfZ0tuMFk4M2RWSGJrdzI4NA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:48:10+09:00"
+    },
+    {
+     "title": "[특징주] 휴네시온, 시장 관심 속 18%대 급등세",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vX2xocTR4R2hUYWNDdmdhUk4teWhIa3JuTEFvd1JuYWFDV29nbU91RXFMSi1pYVZ3UjAtMm5aejFVUGlpZWYxcDJQOA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T10:23:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "디아이씨",
+   "sub": "코스피 · 092200",
+   "pct": 22.37,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "디아이씨, 22.37% 급등하며 5,470원에 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0VHV6YzJrMVZzdkZLcWxoZ2E5R3liLV9NRnY2MDdLSmNCRXdpSUl1QXFnbDBqcFlvem5HS2NtTEItd05qNE5LWTF4NA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:48:23+09:00"
+    }
+   ]
+  },
+  {
+   "name": "에이엘로봇",
+   "sub": "코스닥 · 471800",
+   "pct": 22.02,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 에이엘로봇, 22.02% 급등하며 17,290원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85Y0VDQTFsaHlLTF96Q2tfNkpKOTRQam5VM29uTDAtcHU4N3BIdXZpWG5aZkQwU244Tmd3akdiVXltWVo3aExESlZmMA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:48:32+09:00"
+    }
+   ]
+  },
+  {
+   "name": "레이크머티리얼즈",
+   "sub": "코스닥 · 281740",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 레이크머티리얼즈 20%대 급등하며 1만3270원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1QYkE2TXA1ZENUcTQ4ZWZkZjlKRFJOejYyOTZ0anBiNmJUdlFHVnRMWTNQdmltR2xxb3VLQ3ZwcXNLeGx5WF9CTy1EUQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:48:49+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이수스페셜티케미컬",
+   "sub": "코스피 · 457190",
+   "pct": 19.67,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 이수스페셜티케미컬 19.67% 급등 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54cjU0empoUHNGVzJYWW9Kdl9DVGRYSEVINzM0ZHhsRnd1Y2VVcTNIazVha0VfR3pudWMwSXFNZVFXTUFxbldDOERYdw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:48:58+09:00"
+    }
+   ]
+  },
+  {
+   "name": "폴라리스AI",
+   "sub": "코스닥 · 039980",
+   "pct": 18.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 폴라리스AI, 65억 규모 유상증자…주가 18% 급등",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xaXF6NTVLS1FfX3BlRU5VSlRLY05JMFI0dGpmZksxMEswTHZHX1gzNTZiODB6WW1YblM5TDZkX0RxVEJvSHdqZTg4NmJOcDczZjR4ZW5nM2NudzBUZ0NmZ0l1NWhiTko1R2Fz0gFuQVVfeXFMTXlmWl91YTI3WlhwTFRPeERyalJHd0c0QTVLVjNVa0dvbzItVldteXZXSWhMamxFSm5OMmk3R3IwSnVUV0lfQ2FXUHo2dWVpM1BRMURrbUZ6RjZVUDBrNEp5SmRVMjVURVNHWjgtYWc?oc=5",
+     "source": "뉴스드림",
+     "time": "2026-12-08T10:53:40+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파이오링크",
+   "sub": "코스닥 · 170790",
+   "pct": 16.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "파이오링크 16%대 급등 1만9340원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EUjhsc0F6ME41SUJXWnRHblBmYXNoVDl3LUVJUUlsQjRaSFFvWko0Snh2TUZxYkxnVk4yakpvdkEtWW02VDR2SU9RMA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-08T15:49:14+09:00"
+    }
+   ]
+  },
+  {
+   "name": "디모아",
+   "sub": "코스닥 · 016670",
+   "pct": 15.09,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 디모아-증강현실 테마 상승세에 15.09% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3clZoM0ZMNXY3eXg0aDFSeG9IelI1eW9wUjFhYW1uMl9MNUV4ZnQwaV9sVTd3VXozdHdtWmJETHYwbEw0SWwyVDBscU5kVWlnN1E?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-08T13:03:09+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-09T04:41:23.976025+09:00"
+}
