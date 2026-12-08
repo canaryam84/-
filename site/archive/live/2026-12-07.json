@@ -1,6 +1,6 @@
 {
  "label": "12월 7일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-08T15:48:10.252997+09:00",
+ "updatedAt": "2026-12-09T04:11:50.745055+09:00",
  "items": [
   {
    "title": "코위버(056360) 주가 12.79% 급등, 최근 9개월 주요 공시는 0건",
@@ -47,6 +47,24 @@
     {
      "name": "휴네시온",
      "code": "290270"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RM3pWNVFQLXZhTnlxM0lEcmtzQ00wdlFSYWxQRHB1bnEwdmtYZUNjM21DRi1ieEludnI2Ui1xZ0N4YWVuWkpNQVltRWlzemxuMjNoc0hIX3ZtRkd3R1pZUkE4dw?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-07T21:14:44+09:00",
+   "stocks": [
+    {
+     "name": "HLB",
+     "code": "028300"
+    },
+    {
+     "name": "HLB제약",
+     "code": "047920"
     }
    ],
    "thin": true,
@@ -2607,6 +2625,20 @@
    "dir": "up"
   },
   {
+   "title": "인스피언, 라온시큐리티 인수에 상한가",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR25zNlFFVlpDY3FiS0xyeXNHSFBKYmdCS1haVFVDSndYb25yenlkNmJQMWVxT3l0a1J0YTZ5YS1URndqWU9Vb2lLdjdqNmFlZjdFMGpZNUVSczFCNl9hUlpVSjJWMi1OVTVBR2ZSV2hMTFFzRWU1TXpyd2N5THNmQlkwWV9GZw?oc=5",
+   "source": "데일리바이트",
+   "time": "2026-12-07T09:29:02+09:00",
+   "stocks": [
+    {
+     "name": "인스피언",
+     "code": "465480"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 인스피언, 라온시큐리티 인수…장 초반 '상한가'",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qWmE4UV9oMWpfcFFySWtsVXlXRXl1eTIycWJOQW8tOE1tbzlQeWtiRHV3bVh0clNkbG44aElnTHFVTXpLN1FkLVoxVGE2WE54RkpRdUVZbHRVTlpz?oc=5",
    "source": "뉴스핌",
@@ -3512,6 +3544,20 @@
    "title": "한화증권, GS건설 목표가↑…\"내년 이익증가율 업계 최고\"",
    "link": "https://www.yna.co.kr/view/AKR20261207020900008",
    "source": "연합뉴스",
+   "time": "2026-12-07T08:36:45+09:00",
+   "stocks": [
+    {
+     "name": "GS건설",
+     "code": "006360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화투자, GS건설 목표가 4만8천원으로 상향",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWlpcU9QSlQzQ1l6ZXFTLVEwR01iN2RRcERpb2tZcEF6LWc3cDZzcnNLb1dFSnB3SXZrT1d4c0h5RnFQVzY1MV9XZWlsemZpQ2l6dU5XM2JXalpvUUtVdEVRQ2lLVDRfcVRlNmt0VGJDUzhVd291dnBLTlhudGduSENTNmNTUVV4QS1jaUp4UzUwbm50TkE?oc=5",
+   "source": "데일리바이트",
    "time": "2026-12-07T08:36:45+09:00",
    "stocks": [
     {
