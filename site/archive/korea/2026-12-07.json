@@ -1,0 +1,531 @@
+{
+ "label": "12월 7일(월) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": -0.34,
+   "text": "-0.34%",
+   "exact": true,
+   "source": "KBS 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56YU0xRld0a19sX1QxR0hrOWRKZVlSVm9uOEhPd01ueGprS3BZQVVOM1N3dVR5bW4tT2Z1U01yYXA2cXBKcVUzQUQyVDZwYnNETnZjclhUanlrYWs?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": -0.58,
+   "text": "-0.58%",
+   "exact": true,
+   "source": "아시아경제",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxTkVIMEFSTUxWR2t1NzdzTEx6VVJBLU05Tkx4SjFfeUMxT1IwNDRoSUc5SW0xN1N4MjRGUUFRNEQtdDdBMVB0Q1ZEZnRxWndkVFNqb1dLYWtVamVQQ3M3SQ?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "파이오링크",
+   "sub": "코스닥 · 170790",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 11,
+   "articles": [
+    {
+     "title": "파이오링크, 오후 1시대 상한가 1만6640원 유지",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KbVhCRU5ja0xjdGU5VmxHVWpfVy1KbldiZExEUno5YnVBaWVBOElGZFZkZTAxWE8zbGViR0tfM2dMV3AydnZtaTVfTGRuUWdkTk95ZUZndXFERzVrT3lESkhmWXVIUQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-07T14:07:53+09:00"
+    },
+    {
+     "title": "파이오링크·휴네시온 거침없는 상한가…AI 데이터센터가 깨운 클라우드주",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwTTlIcEROMFBkV2M3cEpQSUNJcGxHT1BqRFdtOUlaR1o2ZlY5VFIyRDViZ3Z3WVFyWVVUdldSZUdDQzQyMWdjVEEzNVRzeElpRXhFTTRuWkFWRVUwdUZOVkhkWm1hLUk0R1c2dUtFVHNNdnRLOW5r0gF3QVVfeXFMUDBNOUhwRE4wUGRXYzdwSlBJQ0lwbEdPUGpEV205SVpHWjZmVjlUUjJENWJndndZUXJZVVR2V1JlR0NDNDIxZ2NUQTM1VHN4SWlFeEVNNG5aQVZFVTB1Rk5WSGRabWEtSTRHVzZ1S0VUc012dEs5bms?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-07T13:54:04+09:00"
+    },
+    {
+     "title": "미국발 양자내성암호 전환 권고에 파이오링크·인스피언 상한가",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00VzdnVEdrUE5WZ2w5dWowUTRZOHJQcWNFVEFFcFdRWTBWZ2hqbnQ1SFZuSU5sQnpYWWxPNzVUc3JWNXZFdm93bzdaaUpSdU13ZHVaV1Q0ZGlJX2dtNDdOR2FWVjFOVXY4aExzdjlGY0E0dW8?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-07T13:08:26+09:00"
+    },
+    {
+     "title": "[특징주] AI 해킹 우려에 보안주 급등…파이오링크 29%↑",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBrLVVRV1RqODAxTTNUTXIwd0dSejRfZGloeXp3RkVYSUt3cjJPN2ZwNHdmQjlTaHVrSl8xMFJQR2ZKY3liZ1R6WE1meHU5X3hsMk4yc3B1YkVvSHUyTjlHQjVpN1BYLV9kT2s00gFvQVVfeXFMT0wxRktQMGg4Uml3akc0UExLMkdxRWlVUGVacGc0bmVUMXNuSjFZbGtuYmxnVlp1allLQTZWVm1HR0RXM1FUM1praUcyV2hlRUs1Ymx0RHJzR2lNeDNIZFg2Q2lEZHlWd3ZlTEhqM05z?oc=5",
+     "source": "한스경제",
+     "time": "2026-12-07T10:24:03+09:00"
+    }
+   ]
+  },
+  {
+   "name": "인스피언",
+   "sub": "코스닥 · 465480",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 8,
+   "articles": [
+    {
+     "title": "인스피언 4,825원 상한가…라온시큐리티 지분 취득 결정",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNXloZFdzcnpmYkxJQWdIalJFeHdWWGJSR3B5TkNnQTRVZHQxbU5VNTFUdnZSYkxRODFNcFFqNXFjVTVEMlZvLVc2MHJnOUV0UTFfV1JucDM5OThjZzg4RkNuS2d5TlUwSG9mTFJR0gFyQVVfeXFMTkdqaVN6SWpNVjlOMTJteUUzT3M3cTFwZW9CODY1OVFoRXpGVy1iX3ZyRmc2c1pGMWVxTno1eVN2NjQ5aXo5eWxSVGVLRDRVakZqMkRtZmdKRS00UEVqdFJZMlUyWWFYeFd3WkJYWXFMcjBR?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-07T15:47:43+09:00"
+    },
+    {
+     "title": "미국발 양자내성암호 전환 권고에 파이오링크·인스피언 상한가",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00VzdnVEdrUE5WZ2w5dWowUTRZOHJQcWNFVEFFcFdRWTBWZ2hqbnQ1SFZuSU5sQnpYWWxPNzVUc3JWNXZFdm93bzdaaUpSdU13ZHVaV1Q0ZGlJX2dtNDdOR2FWVjFOVXY4aExzdjlGY0E0dW8?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-07T13:08:26+09:00"
+    },
+    {
+     "title": "사이버 보안주, 장 초반 동반 강세…파이오링크·인스피언 29%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Zb0VtblBvZmVXY3pfLVJuM2E0VWlSbXhMU0JuYm9BanQxaE0wTkxTSlhnTklKUS1MamI2b09Jc0ZXaUE0ZmVzTG5ORFdpeF9aSkhTMy1nQjNwMUpwRjlBOVBCbWpFcFFMSnM3b3lKUQ?oc=5",
+     "source": "이코노뉴스",
+     "time": "2026-12-07T10:17:52+09:00"
+    },
+    {
+     "title": "[특징주] 보안주 연일 불기둥…파이오링크·인스피언 '상한가'",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10QjVBWFd2T0tudWlNYnFQcWUtNUlxSU4tMzRoRzdpcDFrdWlUSVJQQ3hzSXhmRzZpdDNaY1RvOFl5bmtxNmpTTWs5Vm01aGlsWnRlT1BkUk1UNGZMckFZX1FQWVdLcmYwVmfSAW5BVV95cUxNTWs3eEFvZ2ZQOTNvVEJ3Q0p3WGVFU2hWa2JndEloTkFuclo4Y3pTQ0c4c1llaVIxUjZwRzUyU0dFY1l0TnB0VVZ4MDlyLV9sVnBVRnBXNzk0WjY2b2N3dlpPa1lYY1hJY1JWbVJmdw?oc=5",
+     "source": "뉴스드림",
+     "time": "2026-12-07T09:44:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "휴네시온",
+   "sub": "코스닥 · 290270",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[종목 브리핑] 휴네시온, 29.88% 올라 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41WW1NQ0N3QWFjeWpCdUNDWFQ3QUFLWFlCSFRQSjFBMWNzSFhhY0ZwS3JOVWZjd3N3RzZQS29mbzY0SGMxVUQ4UEdraDZWakdJSzRrU3pabnIzTWJKRVhZNFVmenZnQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-08T03:31:02+09:00"
+    },
+    {
+     "title": "휴네시온 3,325원 상한가…망연계 제품이 사업 중심",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Na3RSNFJEMG1QQk9KUDdEQzJBSElEMko3cV8xc1RfdU1KU0RDMS1kLXd2bEktT1dQV0EwSDRIX0ZhT2RrOXQ5cFFGMi1lNjh3MjFwNUVIckJiOW1hUmxzRHVmQV81MWNBQ0NIU0ZoLUV5UdIBckFVX3lxTE1Na3RSNFJEMG1QQk9KUDdEQzJBSElEMko3cV8xc1RfdU1KU0RDMS1kLXd2bEktT1dQV0EwSDRIX0ZhT2RrOXQ5cFFGMi1lNjh3MjFwNUVIckJiOW1hUmxzRHVmQV81MWNBQ0NIU0ZoLUV5UQ?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-07T15:47:24+09:00"
+    },
+    {
+     "title": "파이오링크·휴네시온 거침없는 상한가…AI 데이터센터가 깨운 클라우드주",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwTTlIcEROMFBkV2M3cEpQSUNJcGxHT1BqRFdtOUlaR1o2ZlY5VFIyRDViZ3Z3WVFyWVVUdldSZUdDQzQyMWdjVEEzNVRzeElpRXhFTTRuWkFWRVUwdUZOVkhkWm1hLUk0R1c2dUtFVHNNdnRLOW5r0gF3QVVfeXFMUDBNOUhwRE4wUGRXYzdwSlBJQ0lwbEdPUGpEV205SVpHWjZmVjlUUjJENWJndndZUXJZVVR2V1JlR0NDNDIxZ2NUQTM1VHN4SWlFeEVNNG5aQVZFVTB1Rk5WSGRabWEtSTRHVzZ1S0VUc012dEs5bms?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-07T13:54:04+09:00"
+    },
+    {
+     "title": "휴네시온 주가, 상한가... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVTDdwTHdvNUd4Rmc4Y2RIZy05eVhxLVhqSDZpa1BKZDlLbnV0OWlBWkl0U2VLQ1l6LVgwcTBESEhoQkRha2Z2VmtuT19BWjNzc2ZlaTRhV3JBaHo4LTgwTzkxWnZSZHVUSVE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-07T10:13:59+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국정보인증",
+   "sub": "코스닥 · 053300",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[특징주] LG엔솔 해킹에 AI발 암호 불안까지…한국정보인증 등 보안주 줄줄이 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSmNOblRYQmpHbUlWRVVST1k2YWxaUTVmVzhCMy1fSHRSQmo1U0RQekMxU29PcjRCbkJCbVlIS25ublMzRW9VXzk5UVVfbmdyaHA2OUIyM0xxYUNxWGZVWDgwdExKckJZdFE?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-07T15:54:50+09:00"
+    },
+    {
+     "title": "[특징주] AI發 암호체계 위협에 한국정보인증 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSR2ZBWXRqQVVIVURvSG5MOHgzaTMwVk9CQnZHTmIyQ2tYeVdWaXlhRjNlQnZubldKVk0yYmF0ZUlrWUt1Ylc4WWtrUVpVTHFoYUhwUUVXRE1NZw?oc=5",
+     "source": "브릿지경제",
+     "time": "2026-12-07T13:45:00+09:00"
+    },
+    {
+     "title": "[특징주] 'AI發 암호체계 위협'에 양자株 강세…한국정보인증 '상한가'",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmdGREd3p2OHlsdWZmN2tYRjJ2WGJ2MzI2SGtORktZOE9ocjlIQlVGUlBka2d2S3dUTWQ2WUdNUWdidGQ0NUc2VmtJV05EVlVGc1NBZzZuc3FPVDQ5aERhdHlWZ2hnNTBkYzdNVjdzRdIBc0FVX3lxTFA1U3FVWHByVXNIOFFISlg2TGdYOW1fampoekcxUTJvM0pqaWtvWUpkZDRmSGxiTnp5VzRkQTcwbmwwbjZna0FNbWJ4bkFrUXlRYXlxTHYxYTBvTjNqWkZNOFE0MzFtVUZrb2tUb2FKVUdjTFk?oc=5",
+     "source": "뉴스웍스",
+     "time": "2026-12-07T10:57:48+09:00"
+    },
+    {
+     "title": "한국정보인증 주가 장중 상한가, 잇단 해킹 사고에 보안주 강세",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE45YkxicVJ1TWw1SEQyaFF1Q3FUQkpiRkRteXd0dmtfTWx1SVlZaU5lU3RUY2FOalVNQmhrVzM1OVdZQXNHZjFNRTlpWDVPMThTYUNCSnRreXkwMzMyWW1ybUJaWXp6bVdURTRPZ3pyU1RYWm8?oc=5",
+     "source": "비즈니스포스트",
+     "time": "2026-12-07T09:57:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이글루",
+   "sub": "코스닥 · 067920",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[마감분석] 이글루, 상한가 기록하며 9,680원에 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3X1hrN3hBemdGMFJTLW1YYWJjWEZabXM5Z3c1SUJISkJvSXRBQnRiNk9tTHZZSUl3dXlWYnFsYnpJYlZVUXNWSkVLNA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:47:57+09:00"
+    },
+    {
+     "title": "이글루, 장중 상한가 9680원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JZjJKeXV0M2k4MVVVQU1SYTc0TWpyOG1SWEJzQ3Z6XzhKTk1yc3l4NXg2US1feHVpZWc0bXlGaWZwN092bklQRG5WM19qamlqRGNlZlhfeEs5VU1kTDZsMk5od2ZTQm80?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-07T15:00:50+09:00"
+    },
+    {
+     "title": "특징주, 이글루-핀테크 테마 상승세에 18.79% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OGJrcHlfNlZCQlZuajQ3UDJUTkUxdWkwdjFRVzJPVWZLOXV2X21OXzZQZDlNdDhMQXYyelFxNHBOaUlTZmptaTVHOTVNV1NQNkE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-07T09:26:07+09:00"
+    },
+    {
+     "title": "이글루 9,680원 상한가…파이오링크 연결 편입 효과도 확인",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuNXNOeVd2QktFLTFIOWtTeWZmSjFMNjJDOG1NUl9MaGNuVDFmQ0VhWEwzNnZ2TnJXcjRuZWpkMHBYb0VwQ3FlcHRPNDJZVXdHczkyNld1b3dBME4xdG9tSmxROG5MWmJFNko2Tkp30gFyQVVfeXFMTXBucnpOWDlpQVpTOFBsQXd3YXlPeFY1WXVYYkR0MnN5cHl0d3JFeHljR3hSNTZpLVpqdU5SN29jWV9ySXVCMWVKcmtreVZxMWJyWjFZQW1XM084SFBqenVvMzB0NVRXTWxqUkxEUlM4enh3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-07T15:46:47+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아우토크립트",
+   "sub": "코스닥 · 331740",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "아우토크립트 7,700원 상한가…차량용 보안 사업 부각",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85TWF0SDUwR0R4ZFAwbnRWQnZXOFhleVlJdUhnbWpRWmNQdUgwTUxGQ3pJcTdaRmpSTTZkbGhJQk1aYzRNTHRuQWUxVjlSdWZZNHN5MWtpQVc1QkphQUdZWjdkY05ncTVMcTQwQ2lWdURYQdIBckFVX3lxTE85TWF0SDUwR0R4ZFAwbnRWQnZXOFhleVlJdUhnbWpRWmNQdUgwTUxGQ3pJcTdaRmpSTTZkbGhJQk1aYzRNTHRuQWUxVjlSdWZZNHN5MWtpQVc1QkphQUdZWjdkY05ncTVMcTQwQ2lWdURYQQ?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-07T15:48:05+09:00"
+    },
+    {
+     "title": "아우토크립트, 장중 7700원 상한가 기록",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tUW9Pd3BoalY5MHdSRE1Xc2RsMnBQSkF0ZnAxeXZ4TWJER1hTcVpKc3FaMVNoM3dqMkc0UExXNVlkZ3FwSGE3UFd6Vm5vNUtJVVFCWGVFSXBSd1Z1MFlEOTB4cWFPUQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-07T14:42:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지니언스",
+   "sub": "코스닥 · 263860",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[종목 브리핑] 지니언스 29.96% 올라 7만700원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxWmxhaElnNWJKWXRYMlpvSnBOTnlpYnJlUTBmS0hYN3l0dWlGM3hUWjJvZW5XTUhoT09UZWZLdUktVkVWazBXOWxNbnZNektHaFViNWtKbjZNTXFOQmF1US1lSTF0QQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-07T18:55:25+09:00"
+    },
+    {
+     "title": "[마감분석] 지니언스 상한가 기록 7만700원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tNUNra3lQQnhsRURGZ2xIRXpUOHg3blh6dWhoLUdMcjJVNVpzazh0M0ZINjJ4NWJaOWdSdUhTR2FTeUZfbFAxMEdsRQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:47:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "LG에너지솔루션",
+   "sub": "코스피 · 373220",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "\"LG에너지솔루션 생산 전면 중단\" 상한가 대량으로 터진 보안·양자 섹터",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQTlWbWZ1UTB4Umg3WU1Ib3NscW11cjRBYnNSUVBQVFpmWFZXUjhZZkpXczQ1aXY5TVJUZFR4aFpna3c4aDA5XzlGcVBQblNWQldtdFdMMk1iNVdra2ZEdnNydS1BbWxLS0RqcXBPekZGOGhVY1F1RkllT1hLeWNpaDB0TWN3XzVrd0E?oc=5",
+     "source": "네이버 프리미엄콘텐츠",
+     "time": "2026-12-07T16:31:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "HLB",
+   "sub": "코스닥 · 028300",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RM3pWNVFQLXZhTnlxM0lEcmtzQ00wdlFSYWxQRHB1bnEwdmtYZUNjM21DRi1ieEludnI2Ui1xZ0N4YWVuWkpNQVltRWlzemxuMjNoc0hIX3ZtRkd3R1pZUkE4dw?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-07T21:14:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "HLB제약",
+   "sub": "코스닥 · 047920",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RM3pWNVFQLXZhTnlxM0lEcmtzQ00wdlFSYWxQRHB1bnEwdmtYZUNjM21DRi1ieEludnI2Ui1xZ0N4YWVuWkpNQVltRWlzemxuMjNoc0hIX3ZtRkd3R1pZUkE4dw?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-07T21:14:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "CS",
+   "sub": "코스닥 · 065770",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "CS 주가, 상한가... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IdWs0c3duSjJITXowc1Bxa0xyQ0I2TjEzQXZNQVJ6X29EUTcyU0hjamFQMUx0RnAtMlh2TXFwOS1HTDh2Sml3bDNkY3ROMGhMOHkzWnViRHdFUkRFU1dDVUpRWFhjVnlITXc?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-07T11:12:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "덱스터",
+   "sub": "코스닥 · 206560",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "덱스터 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WLWZYZkVnWEtwXzEwT3E1MnZucGM5RkNEQXFnTEgzUU1oY1hGekplUzdXcVZPMW1FR0JESFRqVmpYUEZadE1ZY2pFT1F1UG05amRKSnN4dUQ3VktscFFxTTkzUVVaTzRNRWc?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-07T10:09:09+09:00"
+    }
+   ]
+  },
+  {
+   "name": "타임X AI",
+   "sub": "코스닥 · 304840",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "타임X AI 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2LWlSUjQ4UnNXWEt4UEotN0t3NG1ZLWszbjNVdVdSbWVWYlNRYU9zUndFWnZkVjFjWVRzcko5V2Vta09INmJJZ2xFdE1hTURfaDkxQUVJNHVhZXBIQkZ4QjBwQ0hsWXJHQXc?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-07T10:25:14+09:00"
+    }
+   ]
+  },
+  {
+   "name": "윈스테크넷",
+   "sub": "코스닥 · 136540",
+   "pct": 27.97,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "윈스테크넷, 1만 7,110원에 27.97% 상승 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yWTFyU196OWVFN3RiUURDa05wazU2TENrb2h2Szd0UzUxdFljNUpaRFhYZXM0bWxxSVd2cU9TT3ExWThkMDcxaFltaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:48:23+09:00"
+    },
+    {
+     "title": "[특징주] 윈스테크넷 장중 21%대 급등 1만6000원선 돌파 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZRWZiNlBRUkdyUlJud0otcmVrbmM2cE5DN1JXd0MydlNvX2ZYSi05SWpjX183WENRcS1UWVBwUnVVYU1aamJOa2R5QQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T10:23:34+09:00"
+    },
+    {
+     "title": "특징주, 윈스테크넷-정보보안 테마 상승세에 18.32% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE96MlNudlE0NVk0R1NOU3RsSnZ1UG00WjZaNDJaWlFmRXVKdzRsb2JDUDZlanlnOUlBMlVsenE3azh2bUxFdnZ3ajZVOFVwZlNzSXc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-07T09:26:38+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국전자인증",
+   "sub": "코스닥 · 041460",
+   "pct": 24.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[특징주] '보안주' 한국전자인증, AI발 사이버 보안 위협 우려 확산 +23%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KRVlqSE1JX1hXakczQnp5a2tuOFg2aTlUd2xNbFlWcnl0RmVpZGVKTnA4Y252dVdTSWVDbnlfV0RpSF9CR2NCUDVHVUMzekkwdFdBRE15NEFmQjJnMGRtSm9nNlVBYmVkZ0Z1eE13?oc=5",
+     "source": "전국매일신문",
+     "time": "2026-12-07T11:56:39+09:00"
+    },
+    {
+     "title": "한국전자인증, 주가 24% 급등하며 4,600원 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RME9CeDZMT1l5UzA5VnJOam13VVRUSWU3LW1ENHFlQWxTOGtHc2dOWnVlZ3RLeTk3alYzUV90aFh6ZUdZTUZGeXpTSQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T10:23:16+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한컴위드",
+   "sub": "코스닥 · 054920",
+   "pct": 24.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 한컴위드 24%대 급등 7330원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wYTdKbTFrZGt3WFBBQVg3eC1ZRVBjU1NMSDZnYW10MGVmZXpjMWZvRkZ1djZyZXNwREdZM1RrNzVsbWJ1V2VBVEhDQQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:48:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "에스피소프트",
+   "sub": "코스닥 · 443670",
+   "pct": 23.67,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 에스피소프트 23.67% 급등 7680원 마감 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbkJGczdBeUdZMGthYnFaZHpsNTJfUUc3dzJmTWJ3aDFMdzkyWF9yamljdVVIVkcwY28xOGhyOW1YTXNkSzQ2eGFqNA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:49:02+09:00"
+    }
+   ]
+  },
+  {
+   "name": "퀀텀레일",
+   "sub": "코스닥 · 070300",
+   "pct": 22.98,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 퀀텀레일-유심(USIM) 테마 상승세에 22.98% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BXzFicEIweDVhd2lTLXVPTEtoZ1VWOEc0c0tjYnpIOW5pMHlzQWU3NER2djZhQUhkTEc2NTFxTWkwcTFlQm1iaF9CWXpZOTF1TVE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-07T09:26:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아톤",
+   "sub": "코스닥 · 158430",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[특징주] 아톤, 장중 18%대 급등세 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBfNUlmcTNWTVFkeU1sU0hxS01nUHY3RzF6QkNFNGlWUm1iN2VoaWFmM1M4alRCdUN4d2xwN3RSa1ZCUThNcm12bk1Obw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T10:24:37+09:00"
+    },
+    {
+     "title": "특징주, 아톤-스테이블코인 테마 상승세에 17.99% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PQ0hKcnRId0FLQTVoc2FObDVrUHVJeEpEbW5iZ0R1UHVkdWVmMlBxUUlXTWoxQW9EZmNubk5fTzMwMTVYVXVLc0RRMUNZV21mcUE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-07T09:26:44+09:00"
+    },
+    {
+     "title": "[속보] 보안주 주초장 일제히 껑충…인스피언 상한가·아톤 20%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZOXpRUktYLWM5S0FjbU80Nzg5YnFlbnFGSjQzZnFYMjdjdE45R1oyeENPbHdCWEtOaHoxTzBnMlFQSTJnQktzSENLNXZ6LXd4OFpnejRpOW8yV3pTQTRpb2Q0WTFydWUx?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-07T09:11:41+09:00"
+    }
+   ]
+  },
+  {
+   "name": "폴라리스오피스",
+   "sub": "코스닥 · 041020",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 폴라리스오피스 장중 20%대 급등세 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBmQjdtYTlBMTFhSWIwMDM2cldIWWpfNHRpR1hhelZnNlUwQVVXNHdpWGIyaV95b2lBbE4wUFFtY2NyQzg5TjBiSVNiSQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T10:24:09+09:00"
+    }
+   ]
+  },
+  {
+   "name": "라온시큐어",
+   "sub": "코스닥 · 042510",
+   "pct": 19.38,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 라온시큐어, 19.38% 상승 마감… 24,950원 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zZzVFeV90ME9HOUhvV1NWQUdHRHRUZjFuOWFsSWtnZC1aUXJkM25WYUlnbFBIRWZmRXZZYXZlUDlHZWJkcnJpblA5SQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:49:11+09:00"
+    },
+    {
+     "title": "[특징주] 라온시큐어, 장중 18%대 급등하며 2만4000원선 돌파 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDeUdTWmVZX1NEQm4ydENHVDBBNTFXN2hjUGRsOEJnNXUwZ2RTRmx2N1g3VFhXZl9DMHlONGMtNHU5RlVfMmZUT2k4TQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T10:24:26+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코오롱",
+   "sub": "코스피 · 002020",
+   "pct": 19.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[공시 Pick] 코오롱, 장중 19% 급등…자회사 삼전 평택 공사 1110억원 수주",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82SjdpUDl4LW1WR2NoanYxTGR5NC1HNFhrcktIRkVlUkpKdXRCdzNYNHhxNG9PNEFFLWd0LUhqaVJzSG5fTnhlVDlNRW5OLXpnMEYyZDlEbF8xODhDX2c?oc=5",
+     "source": "뉴스투데이",
+     "time": "2026-12-07T15:49:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "안랩",
+   "sub": "코스닥 · 053800",
+   "pct": 15.81,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 안랩 주가 15.81% 급등 마감 19만2700원 기록 : 기업주식정보",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1wb3hkTWNUN2xLd1FyLTRGZ3ZOUmFiS2paVUxQWVQ3bXdoQW50VWZhbFplQWwwdVJWSVpTQUZIdE5FX3MxTHZ5djhUWQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-07T15:49:55+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-08T09:28:54.393856+09:00"
+}
