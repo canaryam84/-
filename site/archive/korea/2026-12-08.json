@@ -229,6 +229,22 @@
    ]
   },
   {
+   "name": "인피니트헬스케어",
+   "sub": "코스닥 · 071200",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "인피니트헬스케어, 654억 규모 배당 계획 발표에 '상한가'",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2bkFqUDhxR1BMVHl5R3kyQi0wYmd6Rm5FSlZiZUtoMW5QR2xqekpwZnBCRlp4dWJpN0d4RFNCdzgwNWxHVTVlN0JSMHJLZjNMalUzYmtNTG84SmVqb29tRlJRWktmeG85?oc=5",
+     "source": "TradingView",
+     "time": "2026-12-08T09:52:40+09:00"
+    }
+   ]
+  },
+  {
    "name": "인스피언",
    "sub": "코스닥 · 465480",
    "pct": 30.0,
@@ -455,5 +471,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-09T04:41:23.976025+09:00"
+ "updatedAt": "2026-12-09T07:21:32.559028+09:00"
 }
