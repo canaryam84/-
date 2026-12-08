@@ -1,6 +1,6 @@
 {
  "label": "12월 7일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-08T05:21:47.595070+09:00",
+ "updatedAt": "2026-12-08T15:48:10.252997+09:00",
  "items": [
   {
    "title": "코위버(056360) 주가 12.79% 급등, 최근 9개월 주요 공시는 0건",
@@ -321,6 +321,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "이수앱지스, 200억 유증에 애프터마켓 9% 급등",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTzRGbXFNSWVzb2hSMXRScUlKdjZKLUpBWVV3RXhTUGN2MWdpUXpUM3RjeEVFRnMzeVhmcjlrWlNLUVdyVGRnTm00bjR1YTJJUU5ZLXVMYmpqcm1RaGN5Wm5POEwxc1NRZXRZY1FyZ0xIUG1NVkp6WjdQaVFZWTdONW5PT1ozMnJBWkhxaGtMQjRSSko3NUE?oc=5",
+   "source": "데일리바이트",
+   "time": "2026-12-07T17:59:32+09:00",
+   "stocks": [
+    {
+     "name": "이수앱지스",
+     "code": "086890"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "[특징주] 이수앱지스, 200억 유증에 애프터마켓 9%↑",
@@ -645,6 +659,20 @@
     {
      "name": "GS건설",
      "code": "006360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] LG엔솔 해킹에 AI발 암호 불안까지…한국정보인증 등 보안주 줄줄이 상한가",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSmNOblRYQmpHbUlWRVVST1k2YWxaUTVmVzhCMy1fSHRSQmo1U0RQekMxU29PcjRCbkJCbVlIS25ublMzRW9VXzk5UVVfbmdyaHA2OUIyM0xxYUNxWGZVWDgwdExKckJZdFE?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-07T15:54:50+09:00",
+   "stocks": [
+    {
+     "name": "한국정보인증",
+     "code": "053300"
     }
    ],
    "thin": false,
