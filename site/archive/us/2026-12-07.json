@@ -1,0 +1,53 @@
+{
+ "label": "미국 12월 7일(월) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.67,
+   "text": "-0.67%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNGotQWVoT3VKNXkxUVpaclROVmtBdFI3NS1CXzlNUnJHVlYwNmtocW1BcDg0cmJFWTVhaTVpcXprTzhHbmlSMVNLSmUzaVRvV0JRU0EwNzdtNDhuaGtrN09tRG9vanhqekZEY2dvWWFoT1hkUWs2d19VQl9laFpudkk4cDNmdzdLUlhHeWV4V1UxSVdsWTZpR1JXanZYblVWRy1mZm9Kci05MDBBT0Mzc3dzb21Ya0hhWEpXZFpfM3BjSUtoMThz?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -1.49,
+   "text": "-1.49%",
+   "exact": true,
+   "source": "산경투데이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MZUxGUmdYeHlxcEJUZ2RzSkNBc2RQM0VLakcyRzBTWVVMZ3RDZWNJMURrbExzWUl0eTFVMWt2bXR3aHNvQ19fU3dWUVZFdFFqRWlIdlpJaThLNUFlbHpzVkhVSFlkQTJEUkZpeWZ0Y1TSAXRBVV95cUxPOGg0eVMwTDVkRFllbVc0NzF5d1didjhHM0hpdFdkS1loeGFwNnJfdEQ5ZkxwanMwbXlJc2c4TFZueExrU0x3dV9UdjBYSjM3VUJIZEZvY1pCamlzRkw2WDN1VS1ZM1BHS1pXTlg4Mm9FOVl6Zg?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Modexus",
+   "sub": "MOD",
+   "pct": 37.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Modexus shares surge 37% on report of $15 billion Samsung takeover talks",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdGxHS1FVcDhLZk9rUVVIOE9VeFZBUklmX2MwZTN3eXVaR1NqWVlNemNnd05BbEJuRjlObHhRRjhnZExGTjJiSDBlZk5zR3g2N0pxZmoxRUdEMklQSWFKeGtidnZhT1VFY3REM3lPYks3UDdiV2FmRHdHclBzMmpjdk5oTDdRdw?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "time": "2026-12-08T00:22:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "모덱서스",
+   "sub": "미국 주식",
+   "pct": 33.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[美증시 특징주] 모덱서스 33% 폭등…삼성전자 150억 달러에 인수 협상",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FRzVNdFpnc1l0cVRyY1JMMVVLMHprU29CbEpIUWoyRWg5eEpiQXlsdG5vNG1FYjZpR0V2bTk4YnJHVDc1ZUY3SVdiOGVyb29lOGlGdNIBWEFVX3lxTE5mTkdYa0lITm13UkFYenJVZ3FtZjctbW50RjhqUXRfaG5fd2FNQUhmMmZiU2p4MUlENTVwdEhUYWhDRWozdmI0bGRqODdVNVZSMHZkcTF5UG0?oc=5",
+     "source": "미디어펜",
+     "time": "2026-12-08T05:41:40+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-08T16:27:40.786705+09:00"
+}
