@@ -1,7 +1,29 @@
 {
  "label": "12월 8일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-09T04:11:50.745055+09:00",
+ "updatedAt": "2026-12-10T06:54:16.783913+09:00",
  "items": [
+  {
+   "title": "[특징주] 우주항공산업 관련주 장초반 '훨훨'…LK삼양 상한가, 센서뷰·나라스페이스테크놀로지도 급등",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBaVVicnNPdGk5eVRCSUw0d2pYdXRtNk9DRFZObXZoV1ZKWkxlN3RsenRTeTlyYVVDRXZWcnV1UjRNcFJtSWhaNTdLZlpqbjhRSVRXeGFKdkJvemtKLUNtY08tMA?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-08T21:56:16+09:00",
+   "stocks": [
+    {
+     "name": "LK삼양",
+     "code": "225190"
+    },
+    {
+     "name": "센서뷰",
+     "code": "321370"
+    },
+    {
+     "name": "나라스페이스테크놀로지",
+     "code": "478340"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
   {
    "title": "[상한가 종목] STX그린로지스-카페24 이어 빅웨이브로보틱스 등 마감",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5weXhkdk5kemU0MVNkZy1YZjZ0ZTBQam91ZTFHTThHSWl4ZGNFS3ktSDM5dTRKR1N1OHdlVTREYUNUZjBpd3VoTi12VnJtdWxVTU9CUmJRVElWRWIxRGExNFg3ZU9ENEpOcWRTcGlaWQ?oc=5",
@@ -283,6 +305,20 @@
    ],
    "thin": true,
    "dir": "none"
+  },
+  {
+   "title": "[특징주] 메타 AI 에이전트 유럽 진출에 생성형 AI주 급등…코난테크놀로지 상한가",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EbWNnUElmcmdKeTBwMzc1aHVzN25wZU56WkMxVFRXSXNqQ0ZRVlNxZkJCLW1HNkZrOHYzbWRLUXNaUzhMd0NIRXFvaE1VckNGdEtmRDQwVWFmMk1qRGpoV1VHNnU3em5jNFE?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-08T16:15:10+09:00",
+   "stocks": [
+    {
+     "name": "코난테크놀로지",
+     "code": "402030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[급등락주 짚어보기] 보안·AI 급등…임상 3상 실패 코오롱티슈진 '下'",
@@ -2639,6 +2675,20 @@
     {
      "name": "빅웨이브로보틱스",
      "code": "0035S0"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[종목뷰]SK텔레콤, AI 악재 선반영···내년 주가 상승 기대",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9taDBIeHd4TlJoUXNjVlNMcFRuc05HM29PS2JJWDVoTDNqR3JJUzNnVll4TThEbTdjTDZRcXROSGtKaXhCS3E0by1iY2dqSnRZNm9aNnZvT1RENGVlTGZDOV9rM3gzZmPSAWtBVV95cUxNWWUwYzFhT3pVUjhwaGZjRHh2R3NBMG5LSFFqNFBSbkJadDl0R0ExRjViOVR4X3ZYd0ZNOTk5bkRGR3N5VTgwVFVja2xzMUVNSm8waTVlVVlWMkxVaFRGc0tLWWQzZTgxNW1abw?oc=5",
+   "source": "현대경제신문",
+   "time": "2026-12-08T09:30:57+09:00",
+   "stocks": [
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
     }
    ],
    "thin": false,
