@@ -1,0 +1,51 @@
+{
+ "label": "12월 9일(수) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 0.51,
+   "text": "+0.51%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50Z05MSmNXc0VPNllWSThsOVFsN1JuOE4wS21Pd0Z4Y3hyQ2s3MTRUSm0xd0sxendZelpNNkNJaUhMY1dBSUxxTGRqTXlkUXJDcU5ERDVfZ280UDc5ZjZVQWNJOFZDdjRU?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "오픈에덴",
+   "sub": "가상자산",
+   "pct": 116.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 6,399만원…빗썸 오픈에덴 116% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1BZFdRLTR3bnk2ejFGeElOeTdRN2Q2R0RYSkstZUZnTEp6ODQ0ZzljbWRmVWEzUnQxajg2cUItazlBTEJnbDdReGhyVXhXV0FSVkNYaHZzRW9vQ1lDWFlyQtIBZkFVX3lxTFBtVlpnWGFqaWdiMFg2VUkwNnVmclVMOEMwRXVpcHJLTjRIc0pLcllOWmUzRXllVnZ4LUpLM2ZLdVY5WmVGdG13QVp1U3RTNEpWSXA4YktJekJSa0UwTXlmektGV01rZw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-09T07:30:36+09:00"
+    }
+   ]
+  },
+  {
+   "name": "제타체인",
+   "sub": "ZETA",
+   "pct": 107.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "제타체인(ZETA) 66.25% 급등…업비트 거래대금 1,106억원 3위",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ROTFRMVBza0pZbm93Mjg1VjVqYTRhUzhIaHBNMWtKTTlFZ1hZbmtvQ2JKV0hQTTdwWXJ1NFVWajlGMC0zRHY2OUhn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-08T20:02:09+09:00"
+    },
+    {
+     "title": "[인기 검색 코인 톱15] 비트코인·이더리움 약세…제타체인 107% 폭등",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XUi1MdFBxSGExMDAzdTdpQV85QTU2WlZ4QzVLRW9XVUx5M1k3WHJzVzVyaURRT19Zejd1V0V0dFNOVkdTY053dlp2XzQxTVQ3QlV5Uw?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-08T18:20:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-10T01:13:28.091722+09:00"
+}
