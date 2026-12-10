@@ -1,0 +1,95 @@
+{
+ "label": "미국 12월 9일(수) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.01,
+   "text": "-0.01%",
+   "exact": true,
+   "source": "시사뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3dWJaekxpbEZKa0Qyak9abFpmblY0dHhkOXZxZ2hKajZrdHJ0Wkg0Tk9NdjM2R3hfelIwQnhJbVpGcE9aSTNTazNtQ0tzOVlnU1hUby1ncmMyVHk2SlQwbFo2QQ?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 0.16,
+   "text": "+0.16%",
+   "exact": true,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CQXZKa2o4Nm9pdGJqbEdHMzByaHF5TnVWMzNWbjFiQWRpVDdISGd2dUh3S1dIZmVwV2VIQVd2RGhzSzFoMk5DdTBqOHRuWUNEVjdXYQ?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "바이오",
+   "sub": "미국 주식",
+   "pct": 63.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[미국 특징주] MBX 바이오 63% 폭등...'월 1회' 비만약 1상서 최대 10.6% 감량",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42aGNVSkZoYnFSM2x2U0xvSzR0clc0RTBsemhDYU9sMUVDa3FIamtpMkVtR2xZZzMtOHVicHNLRFNDRWYtRklKTlV0Sl9GZGtTWlFWYktDeGlUQmxi?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-10T01:08:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "MBX Biosciences",
+   "sub": "MBX",
+   "pct": 30.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "MBX Biosciences stock jumps 30% on positive obesity drug trial data",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV0QwYWVBYVBYVDBRbk1DRU5kaGd3VDZKMzBSV0VUZktWdkZFV3lMLTgySlhwT1lmMkRzcnpXazU4ZHEtYy1uTHktdHU1RldUQmxtZ290emdvMmg0ZUVhOWQ4X3h0Q012SzU2QUZyWldJamxraURKb01OVDRycTB3MFhKdkVwRlItUkIxUERxdndwMk9raFhxczRrbHpGbnlfc0lZQU91Q1RNajNRdDFGT2twX2tDekhiVEw2OTFlNTU?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-09T21:24:46+09:00"
+    }
+   ]
+  },
+  {
+   "name": "SEALSQ",
+   "sub": "LAES",
+   "pct": 29.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "SEALSQ shares surge 29% on Texas Instruments deal: 7 things to know about LAES stock",
+     "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPVkRaZjNfQzZ2UE5iQmVfLWpQa2lQdGczcjVncXFCNW13YUM2MHVqN3JWNTBmM0ViaHpPRUVseE1mM0dsYWdITmZRZm9Rb2VWYkZ2OTNRWTZqMUpURG1qTkhwTHFpaGg1Qml3S3BZOXJjM0d2LV9WV2NkU3l0dnBSc1ktbERxLS1yNklYQl92TENJMmRCbmxHRFhxU0hScjZ0Q0pTWUV1QkQ2NnRfaHkwYWFUQjZxVDNicUdYMXhocXhzRUNKNktURTdLZFl5dG9jcFYxSmI0YWpOaGpKV0VkYkU3bm9IcHFhOTFIel9qM2k5SDBSNkZDV1VIcXhmc2JNMHBLMnUyLU1kZV9aejVTWGdOZ3pmYm4waGpkTFoxODQ1VERKQTdRdWNLeXFOZ1BBS0FEbVNsUExKOE1ZT081ZmxJWQ?oc=5",
+     "source": "The Economic Times",
+     "time": "2026-12-10T15:20:38+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Chewy",
+   "sub": "CHWY",
+   "pct": 29.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Chewy jumps 29% on a raised outlook while Petco falls more than 20% on a cut",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOVNpMm9VdW9oMXlnay1tX213Z0VzelAtbW5rVFBQenExVE1hUFBYQUFmTkx0cGszaUpmbzhSazhSRHFCRndPdDVfa0g3MnRKM1dJdFU5S3l0UW5YU09OUVBSM3VOWU1UZGd2RFdRTUdKcmd3VDNZSGJ6a1hMQ3V0T2tueFBoU01qRl84RjRUUWo3Qm5VVHlab0loLVRpckhWblFiSA?oc=5",
+     "source": "Startup Fortune",
+     "time": "2026-12-10T04:29:45+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Dianthus Therapeutics",
+   "sub": "DNTH",
+   "pct": 21.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Dianthus Therapeutics stock jumps 21% on positive MMN trial data",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYnN0VVJzOHBWTnNrWG1XeVhlQldRa2ZtbzEtaTNFaHNEVlF2WTU2TXJ2Y3lYOGpQYTA5RF9VMmRvQ3RLUWpBR0pvNXV3VUh2Uk1Fc1dkaHJsNENuSDFmdXp3ZHhiN1pLaGJVXzlNVHlHYUlIcWNwS242cnFOcF81eG9GTzY4OTlwblVIWVFfVDAzeTBYdVpnUHJWczdQcG5BZmNwRkZQbllKR3JneXlldmZtT3A3dTctQjhEMg?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-09T22:02:36+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-10T19:14:39.309556+09:00"
+}
