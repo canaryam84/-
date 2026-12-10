@@ -1,6 +1,6 @@
 {
  "label": "12월 9일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-10T06:54:16.783913+09:00",
+ "updatedAt": "2026-12-10T20:12:34.763283+09:00",
  "items": [
   {
    "title": "모덱서스, 삼성전자의 인수 소식에 수요일 프리마켓 주가 23% 이상 급등",
@@ -213,6 +213,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "다보링크, 180억 CB 공시 두 건 모두 '불일치'…전환가·주식 수 제각각",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZN2xuNWh0b0ljRTNMOThsel82OVV2MDZlU213enpiUlVXN0lmYkNPdVA3QVJRUmlDNDhBTmd3ZEo1QWJHem9SQ19zYkx2X1RYMWM4S2FFX0VyUTVUZ0J0ZWx3OGpLRVpv?oc=5",
+   "source": "www.ebn.co.kr",
+   "time": "2026-12-09T16:23:19+09:00",
+   "stocks": [
+    {
+     "name": "다보링크",
+     "code": "340360"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "예림당 \"푸른 첨단소재 신기술투자조합 제3호株 205억에 취득\"",
@@ -767,6 +781,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "디티앤씨알오 청약률 96.85%…주가 1600원대",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3d2FfdWZNNlE5RGZIRlgyNmljNDBFQ3FJRUpQbTNzcnlPdG40SC1tTEtndWZMeGNnSUpUTU9ZbjBaQlRhQzRpQTROc0VOQkd5WEg4OXI5d0EydjN3ekhXWGJmTVh4UQ?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-09T14:01:51+09:00",
+   "stocks": [
+    {
+     "name": "디티앤씨알오",
+     "code": "383930"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "[특징주] 제일연마, 자사주 60만주 소각 결정…주가 약세",
@@ -1800,9 +1828,9 @@
   },
   {
    "title": "이름만 삼성인 '삼성공조' 상한가…美 모덱서스 인수 공조주 강세[핫종목]",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03QjhVR2VRS0NVSnF4aFFSTlNfdUVRVXNJQU9iVVlJVFJtSGFwLTNSRllEVGliX0J0NEhUdDAyd1dBcUFONkJWY2RzS1hfU29uU3Zkbkw1Q2xUWFB0N3d3?oc=5",
-   "source": "뉴스1",
-   "time": "2026-12-09T09:41:39+09:00",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1USkxzd2UyZ1BtNlY3Z3BBR2tUZXBvLXNHRWw5amc4WjFTb3dRaXJZTThfd19BNjdFaWJaOHFUWUY0UlRsMjhpMWxEUGxDRXBIZkdtYkNIUElUQQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "2026-12-09T09:42:33+09:00",
    "stocks": [
     {
      "name": "삼성공조",
@@ -1867,20 +1895,6 @@
     {
      "name": "한화오션",
      "code": "042660"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "자이언트스텝 주가, 상한가... 이유는?",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ja0lYNjlTUmdEa283QmR6UDlBWEdPRzl3Vi1oLXpMZXpNMUhTZXFSdXgzdWxLdE1mekFQLVd2WnlGNkZFTE9mbDFVazNlYTRRZGdBWEFBYUpWYWxVbXlGLWYtVENnX2FQUmc?oc=5",
-   "source": "금강일보",
-   "time": "2026-12-09T09:35:12+09:00",
-   "stocks": [
-    {
-     "name": "자이언트스텝",
-     "code": "289220"
     }
    ],
    "thin": false,
