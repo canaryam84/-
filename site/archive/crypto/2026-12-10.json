@@ -1,0 +1,59 @@
+{
+ "label": "12월 10일(목) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -13.23,
+   "text": "-13.23%",
+   "exact": true,
+   "source": "CoinMarketCap",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOTJTOWxhOGlQSzNleml2RFpGVElWa19mNGl1UVlZMEpTUjd2SzV2Yzh4bWNyMGVLaXEwVUNJODA3M1FsN2lnZ0ozYTducmF3VVltdGJkcUlrdV9IbkZmbGNzeTc3c2RfLUczNUZWeHEyZWdI?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "아이오텍스",
+   "sub": "가상자산",
+   "pct": 179.5,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인·이더리움 동반 상승…아이오텍스 179.5% 폭등에도 '극단적 공포' 여전",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qNWYyQUtVTzBGN3pWb3ZhRnplV2hBMVdxUG1ISDBXMkJjdXB4eUVmMFBBM2FiaFZEQTBKSzRWRzJONW9lNU9FX3JBc3E3RDRNWjVhczNSSU1qcklmUVJoMnh1bGRGRGRK?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-10T00:20:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "시간",
+   "sub": "가상자산",
+   "pct": 139.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "제타체인 ZETA, 솔라나 이전 앞두고 24시간 139% 급등…선물 미결제약정 4배로",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZTk5tZEdjN1VTbGhtMEp1Uk1SSmVhX2lXbnl0ek9mdmhiNGNJdVR1U1BxZ2swV0EwMExseTFkeVhudkFOUWE0RGZ6WHNqU0N6eXZJbE9B?oc=5",
+     "source": "위키트리",
+     "time": "2026-12-10T04:01:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파이낸스",
+   "sub": "가상자산",
+   "pct": 26.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "팰컨 파이낸스 26% 급등…비트코인, $48K선 공방",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWlB1alc3VXpfZ0dtdmNFNTgxclZ4c0JhYVlfNDBSN0xXNUV2RVVCUmt5NEFndmUzM1BBZlNrNFJibm03YjRMOW5NUzlyWk9XbmtTN3FNcjFCSUlKRUpZcEt6b18yR3Z5RmVPMWVHRWJSb2x5U2lVeE1FTmVsWVNwSk9ZYVpkNTE2UUkwMkI1Rmhyb25aZ0cwVHlR?oc=5",
+     "source": "Traders Union",
+     "time": "2026-12-09T19:35:47+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-11T02:53:32.445087+09:00"
+}
