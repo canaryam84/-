@@ -15,8 +15,8 @@
    "pct": -0.67,
    "text": "-0.67%",
    "exact": true,
-   "source": "뉴스1",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NbjZyOXoyOTBxWnlNNTMyaEloNDc5M1NRZ1J4WldfT3FZaVZETl9XUU5yb0NQSGlWUXNCMVdVZ2ZIRmh5emFZZkZyTnZjU1FIRFNwUEQyNUtWN2FBT1Q0?oc=5"
+   "source": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04NGNzV1RKSHFNV1Z2U01RNUp5RDY5Zml3RzR2bm1CMlZuMWJBVUZ0dUkwalFYVmtNN0p6UXFveGk5Y1hRVFg4SFNMcWdoV05uOXFKZ2RVd04zWFdmODREdURfVQ?oc=5"
   }
  ],
  "items": [
@@ -26,7 +26,7 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 16,
+   "newsCount": 17,
    "articles": [
     {
      "title": "식약처, 국내 첫 경구용 임신중지약 허가에 현대약품 상한가",
@@ -128,8 +128,14 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 6,
+   "newsCount": 7,
    "articles": [
+    {
+     "title": "자이언트스텝 1,534원 상한가, 상승률 1위",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rX0tDNlRNeXd0dXQwWl9mS19kQUVsYjIxUUM3NG1ncjc3bXlFZlM1TnRENjk5dFBqeFl3bWFpWGFvWVRNRVpneVpLanpMc09INnotYnhWdjdKaWMyU3QtbW4yeURFMFc0WUJHaVFR0gFyQVVfeXFMUEozVUFTMHFCeWdLSHhWSFphbW1pNHJMeGh2czhxek1Sbml0dmpXVFd2Wk5mVmd0dkFnTXZZMDlSVEhlcmxzdEJGUmYycEhLT3pQckxGbTNpVERpWFdyVzlpUEcwSDhDRzJhVDBhMGZPR2RB?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-09T16:00:43+09:00"
+    },
     {
      "title": "[특징주] 자이언트스텝, 1534원 상한가 마감",
      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ycG1OcldoMU52a1Q4bHlZdjFEejdoRE5sYUFDX1lzS25mbk5TRzB5QlpZS0pHdmdKeHEwOVFhaEhDdXFhNWFnUEhNM3o1NVBKYWJ1eEtEMmNkcGVUUGtOWFhpZndJdw?oc=5",
@@ -147,12 +153,40 @@
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ja0lYNjlTUmdEa283QmR6UDlBWEdPRzl3Vi1oLXpMZXpNMUhTZXFSdXgzdWxLdE1mekFQLVd2WnlGNkZFTE9mbDFVazNlYTRRZGdBWEFBYUpWYWxVbXlGLWYtVENnX2FQUmc?oc=5",
      "source": "금강일보",
      "time": "2026-12-09T09:35:12+09:00"
+    }
+   ]
+  },
+  {
+   "name": "깨끗한나라",
+   "sub": "코스피 · 004540",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "깨끗한나라우 4,905원 상한가, 보통주도 가격제한폭 도달",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nbUNFRkg3VjZJV3lEV0ZJNms3MTJRMEJhbDBfMm5kcS14VGQ4X3NEbzY4LWdwSnRIbmFGOUU4MmFmRXdRUHAxUV83eTIyT0pjaXBnamJZSWxuUm8yQ2VBeFlfcWJnZUdpZ09LY0NobWxJd9IBckFVX3lxTE1nbUNFRkg3VjZJV3lEV0ZJNms3MTJRMEJhbDBfMm5kcS14VGQ4X3NEbzY4LWdwSnRIbmFGOUU4MmFmRXdRUHAxUV83eTIyT0pjaXBnamJZSWxuUm8yQ2VBeFlfcWJnZUdpZ09LY0NobWxJdw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-09T16:01:21+09:00"
     },
     {
-     "title": "[특징주] 삼성전자 AI 안경 출시 D-1…자이언트스텝 상한가",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6WUlWdXh6R3pBRC1FQVRYbk5VSXhndE01TlpJeVFZRWo2OEpjTHhDTG43bnI5OHBiczdiUFVoZzV6UmRobFdnaHFEa2s3d3dUZnY3YjF1S0R3Z9IBWEFVX3lxTE56Z3J1WUQ4NXdtNG1Uc2tvMHY2NDd1NVE2OUM0UW1DVUlGdVpWMG9Zai1wMkEzS3V0R1FReERrMkEyek1JRVFBUm1fdzFCOU9ONXF2dHZvWDg?oc=5",
-     "source": "아주경제",
-     "time": "2026-12-09T14:13:21+09:00"
+     "title": "깨끗한나라 1,717원 상한가, 거래량 653만주 넘어",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IV1FiNTZzYjVicGd6YjNBWEpnU2Jkai1VZlJxcERsX01SelpSSnN4STJWS2VxZHRBYnZhRDktWGx6Z2xPZmNnX3lQYnRnM3ZnTEFvY2dtT2NkeU93QWlJXzdsdlNKV215S0QwU1VB0gFyQVVfeXFMT2dMQW85cEFRUDU0LTFmMUJBNWxsY3J3Q2VfMlVFX2ppUWV3TUZoM21RY0puRThqZUxUeE5HUFMwZnloV1VrYTdMV0hhV2VqYy1rUDBBWW1jR0JmT1Q5eTNHR0RqS3RyYkRyMlJPbDhKcXNB?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-09T16:01:04+09:00"
+    },
+    {
+     "title": "깨끗한나라, 29.98% 급등하며 1,717원에 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnRzl2bWtZbWhHOENTRTF1MVQwa1k4Z3N5LUNSX1lRY2dkODdIcFBZbXhaQ0pVUDdLNFNJYUpXU0FyRU9sOWhrdmZoRQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-09T15:47:16+09:00"
+    },
+    {
+     "title": "특징주, 깨끗한나라-제지 테마 상승세에 28.39% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PcDFZN1ZpSGFVekRfd0pBYk1UNi1TYXhoYkVWTkJwNmxGWXJyQUdGTmR0UkIyYnBxTndFR2ZrN3VCSVZVcXpoTTNqZkxmcEQwcWc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-09T14:43:06+09:00"
     }
    ]
   },
@@ -219,34 +253,6 @@
    ]
   },
   {
-   "name": "깨끗한나라",
-   "sub": "코스피 · 004540",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 3,
-   "articles": [
-    {
-     "title": "깨끗한나라, 29.98% 급등하며 1,717원에 마감",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnRzl2bWtZbWhHOENTRTF1MVQwa1k4Z3N5LUNSX1lRY2dkODdIcFBZbXhaQ0pVUDdLNFNJYUpXU0FyRU9sOWhrdmZoRQ?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-09T15:47:16+09:00"
-    },
-    {
-     "title": "특징주, 깨끗한나라-제지 테마 상승세에 28.39% ↑",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PcDFZN1ZpSGFVekRfd0pBYk1UNi1TYXhoYkVWTkJwNmxGWXJyQUdGTmR0UkIyYnBxTndFR2ZrN3VCSVZVcXpoTTNqZkxmcEQwcWc?oc=5",
-     "source": "매일경제 마켓",
-     "time": "2026-12-09T14:43:06+09:00"
-    },
-    {
-     "title": "깨끗한나라우 주가, 상한가... 왜?",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3QmdZOTJmSTMyMlRVY0l0Zl84XzV5cHY2U3gyMUNlWl9BdXVTWC1FZlo5czRka2FhazZoMzRmdi0tUlVvS09qSXItWVVfeGUxc3FMaEFZNHlMLWp2NkdRNUdXTW9PMWR0SEE?oc=5",
-     "source": "금강일보",
-     "time": "2026-12-09T13:21:30+09:00"
-    }
-   ]
-  },
-  {
    "name": "케이엔솔",
    "sub": "코스닥 · 053080",
    "pct": 30.0,
@@ -281,6 +287,22 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83bjJ6TEllMWdLX1IwTUZzcExBX2NXNTNKUXpNajI4NjUzX280WS1RdFFfajliZ0N6NVRjWlRudnBCRlNRX21ma1duX3JKcGdVOF9VSWVlZmhYbHhjTmVrSHNsRm44UTFy?oc=5",
      "source": "CBC뉴스",
      "time": "2026-12-09T21:14:30+09:00"
+    }
+   ]
+  },
+  {
+   "name": "동양",
+   "sub": "코스피 · 001520",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "동양우 7,340원 상한가, 단일가매매 예비 명단에 포함",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LZG9kU1RtQ1RJUEx4MThET3JET2ZPSHgtRzdRWVZESHpwQW1BRGYwMGVnZk4xOFE2c0hHQ19oTU42OWFjczFGa3ZfaDRmWmsxUEM2aER2bEpaVVo4S1VtbUxOaFF2N2RuLS1icnJQVGtWZ9IBckFVX3lxTE9LZG9kU1RtQ1RJUEx4MThET3JET2ZPSHgtRzdRWVZESHpwQW1BRGYwMGVnZk4xOFE2c0hHQ19oTU42OWFjczFGa3ZfaDRmWmsxUEM2aER2bEpaVVo4S1VtbUxOaFF2N2RuLS1icnJQVGtWZw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-09T16:02:02+09:00"
     }
    ]
   },
@@ -388,14 +410,8 @@
    "pct": 21.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 1,
    "articles": [
-    {
-     "title": "코오롱티슈진 16%대 상승…1,000억 유상증자 결정, 향후 흐름은?",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tN0dLVVBGTXdiYWhIaERXN0oxRXE0RFI0alN1MUhFQWVJMlpsQlJVaUJrTzFFcjJIaVVHbW1LTjBGd1Z1Y1lNcGJpM1ZwaU54Q3JITF9aVWkyOFlWSWExeXFZT2ZZdzcw?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-10T00:55:00+09:00"
-    },
     {
      "title": "[속보] 코오롱티슈진 주가 돌연 21% 급등…장초반 약세 딛고 1만원선 회복",
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBERVM1RG42MjdOZVNMZ1B0ZmRCeEFjU0hocDByNXV5amNMNG5hNGdjR1hsQXlrUWdtczJKa0kyNWh3YWUyNHZuTWYxVDA3NTMzUk90V242X0VBbkhDMmJpVnBJb2lZdWZj?oc=5",
@@ -437,5 +453,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-10T07:41:23.849054+09:00"
+ "updatedAt": "2026-12-10T10:28:18.059866+09:00"
 }
