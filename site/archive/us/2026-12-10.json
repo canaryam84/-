@@ -1,0 +1,81 @@
+{
+ "label": "미국 12월 10일(목) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -3.13,
+   "text": "-3.13%",
+   "exact": true,
+   "source": "서울신문",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVmlPa2k1WVBFb05oR21XZExmNEhUbEtEbGVrX0s1c20xZTF3TUtvYjVTVmxmbmJGeFlncHdoZnJ0b3BzbzBnZE10Tl9YUlI3REl4NWJHSTRseVg2Q1RON0JjeHd6Ym40OWRSVUVHdw?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -3.03,
+   "text": "-3.03%",
+   "exact": true,
+   "source": "서울신문",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pVmlPa2k1WVBFb05oR21XZExmNEhUbEtEbGVrX0s1c20xZTF3TUtvYjVTVmxmbmJGeFlncHdoZnJ0b3BzbzBnZE10Tl9YUlI3REl4NWJHSTRseVg2Q1RON0JjeHd6Ym40OWRSVUVHdw?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Virtu Financial",
+   "sub": "VIRT",
+   "pct": 63.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Virtu Financial soars 63% after InvestingPro’s undervalued call By Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVUNodVktSU9Jb0hrTHdoeTEtRjYwbDd6RVVDa2FibnpHQTlIbUMxWlpkN0JGckxXV2pHZnpxdnlzX2Etb0ljY1VXTjhPQzRBcU9iWmhMR3M3UVBycjZmUlltdWd4bU5Qa3ZoXzZGY3JEMHRmLTBLSXAxU1VCVU1XNHRCUjBabS1zUUZMWFhGTlhYbVlLZjZjdGdBNnpjelk5UWVLNmRndjVOS2VjU090bVBsS0x2alJKX01SY01jOA?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-10T20:26:09+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Vanda Pharmaceuticals",
+   "sub": "VNDA",
+   "pct": 40.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Vanda Pharmaceuticals stock jumps 40% on Bausch Health takeover approach",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPXzdWeHdfc291eTBJRTVKQWczT0RJMlZYbzYxYnRYMU9iOWlrdVI2WWxVWUVWU0c4a2NsUk8yTUxXVTFrZVJPczBjdDFQYlg5Q0ZwNzBuMkpQUFR1bWVvdDZCclVkeHZPa2ZPdUg4RVVNM3g3TTdlN1laakROYkMwbkdRdGhYa0hHYUJWWTZLVUFEWE5EdlZlV3NnWWg1NGx3ZjgxWHZLTERySkMzYjIyM2lBbHpPbWc0NFRrcTYtLUp4eEJJNkhF?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-10T22:36:45+09:00"
+    }
+   ]
+  },
+  {
+   "name": "가격",
+   "sub": "미국 주식",
+   "pct": 30.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[미국 특징주] 中 암시장 엔비디아 칩 가격 30% 폭등...美 수출 규제 역풍",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40cUNRV2hWS1RPbGRrUmdOdHd0ZVhYUjNwdkVnUHRaRExkOUxNMzhrUDVYUWpwY1BQWkd3Qm1sQ3BvT0hLV1VJWEZNLV9NMm5hVXdhSllZdUdhcnhR?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-10T23:06:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이틀째",
+   "sub": "미국 주식",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 한국피아이엠, 美 휴머노이드 양산 공급업체 선정에 이틀째 20%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uZ2d5YkhFTkJJYl9zQUU3WjZzT3N3SkFkMHlobnNOREpGWGxINHAzY0VvcjlWVTI4eEtXejQyYWVPSlE4ZmlpblNQV1hGTlRXZ0txaTZXTkd1Y0hkYzdmUVZva0J0SG4wQjVOYQ?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-11T09:55:02+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-11T20:27:21.393068+09:00"
+}
