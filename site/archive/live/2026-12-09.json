@@ -1,6 +1,6 @@
 {
  "label": "12월 9일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-10T20:12:34.763283+09:00",
+ "updatedAt": "2026-12-11T12:40:36.456595+09:00",
  "items": [
   {
    "title": "모덱서스, 삼성전자의 인수 소식에 수요일 프리마켓 주가 23% 이상 급등",
@@ -151,6 +151,20 @@
    "dir": "up"
   },
   {
+   "title": "[오늘의 특징주] 현대약품 상한가…국내 첫 임신중지약 허가에 급등",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zQm9COW1MWDV5VnAwTjI3YXc3M1h1OGh5bTBKQlNBTmwxSW9uZWt4SWRsdjdybUtsSnFNV281UGlWenVsZjB3RU9hbGY2aXVWYVRiTWVINHhsbVg5THdjRkluNjA?oc=5",
+   "source": "https://www.ppss.kr/",
+   "time": "2026-12-09T17:21:29+09:00",
+   "stocks": [
+    {
+     "name": "현대약품",
+     "code": "004310"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "“저 아닌데요” 삼성전자 ‘빅딜’에 상한가 찍고 ‘어리둥절’…“이것이 국장” [나만없어]",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0wVnFtYlo1NHEtUEpyODQ1UEtQVElpd2J4dzZtZEd4U0dCVEF5WGFBTHpUTVVLVnhrU0hEWndZSmJwOHd4eS03NFFZVkxlY0NsVDVLQkprTGdkdVFYajRPQzRDa25sYXNJUXl4VVV6dGlXMlJ1V0VNME55UGJoUQ?oc=5",
    "source": "서울신문",
@@ -159,6 +173,20 @@
     {
      "name": "삼성전자",
      "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[증시다트] 현대차·기아 목표가 동반 상향…실적 온도차에도 ‘로봇 프리미엄’ 커졌다",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lYWZ2b3Q1QWtBQXpXN2tyZUQ0MTlvN2p6TVBRWFd5ZmZRMXpMRU15YXVFaGk1dlZrLTVLQkdzaXQ1MEJlWEg3NHp0VnYtNUJzRnFiVA?oc=5",
+   "source": ":: 위즈경제 ::",
+   "time": "2026-12-09T17:00:00+09:00",
+   "stocks": [
+    {
+     "name": "기아",
+     "code": "000270"
     }
    ],
    "thin": false,
@@ -271,6 +299,20 @@
    "dir": "up"
   },
   {
+   "title": "한화오션, LNG선 10척 3.2조 수주…주가는 1.58% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MQVdjM3lVbkotbG13RzRUeTBLUVprNE8weklkMVhXZkhQa2Z3bmdaeWgtbDJKMUJKQU5kZWZ6Si1yUHliVTZiWlNjQQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-09T16:09:15+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "'먹는 임신중지약' 국내 첫 허가…현대약품 상한가 마감 [종목NOW]",
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RSGFxOGhlY3B4SkFNbkRuYW1QWnV0MEtfMjU3VS1VWnZkbFJIVVFZazhyZ0ZybEpBNjJJQVJ6S1VsX09RMlpDQVZrZldZLUhNREktNy1pMEJiaXd3?oc=5",
    "source": "부산파이낸셜뉴스",
@@ -341,6 +383,62 @@
    "dir": "up"
   },
   {
+   "title": "현대약품 8,380원 상한가, 미프지미소정 국내 품목허가",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wOEEwUTlzdFIzV1VBeUZHOTNodk9XOVNWX1l0UFhJNUFGcklxbjhpaG03YkVzai1FOXBfcWZtZ3FlVGcxOTZ5SXduUGFQT200TGlaaUVKRFBGU0dXeEZ6eGRYMndVdDhmZXVpV0hDeWt6QdIBckFVX3lxTE1wOEEwUTlzdFIzV1VBeUZHOTNodk9XOVNWX1l0UFhJNUFGcklxbjhpaG03YkVzai1FOXBfcWZtZ3FlVGcxOTZ5SXduUGFQT200TGlaaUVKRFBGU0dXeEZ6eGRYMndVdDhmZXVpV0hDeWt6QQ?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-09T16:01:42+09:00",
+   "stocks": [
+    {
+     "name": "현대약품",
+     "code": "004310"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "깨끗한나라우 4,905원 상한가, 보통주도 가격제한폭 도달",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nbUNFRkg3VjZJV3lEV0ZJNms3MTJRMEJhbDBfMm5kcS14VGQ4X3NEbzY4LWdwSnRIbmFGOUU4MmFmRXdRUHAxUV83eTIyT0pjaXBnamJZSWxuUm8yQ2VBeFlfcWJnZUdpZ09LY0NobWxJd9IBckFVX3lxTE1nbUNFRkg3VjZJV3lEV0ZJNms3MTJRMEJhbDBfMm5kcS14VGQ4X3NEbzY4LWdwSnRIbmFGOUU4MmFmRXdRUHAxUV83eTIyT0pjaXBnamJZSWxuUm8yQ2VBeFlfcWJnZUdpZ09LY0NobWxJdw?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-09T16:01:21+09:00",
+   "stocks": [
+    {
+     "name": "깨끗한나라",
+     "code": "004540"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "깨끗한나라 1,717원 상한가, 거래량 653만주 넘어",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IV1FiNTZzYjVicGd6YjNBWEpnU2Jkai1VZlJxcERsX01SelpSSnN4STJWS2VxZHRBYnZhRDktWGx6Z2xPZmNnX3lQYnRnM3ZnTEFvY2dtT2NkeU93QWlJXzdsdlNKV215S0QwU1VB0gFyQVVfeXFMT2dMQW85cEFRUDU0LTFmMUJBNWxsY3J3Q2VfMlVFX2ppUWV3TUZoM21RY0puRThqZUxUeE5HUFMwZnloV1VrYTdMV0hhV2VqYy1rUDBBWW1jR0JmT1Q5eTNHR0RqS3RyYkRyMlJPbDhKcXNB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-09T16:01:04+09:00",
+   "stocks": [
+    {
+     "name": "깨끗한나라",
+     "code": "004540"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "자이언트스텝 1,534원 상한가, 상승률 1위",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rX0tDNlRNeXd0dXQwWl9mS19kQUVsYjIxUUM3NG1ncjc3bXlFZlM1TnRENjk5dFBqeFl3bWFpWGFvWVRNRVpneVpLanpMc09INnotYnhWdjdKaWMyU3QtbW4yeURFMFc0WUJHaVFR0gFyQVVfeXFMUEozVUFTMHFCeWdLSHhWSFphbW1pNHJMeGh2czhxek1Sbml0dmpXVFd2Wk5mVmd0dkFnTXZZMDlSVEhlcmxzdEJGUmYycEhLT3pQckxGbTNpVERpWFdyVzlpUEcwSDhDRzJhVDBhMGZPR2RB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-09T16:00:43+09:00",
+   "stocks": [
+    {
+     "name": "자이언트스텝",
+     "code": "289220"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[공시 Pick] 현대약품, 국내 첫 경구용 임신중지약 허가에 상한가",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZRmRzQlFBc2tEdFIyU0xZbkgyWTQzNmVFZW93V193eXdvN3BNWGtnWGNUYXBoS0lzU3RlekJTcnpRNi05c1JlbkxyY1F0WWVkQTdlcFlXWTNEN2xSMkE?oc=5",
    "source": "뉴스투데이",
@@ -397,6 +495,20 @@
    "dir": "down"
   },
   {
+   "title": "한화오션, LNG운반선 10척 3조2천222억원 수주…주가 1.58% 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5XOEdYYWVNRnZBTEtPcWIwV3JTTUxjTnVmZk52UGZpQW1XTGtCQU5uajFaUXVMQWhMX3oxS2tsQmJ1THRzbHlaSkxEbXR5WFJHOG1EaG9JeHMwV1daZWp0RmxFRFF2SkdaNkVRdkNFeG1HMkU?oc=5",
+   "source": "스페셜타임스",
+   "time": "2026-12-09T15:57:47+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 현대모비스, CES 앞두고 피지컬AI 기대감에 9%↑(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261209063451008",
    "source": "연합뉴스",
@@ -450,6 +562,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 지니언스, 특별한 공시 없이 1.36% 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50Vk8tQWp1aEVUUFlTSVhZNHA4bmVLZkFacUtnOEhqcWJyeWVVTGpXaW9kSlRfczlfRWc4c3pyZzVyVlU5RjJYUWtaOA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-09T15:49:24+09:00",
+   "stocks": [
+    {
+     "name": "지니언스",
+     "code": "263860"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
@@ -607,6 +733,20 @@
    "dir": "none"
   },
   {
+   "title": "청보, 주식양수도 계약 해제 후 채권 보전·회수 법적 절차 진행…정정 공시",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OSzcyU0lPOHpEWmJFVWZCNFFRYnIzdXFfdW9rTmRGMTR4M2EtQTE2QUNBTjdaRzhrby1RYVVSU0pQRkFIVjZiXzFOdzlhVS1DOG45NFRXcjNaWWNvOUc5SXBmblAtYXVnTEV0VQ?oc=5",
+   "source": "파이낸스투데이",
+   "time": "2026-12-09T15:06:44+09:00",
+   "stocks": [
+    {
+     "name": "청보",
+     "code": "013720"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "메타바이오메드 이사회, 지투지바이오 공개매수 ‘전원 반대’",
    "link": "https://www.mk.co.kr/news/stock/12229918",
    "source": "매일경제",
@@ -689,6 +829,20 @@
     {
      "name": "깨끗한나라",
      "code": "004540"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "나무가 6.67% 상승, 보유 자기주식 약 37만주 소각 결정",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52dC1sQkhJN0lLZDB3di1OdWZ5R2ZMSVhQby1wbGRBbjZ3VzJIWEtOWmdjMlFwR1hmRlZvd1F5RUxYLWVCb0ZaTjI3SW9QZERjSHJUT1Z1Q0VzaWNaOUNFRngwOHNMMEhET201WkJR0gFyQVVfeXFMT2VNV2l4WkhtQWdvS2tsQU56Z0stWE1pN3JlSktBSzRBVEtmYnMyT0FielV4NXRCcUNEQjRnNkdwR25YbHdMMmVUZzgwT1MyYmFlRGtiTDBDektDaUEwNmVkb203SjZBVTZYMjVMVEFyRGFR?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-09T14:34:46+09:00",
+   "stocks": [
+    {
+     "name": "나무가",
+     "code": "190510"
     }
    ],
    "thin": false,
