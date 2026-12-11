@@ -1,6 +1,6 @@
 {
  "label": "12월 10일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-11T12:40:36.456595+09:00",
+ "updatedAt": "2026-12-11T20:58:34.901153+09:00",
  "items": [
   {
    "title": "InvestingPro, 우양에이치씨 59% 급락 전 고평가 경고 By Investing.com",
@@ -571,6 +571,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "'회생 신청' 엔켐, 대주주는 위기 직전 주식 장내 매도",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vWU1OMFFvc0VMZ0hrNzRHQmxKTjN4cjNvamhuTWV2SXNjNUhiX05IUFZEcEt1dTBlUDFqU0VUOXRzdmRfcV96SE9OdlFzaDlsdWI1MnFWS2ZKZElFbk81U002NGpydm030gFsQVVfeXFMT2RFbWFyQTZxSzA4Ml96Z1lRWC1HMDN0ejZncXVjWjBLYmNJanFPTjV0b2Z4VVpKb2owSG1IYzh3QUtZTzU1WHY4TXlBZWtEQWhtaXlzeVVQNmRtX2xtZFFFOG54NzZFbDJLWE4z?oc=5",
+   "source": "필드뉴스",
+   "time": "2026-12-10T14:34:23+09:00",
+   "stocks": [
+    {
+     "name": "엔켐",
+     "code": "348370"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "거래소, LG전자·크래프톤 등 기업지배구조보고서 공시우수법인 선정",
@@ -2589,6 +2603,20 @@
    "dir": "none"
   },
   {
+   "title": "‘이삭토스트’ 인기에 ‘이삭엔지니어링’이 상한가?…이름값에 춤추는 테마주",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVU1hNcmFYVExITHAzaUk0eHNLejNoNmlDQXV1Rlk5ekt6Q0ViNUczNWo3MnoxaWk4UWg0aGZjLXEwdFJBVHZrVzJwaHpNSW0wbUxoQmhDMGFVT1dlX3V1N0c1Tk9Bb295ZHBab0FBNmtxQ1lKdFHSAWZBVV95cUxNakl2YjBiMWZSZnN6WXM5VXpDTm1maFNJRl9US045SG93MVNIY2tDLXlEUV9pOTJVVHBLS09iN1BJbWlScVR2allxQWc0cDI0REdLVkthdVg0RWlrMkk4OVN2dTE5U1E?oc=5",
+   "source": "동아일보",
+   "time": "2026-12-10T07:27:37+09:00",
+   "stocks": [
+    {
+     "name": "이삭엔지니어링",
+     "code": "351330"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "이삭토스트 뜨자 이름만 같은 '이삭엔지니어링' 장중 상한가",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lM2pLTC10Sl9nRHhXRFNGLWszVERwa0x2aXRfVmdvZHFrcHJSS1UwSERuU3AzZnF6QTVvNndHdGRwZVFLYWdhSFBPZC0zcDdzZHhibHhLYlBKT00zSnhCS1Q0UXdHa1N6Sk9BWQ?oc=5",
    "source": "콜뉴스24",
@@ -2621,20 +2649,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvS1BrNm9iQmtmdVNxUjc5NFpFT1VQRGdEVW4zZTVCRDZYMGN2T2JFR1RfRW5MRVBheE9VbjVUTkF4d0kzODhDMVJST21MY3ZOWEphUzAtTDlUdw?oc=5",
    "source": "파이낸셜뉴스",
    "time": "2026-12-10T07:02:51+09:00",
-   "stocks": [
-    {
-     "name": "이삭엔지니어링",
-     "code": "351330"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "'이삭토스트' 인기에 '이삭엔지니어링'이 상한가?…이름값에 춤추는 테마주",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQTHlfcHZBTXlaVGVYejJvcVNIM1M0WFc4dHJ3bERkWkJHZWZjbXRkNjhFYzItYmsxZ3pHWlpaMTFNdDNxdHVBSDZtWFZsZ2puVTkxMzcyZ1k3cURqQjg2S9IBeEFVX3lxTFBxMkpZRnQ0OWdZQVFLS2t4MGdTemNoMDFtcTNVZGNIS1BZX2tXWC1sSmhTTnJTcTRpRmg4SkRsN3duaWZ0UjNCTzMydGlIdzB0ZWxUTDhWM1NYcHN0NFZOMjRHQk04eUpaaDlmY1hBVjRRTlk2QktTNQ?oc=5",
-   "source": "뉴시스",
-   "time": "2026-12-10T07:00:00+09:00",
    "stocks": [
     {
      "name": "이삭엔지니어링",

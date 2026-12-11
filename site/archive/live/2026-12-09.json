@@ -1,7 +1,21 @@
 {
  "label": "12월 9일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-11T12:40:36.456595+09:00",
+ "updatedAt": "2026-12-11T20:58:34.901153+09:00",
  "items": [
+  {
+   "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FdWl4TGtUb3phT1QwTkFCeXIweWRFcVBzOW9uaHFvcEUwdFF3LW9oSlp6dWxOaGV1VlFxV1JkUUNDak9fS2hNbU1BZVdub193?oc=5",
+   "source": "블루밍비트",
+   "time": "2026-12-09T20:59:15+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
   {
    "title": "모덱서스, 삼성전자의 인수 소식에 수요일 프리마켓 주가 23% 이상 급등",
    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQc2ZoTVdOUnZ1cW9HaG01NGlJQno2dmdzYmtiMFVUT1d4MnBFQVdsdjZpbXFaRG1jUERkTHBTTE9kN0xoRzhIcTViUjlqaWFlaDE5NkJLWVk0c3hNanlOVVByY3NfX08wYkZzMk9MZ19ETmFuaGxoNXFFeE9GcEIzRGNBM001RXpaYlZJQnJ6U0dpTDZoazl6TGFzaHlZWFlmOGl5OXJjOHZ4eUI1OVEtNWIzVVJtWnBadlQzU2JSTGZOX0RZY1FSYXNrZVVPbHYxQXhDMEI0Q2RGSDhuYXJYcU1Sb09NdzJUZzZGV2VvVXBlNWZvX1QwbDE2Q1Y5YVc4WGR5dWNQQmFSX1NkY1lEZGZBV0dlU2J6RnNlQVVkMkx5VmVYMTg4WU5rY2EyMkdEa3QtVEZVcDZiSXRPZGIwS1ppRi01cERQSjd2YlVKOVhLYi1lNnBR?oc=5",
@@ -25,20 +39,6 @@
     {
      "name": "모비스",
      "code": "250060"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+]",
-   "link": "https://www.hankyung.com/article/2026120993076",
-   "source": "한국경제",
-   "time": "2026-12-09T20:00:02+09:00",
-   "stocks": [
-    {
-     "name": "삼성전자",
-     "code": "005930"
     }
    ],
    "thin": false,
