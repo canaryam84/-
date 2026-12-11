@@ -1,0 +1,59 @@
+{
+ "label": "12월 11일(금) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -6.94,
+   "text": "-6.94%",
+   "exact": true,
+   "source": "코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9HcEdxWVdINFFZZVNQWEtrWmlxVkxkTDh2VE1Bc2Nfc1Y3SENxUFhnS0JpX0pwaU83dDN0ZlhzMDVDc0pPb0NGUDdn?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "사이버",
+   "sub": "가상자산",
+   "pct": 104.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 6,444만원…빗썸 사이버 104% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHbWdXWURLYi1Cd0FLNWFBUG50U3g0SUtLOHQ3MTliQUdqQ2oyMjEtTzkyc0g4MEZzbXFXNjN3YmdVc1JyQ0d0MXJNR3FGOTNBRU5jVjc5cUtuX09CU0VPNnRXUG1zUdIBZkFVX3lxTFBHbWdXWURLYi1Cd0FLNWFBUG50U3g0SUtLOHQ3MTliQUdqQ2oyMjEtTzkyc0g4MEZzbXFXNjN3YmdVc1JyQ0d0MXJNR3FGOTNBRU5jVjc5cUtuX09CU0VPNnRXUG1zUQ?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-11T07:30:39+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아하토큰",
+   "sub": "AHT",
+   "pct": 37.67,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "아하토큰(AHT) 37.67% 급등…업비트 원화마켓 82% 종목 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zeXYzVHJkcTZUN1VRaVZQcTFCWjlZQUNWOHFZYXg1S2NKdWk5RnV3cnFWb2JESWRnZElLS2xjdWdzUUs3RXdBQUVR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-11T08:03:13+09:00"
+    }
+   ]
+  },
+  {
+   "name": "페페코인",
+   "sub": "PEPE",
+   "pct": 26.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "페페코인(PEPE) 26% 급등, 진짜 엔진은 미결제약정 30% 증가였다",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVUtJdlgxTktfMzRvY1AwS1d4b2tDMjM3Um5ITUZUaGU4TTZDWEViV3BXUjRiV05kWDg2M1c0c1BkQU01eTZFQnVTa28zbWhkUHBGU1BoUXB6dGlXR0dWcU1ZdjNPZDYtczVYckdISlhxc0VMazhFWl94endxX09ydE1ZM3JROW8xU1E?oc=5",
+     "source": "Mitrade",
+     "time": "2026-12-10T17:00:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-12T04:12:10.390375+09:00"
+}
