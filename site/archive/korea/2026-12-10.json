@@ -1,0 +1,341 @@
+{
+ "label": "12월 10일(목) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": 1.71,
+   "text": "+1.71%",
+   "exact": true,
+   "source": "한양경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTX2RGSklxQktGQ1BhaHUwM3BSU3lNRVNEa05oVTMtYzh1WVJDU1lkb0hqZFpmVUYwa2dmR0JLV0pNLWtrNGdTRm92Qjlpd2d6ZmFKalFpdm9oZnZNX1VWd0x6Y090Z2NueUJZUUdCVU5PQQ?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": 1.26,
+   "text": "+1.26%",
+   "exact": true,
+   "source": "대전일보",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56Wm9Xd0RwZi1OMDNmUG4yQkIwTm9RUEdPendobHhlOVhiaHRPUU52Rk8taVRnbm5jclVmclFweVdiSFJCT3AweEF3Y1lPdjlXN29EMUJ4VXZ4clE5SmhWR3NlcERGYW44WExTajJ6NNIBc0FVX3lxTE9HbHBSWkd2cWptUHUwa3RMQllyRUxrRllJZlZZZVE4cnVFNVY1Rk01MXhlTFVsMTB0Yml3MW05R19BbGw0RGxNb0hyamJLTUFTRFVVSWdQejZZT1RuQlhpRnRRYkJEeFRUMXRMSjJDZHNIN3M?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "자이언트스텝",
+   "sub": "코스닥 · 289220",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 6,
+   "articles": [
+    {
+     "title": "자이언트스텝, 이틀 연속 상한가…1,994원 마감",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qQllvUmxMRG13M2t2U2pBbnNoV1VHME9Bc0tPVld3Q2tTUEtEZVdoQmYzRnhFTXdudnc2T05mMDd2NjJsTmlPZHd2WDJEXzV5X280S2NMZ3dBcl9JY0VVME5lUkFkNzdrU0RTLWhrZW00Z9IBckFVX3lxTE9qQllvUmxMRG13M2t2U2pBbnNoV1VHME9Bc0tPVld3Q2tTUEtEZVdoQmYzRnhFTXdudnc2T05mMDd2NjJsTmlPZHd2WDJEXzV5X280S2NMZ3dBcl9JY0VVME5lUkFkNzdrU0RTLWhrZW00Zw?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-10T16:04:20+09:00"
+    },
+    {
+     "title": "[특징주] 자이언트스텝, 삼성 AI 안경 출시에 이틀째 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16eXRCS1pGOFFwY19tV3l3RHRQTUIzMFd1TFJHc0h2c0xDNEtZNUpaRVhLRnhYRVBIYVYwc1JjWDEzVW1VVnJGYVROdUVKZEdSVWplRE1mQnFkVmI5?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-10T10:23:00+09:00"
+    },
+    {
+     "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 효과에 28%대 급등",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/10/JWL64ZQ63BECFJTMRJCMG5HJQE/",
+     "source": "조선비즈",
+     "time": "2026-12-10T09:37:19+09:00"
+    },
+    {
+     "title": "자이언트스텝 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTT0Z2T0hwQk5LcHQ1MzZtMk81OGl5eTh6TDd3M0h1aU5wanpvdmV0Zm5MNHlZR2t0OWVEYTFwVWRIQ1JDa2lkWThWWVlESU5QbWJ6c0pWMTFVMUgxY3FFS0ltRUdRUko3cnc?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-10T09:08:06+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코오롱티슈진",
+   "sub": "코스닥 · 950160",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "코오롱티슈진, 1만3260원 상한가 마감",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QeHFYU1VWMGNIRC12bWZmNHp6V3ZxUWozMTRyVUtOek1rWnlDakFiaHc0RWo5Z3NpS3l3bXRELXZKYUpFTEw3ODNPcUtEVnpsUG5RcjdUZ2RvNENVTnpxdWYyZDJSdw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-11T03:15:57+09:00"
+    },
+    {
+     "title": "[주가] 12월 10일 주요 제약·바이오·기기 5% 변동 현황 - 코오롱티슈진 상한가",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uTFdCWTZZa1ZjV2tvUzBGY3R4MXRMYl9qbmJyYnNMaTVlbkNIaWh5T3FNUVQtNnBFa0ZpaHUtUGRKVWd5LWhEczdIcDBOcE9qQldiSjJuT1pNMmd2NEwzSlppeTREYnpoMHA0?oc=5",
+     "source": "메디파나뉴스",
+     "time": "2026-12-10T15:56:35+09:00"
+    },
+    {
+     "title": "[마감분석] 코오롱티슈진, 별도 공시 없이 상한가 직행",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Ga09QUy1zSk9UdjBEcmIyVF8yZ29jekI0YTI1aDQwazlCYUdsdjRpU19DTV9LUG40Rl9jSVlBS1JQTUV6c2t1eGdiaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-10T15:47:33+09:00"
+    },
+    {
+     "title": "[특징주] 코오롱티슈진 장중 26%대 급등 1만2000원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hWjlibFVkbnpkZHZndjFLYXVaWUxPWXNfc09CN1hlQzkxNm5aM05ZM3hzbC1OODZZd3RNTDhoRG5LSXpPZldOSFY1TQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-10T10:22:26+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국피아이엠",
+   "sub": "코스닥 · 448900",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "한국피아이엠, 장중 상한가 뒤 20.82% 상승 마감",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5fSndDMkNZSlFGT2szREE2bW4xMkFPTW5nUi1YWVh3c1g3cktyOUZVUTlJV2swb1BicWVNd1ZZM0tSeTZGU2VTNDBkQUViR0FMMVZybnd2MTAzaWxFXzJGNjV3TFJIZw?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-11T03:35:52+09:00"
+    },
+    {
+     "title": "[특징주]한국피아이엠, 24% 급등…휴머노이드 글로벌 공급망 참전 기대감",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aNkZFeHJvaGhISDEybExldjVod19QZ3VIbUhJOXJfZXZXRUVfNmFDMy1rSVBlNWNMbk10VXVfejVNZi1pYVpkelVwN05LZUctTEt2UVp1T0NCZ9IBWEFVX3lxTFAxUXZkcm9pOWRaWlN6X2UyRjhEblFQb2NCYmxmWk9CZGZpMUlxMnVIR3VOTE8wWktCVTdiaTlZQ2tJX1NWYjFkdDRIUm1wbkl3QkRreUFHT1c?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-10T09:45:18+09:00"
+    },
+    {
+     "title": "[특징주] 한국피아이엠, 휴머노이드 부품 성장 기대감에 26%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBacEdraEp0LURhNGZxOV9GODBCNjJwaTMxVkFuV3JFcEZJUU1kalBTNFFVc2FHaFE1ZXBzMzJDNnNsSUdWRDlaWC1TaV9HUDNHaDhZSVNXZw?oc=5",
+     "source": "브릿지경제",
+     "time": "2026-12-10T09:24:00+09:00"
+    },
+    {
+     "title": "[속보] 로봇주 일부 두자릿수 상승률…한국피아이엠 상한가·삼현 22%↑",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CS0gzNjJvRHpNNDlzNVVzUXZDbERmUzUwYkRvSDRKZzVURnJKdkZ3dVRleE52ckNlUDN0NC1CWGhCT3BtemV1dDE4U1puem5uWWVQRGZfakJ1bjRHeGU2NDJfaWZyWjNM?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-10T09:17:20+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이삭엔지니어링",
+   "sub": "코스닥 · 351330",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "이삭토스트 알바 영상 화제 속 이름 같은 이삭엔지니어링 장중 상한가",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94WGlHMGJzYjVrVUJ1eWhBa2YzNUNRUWtOUzJ4NjdRQmNhMVRyRHBYbW9lVHFQaldyY3ZzMzM1RS02TTRYSDFWOFBKVUNwZ1pNWVY4b2NuSFhEeTZ2V0hFcTFhYzRtQzh3dFh2dHE3T2xGTXM?oc=5",
+     "source": "스페셜타임스",
+     "time": "2026-12-10T17:02:07+09:00"
+    },
+    {
+     "title": "이삭토스트 알바생 영상 화제…이삭엔지니어링 상한가에 \"이게 국장\"",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83N2Jqd0RtWW1oTDlDcUJZSDNqOEpod0szWFlHd1VXU3U3WGdReWJZdkdHbXdPS3FZdWdXdFQ4VHRDaGpOaEZya1k4WGJISmxST1gxdUlzNXpScDg0OFRlQ9IBeEFVX3lxTE1mMnl0ZnVRdXVvWmtTZVdvYzVnd3pZcm01Vk1aeThUTk82R0ZlZXQyN1FKTmpkN0doc09lSG53cm5sMnlIeG1ib3JJUG1uS1FtS2hOMWJ6U3J4aWtPNF9PaVY5WC1WTFNqek1WRE1tX2g5LVAtMmhGXw?oc=5",
+     "source": "뉴시스",
+     "time": "2026-12-10T09:59:18+09:00"
+    },
+    {
+     "title": "토스트 알바 '2500만뷰' 뜨자…이름 닮은 이삭엔지니어링 상한가 > 뉴스포커스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBsZEhwVmZyTnR2UFB3MnpMR0xKcHh2eENzVjJvRGdqUjQ5X190TUhXUVY4dGx6c2NBVXEzalNnRlVCaWVFQ3dIdUE5TzhvajRZWUJMSnRQenhsTUhMSm45cVZLZ0VxSWdYTWg1MzZPYThXdW8?oc=5",
+     "source": "SeattleN",
+     "time": "2026-12-10T08:51:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "손오공",
+   "sub": "코스닥 · 066910",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "손오공, 1,697원 상한가…완구 사업 중단 결정도 공시",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA2OG93a3k2WV9Fdk5LNEtOQzFkazE5MVBXVUlNWF9KbDRDRVJ5OVhmYW5zSnZJYjVsYmhBZE1pNFB3SE5HVHYzWWRXN09FQXJUendNRkZZb29GaUttcFpQZXRTblVJdHVzaXBDLTd30gFyQVVfeXFMTjFMTC1FOU9KazUyeWRHU3lYWmtka0JySkRfVTR5dkJjVXE4MnpxNWtZNFhjdmZPeUZQY3FxNzNFS3lHV2wwS3pneFJ1VmNaLUpHbG9qZl9GYnZXZFFXOWZhZ3ZLT1hVSVA3a2pGRnBiNmZ3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-10T16:04:37+09:00"
+    },
+    {
+     "title": "손오공·이스트에이드 29%대 급등…자이언트스텝 27.05%↑",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZ0pidjVVMjR5Z0M2ZmphSWp2QUV2N1gtSl9FZFozRXJHdzIySlEybVozNFFqSVRjZ0psaldfR1RwY0JrejlMTjJQakQzUlVWUzY2VWYwZXhrWnNab3lyd25XSWU3YVZUSTEybmpTbzhLWWwtU3fSAXZBVV95cUxOUWdKYnY1VTI0eWdDNmZqYUlqdkFFdjdYLUpfRWRaM0VyR3cyMkpRMm1aMzRRaklUY2dKbGpXX0dUcGNCa3o5TE4yUGpEM1JVVlM2NlVmMGV4a1pzWm95cnduV0llN2FWVEkxMm5qU284S1lsLVN3?oc=5",
+     "source": "데일리머니",
+     "time": "2026-12-10T13:12:30+09:00"
+    },
+    {
+     "title": "[특징주] 손오공, 게임 테마 강세 속 매수세 유입에 상한가 직행",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Tbld1emV4TkdraDYtM0s4R3l0NTdMblBvbnY3LXdMa0xnenBuMU1KS2JRRGtxTzVSbm5SNHVfamc3SzBXRmlFVXFhZUYtYnlaNUJVdGE4VEE0SWRmRjJvb3QtUEtvSjJaT0ZBVQ?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-10T10:56:16+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이스트에이드",
+   "sub": "코스닥 · 239340",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "이스트에이드, 상한가 2,500원…임시주총 내년 1월로",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WMTNlV0NSbkpQd0N2UEFwS3dkTy01bV9FMlV0RUFFMW5oanBsVkFYaGFsc3E5QVZwbHprOEFGR2V0WmlDX25PUW9BaVdJclAzb1RjNExBbHRpRE9NU3gzbU9INDhfT08xNmVZQkd30gFyQVVfeXFMTjIwNUJiMVE3MFp5cXFTV2JGNHUyM1A3dnpCZXBBdVhWZHQ2dEhWMlQ3WUNRcXUzbHFRSlZaNVRJemFOWWVTVDExdDFwX1FjZ0ZaNExSOWtOcVJxeGQzbHhiSWlXY3FHODZwdnZXMHBjMGxn?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-10T16:05:28+09:00"
+    },
+    {
+     "title": "손오공·이스트에이드 29%대 급등…자이언트스텝 27.05%↑",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RZ0pidjVVMjR5Z0M2ZmphSWp2QUV2N1gtSl9FZFozRXJHdzIySlEybVozNFFqSVRjZ0psaldfR1RwY0JrejlMTjJQakQzUlVWUzY2VWYwZXhrWnNab3lyd25XSWU3YVZUSTEybmpTbzhLWWwtU3fSAXZBVV95cUxOUWdKYnY1VTI0eWdDNmZqYUlqdkFFdjdYLUpfRWRaM0VyR3cyMkpRMm1aMzRRaklUY2dKbGpXX0dUcGNCa3o5TE4yUGpEM1JVVlM2NlVmMGV4a1pzWm95cnduV0llN2FWVEkxMm5qU284S1lsLVN3?oc=5",
+     "source": "데일리머니",
+     "time": "2026-12-10T13:12:30+09:00"
+    },
+    {
+     "title": "이스트에이드 주가, 상한가... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mczExME1oREJ0azFpcnRHUjRIWWFTRkk5MGlxbWJac3YtVlpLRDFoTjhRLU5pdTJNZ1ZESFgzZWx5WlhBUlY4VHBMZl9FV2NVbndGU09fcDJjV19pdUhsVTVaNzJDUXFEN3c?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-10T09:23:27+09:00"
+    }
+   ]
+  },
+  {
+   "name": "버넥트",
+   "sub": "코스닥 · 438700",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "버넥트 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93NThfYkE3VXJmMkpSN29zSzV4d2lURmx1WFJad3dfZkpkUmtSLXg3dk9Sd0tIOHRWRldZb251dmw1OWxTUkIzQXFNVEhkQXd6cnhhM01VOEpDSEJwM1dzNlA5TFByUUJf?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-10T09:10:47+09:00"
+    }
+   ]
+  },
+  {
+   "name": "크라우드웍스",
+   "sub": "코스닥 · 355390",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "크라우드웍스, 상한가 760원…최대주주 가압류 이의신청 공시",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14STFueTVfc0gyN2pJdU96TGpwanVWd0NSWnJfaEdRMmplZC1fUkFZS2xSNHJMREdkcGhHT2UxRXZjSmc2X1FIaU5BWTZtNlcxbjFTd1lZTlhfTi1VUHlfR2ZRck9lNU1Wc3VPOXJR0gFyQVVfeXFMTVhmdVpLeEZ0M2NTSnBaUTF6NkZTVHR0SkM3a3dsclZYZWR6LXVwMFNZNmV0MU5tS0paYVBxdGFJTlNRaDJOMXFudjE0bXd5T1dCSGtZYkg5M2FtOVptcU9aYWdJRHU2RXVXeE5QTk1Bd3N3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-10T16:04:55+09:00"
+    }
+   ]
+  },
+  {
+   "name": "삼성전자",
+   "sub": "코스피 · 005930",
+   "pct": 28.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 자이언트스텝, 삼성전자 AI 안경 출시 효과에 28%대 급등",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/10/JWL64ZQ63BECFJTMRJCMG5HJQE/",
+     "source": "조선비즈",
+     "time": "2026-12-10T09:37:19+09:00"
+    }
+   ]
+  },
+  {
+   "name": "삼현",
+   "sub": "코스닥 · 437730",
+   "pct": 24.7,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[마감분석] 삼현, 전 거래일 대비 24.70% 급등하며 83,300원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pNFZmQzFmN2FCV2QxOURZSFRzTVNnajZyX0xIam52UkZfT3oySFVfejNsX01QSGZNNWh3OWdxVWZHd0FhT2VGclNTdw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-10T15:47:44+09:00"
+    },
+    {
+     "title": "'휴머노이드 공급망 경쟁'에 로봇株 급등…삼현 18%↑[핫종목]",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3aXJfWHZkcGprTlM4a28xM091aGFyOHZrR3dZV2cwRF9vbzNQUEFtM1dpanJtLXJJaDlfMXZrVzE2Q0t1QkZQbGRIYWk5WHNzbDJubkt1VDNyUzA?oc=5",
+     "source": "뉴스1",
+     "time": "2026-12-10T09:38:38+09:00"
+    },
+    {
+     "title": "[속보] 로봇주 일부 두자릿수 상승률…한국피아이엠 상한가·삼현 22%↑",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CS0gzNjJvRHpNNDlzNVVzUXZDbERmUzUwYkRvSDRKZzVURnJKdkZ3dVRleE52ckNlUDN0NC1CWGhCT3BtemV1dDE4U1puem5uWWVQRGZfakJ1bjRHeGU2NDJfaWZyWjNM?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-10T09:17:20+09:00"
+    }
+   ]
+  },
+  {
+   "name": "제이에스링크",
+   "sub": "코스닥 · 127120",
+   "pct": 19.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 제이에스링크 19%대 급등 2만3950원 장 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8yMmM5Q0ZNRF9GZ081U1NnTmJRNkFUbjRMY0VySi1VU0lyZUN0Q3JsaUpJMTBfTEN2Ul9WUWxPZWpJTkhxMTJ6VU50aw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-10T15:48:47+09:00"
+    },
+    {
+     "title": "제이에스링크 19% 폭등, 쓰리빌리언도 강세…의료AI주 들썩",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2Y21rZnVWdHh2UnkwN041ZXFtcFBNYi1ZQ1ZhcUsyQUYzVzF3ZW5ZQVVPVGZwMTNJckw1cUhZNnhSNmQ2dExDNzc2R0ZlVnYwMExQckJadk1zMW9SeEdLRFlsMVNNbmpxZGRvS2pRUi10eHFsUkFZ0gF3QVVfeXFMUHZjbWtmdVZ0eHZSeTA3TjVlcW1wUE1iLVlDVmFxSzJBRjNXMXdlbllBVU9UZnAxM0lyTDVxSFk2eFI2ZDZ0TEM3NzZHRmVWdjAwTFByQlp2TXMxb1J4R0tEWWwxU01uanFkZG9LalFSLXR4cWxSQVk?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-10T13:09:18+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한라캐스트",
+   "sub": "코스닥 · 125490",
+   "pct": 18.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 한라캐스트 18%대 급등 1만4500원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3WVdtMFB2RTUycWltN0hTYWR2cUYzM0M2aVpzeTd1LTRZNGdfVkNvbFBUeExER1UzSkhRUEl4bkJvWGlMcDFGVVROcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-10T15:49:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "멜콘",
+   "sub": "코스닥 · 179880",
+   "pct": 16.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 美 AI 반도체 훈풍에 장비株 급등…멜콘 16%↑",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jQnhqLU9Nd2p6Zi1GN3BHMjdWN2ZySGFFaUhsZHZwNEZOaFVqU3FxT0hnX2ZWcXB4OTZPNGMtZHNuX2E3dWdGdGpsM1pIZHpuZV9jXzRmYWxGMG5q?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-10T09:45:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-11T13:21:58.099081+09:00"
+}
