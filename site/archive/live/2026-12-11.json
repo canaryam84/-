@@ -1,6 +1,6 @@
 {
  "label": "12월 11일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-12T09:00:04.647869+09:00",
+ "updatedAt": "2026-12-12T21:15:48.632129+09:00",
  "items": [
   {
    "title": "유가 급락에 유나이티드 항공 홀딩스 주가 5%대 급등",
@@ -337,6 +337,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "장원영 대표이사, CS홀딩스 주식 979주 ↑…지분율 54.21%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BTk50dHZLYmJ3aGg0VzBGVDJ4NHZVbW1kdnpDU1AtUEhaVlFaTVVYU3owTnlxcnRWbUlIRGdoNm9QUWtrMml2c2R0VzI3V3pTa1ZWRHM3eU9HTHpOU19xTFRkMlZ3X19Va0tWZ21tbldCUQ?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-11T17:06:40+09:00",
+   "stocks": [
+    {
+     "name": "CS홀딩스",
+     "code": "000590"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "태성, 심텍에 46억원 규모 Via Fill 동도금장비 공급계약",
@@ -759,6 +773,20 @@
    "dir": "none"
   },
   {
+   "title": "김수용 이사, 한국정보인증 주식 684주 ↓…지분율 0.00%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YQi1lajVTRXIwb0xRS1gxalNmWVR2R053NzA4cVdCSGphcjN0Qk9TN2tWQ241OVloRmFRTDF4Szk2eEI5QUdnZTJMOWxENm8wTW9jcFpfZkljWTZCNEgxT3kzbzI5VU9vR2l3RVpQTUxDVjg?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-11T15:34:18+09:00",
+   "stocks": [
+    {
+     "name": "한국정보인증",
+     "code": "053300"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "현대건설, 잠실 장미아파트 재건축 수주 출사표",
    "link": "https://www.etoday.co.kr/news/view/2659937",
    "source": "이투데이",
@@ -1157,10 +1185,10 @@
    "dir": "up"
   },
   {
-   "title": "대만 가권 지수, 반도체주 약세에 4% 이상 급락 출발(상보)",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ycU1zRGptb05yYW1rVTVRMGZzNmFrdndrOXU5S1lMODRXVFZpdTJwUmhSUzY2OUpNUTRuVmVkOWJFSVlhWjVjN0RvWlM4MzJMYS1WaVdtcnVnRU8yTDA4VWQ2aUtxWFRaUHlQSmlFNGE?oc=5",
+   "title": "대만 가권 지수, 반도체주 약세에 4% 이상 급락 출발(상보) |",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sY0F6UVlodmxCSFc0N3FXTGx3b2lUOXZoYks0UERDOFpLUFNlZnU3Vng2UlM3LXROVUhlb2d6Wi1lYmR3RDFRYTlnRk05bjBkczZNX0hhY04zSkQwTFl6bUR3M3Q4YzJPVEFPMzJDVURMemNo?oc=5",
    "source": "연합인포맥스",
-   "time": "2026-12-11T12:25:25+09:00",
+   "time": "2026-12-11T12:31:22+09:00",
    "stocks": [
     {
      "name": "상보",
@@ -1683,6 +1711,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[특징주] 삼성생명, 뚜렷한 공시 없이 장중 3%대 하락",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOeTh4a1hWUmxCU2dfZDdWMVhmd3U4OUJVUElERmxHRVVScWRJNTNIcDdqTmFHcjd0a0RWNkZtMWJKRUE5emhteGd4Zw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-11T10:22:01+09:00",
+   "stocks": [
+    {
+     "name": "삼성생명",
+     "code": "032830"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "[특징주] 한화갤러리아, 파이브가이즈 경영권 매각에 '급등'",
@@ -2247,6 +2289,20 @@
    "dir": "up"
   },
   {
+   "title": "[리포트 브리핑]SK, '성장과 환원을 통한 할인율 축소' 목표가 790,000원 - 흥국증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GWlJVOTdXZ3o0czhkYXNsdVVpUDdNOER4OEFBbUZkck0yQ0swZjVWS3Boc3ZOdkJic09xTS01Q0s0ZEhONWZVYjBIMi1sMWNUUWRwbXM5NWpOeDVB?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-11T09:40:00+09:00",
+   "stocks": [
+    {
+     "name": "SK",
+     "code": "034730"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "[특징주] 한화갤러리아, 파이브가이즈 매각 소식에 8% 강세",
    "link": "https://biz.chosun.com/stock/stock_general/2026/12/11/UAH7R5QJIVHEVEEZ23MEM6VTAI/",
    "source": "조선비즈",
@@ -2315,6 +2371,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "한국피아이엠, 美 휴머노이드 로봇 양산 공급업체 선정",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMVh1cDJBMVpfbHRzM3UtbWJieWxLTXNCOGxKaXRsalp2dDRkWjJlVlpIcXBiZ3hXZFpUZnpFRk56aU9IZzhvdkRsUnJ5V3c4eWtDaHh3dHBTX3ZWU0haaGRpTWw5ZllfbEJBdXBMRk5iTDVmQTZja0xTQWlybGQ2RWV5TXgzS0dfcUUzQWQxMEJlS1ZzU3c?oc=5",
+   "source": "데일리바이트",
+   "time": "2026-12-11T09:34:36+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "달바글로벌, 증권사 목표가 상향에 강세…4.94%",
@@ -2593,6 +2663,28 @@
    "dir": "up"
   },
   {
+   "title": "[리포트 브리핑]컴투스, '제우스 장기 흥행 지속, 내년에는 깜짝 신작 여부가 중요' 목표가 40,000원 - 현대차증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tMEJzV0VYOU96YzJMRDJMd2hnUVl5Z0hqS0JmREdSR1RSd0Nuc29YbXFOUE1URmp5V2JRZWFLS28wYVJqUE54bDRWLVI1Zk5WQjNrSm5CcTZwMWtD?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-11T09:10:00+09:00",
+   "stocks": [
+    {
+     "name": "컴투스",
+     "code": "078340"
+    },
+    {
+     "name": "제우스",
+     "code": "079370"
+    },
+    {
+     "name": "현대차증권",
+     "code": "001500"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "[특징주] 엔스케일 美 데이터센터 공사 중단…삼성전기, 7%대 하락",
    "link": "https://www.etoday.co.kr/news/view/2659714",
    "source": "이투데이",
@@ -2817,6 +2909,24 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[리포트 브리핑]녹십자, '달라지는 이익의 체질' 목표가 190,000원 - 대신증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15NGxRTGVnQ1g3VnJCdXRaZ2h0UjFzOGZjVGQ3YTc4VHV4MVRPc2ItZzBWTGhfX1BwMWwzTDRSNVN5QWtFZDBxYTdkVl9JckVZTFk2dmp5UDA0Y2pW?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-11T08:43:00+09:00",
+   "stocks": [
+    {
+     "name": "녹십자",
+     "code": "006280"
+    },
+    {
+     "name": "대신증권",
+     "code": "003540"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "AI 보안 플랫폼 키우는 엔키화이트햇, 코스닥 입성[오늘상장]",
