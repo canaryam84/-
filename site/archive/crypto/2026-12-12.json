@@ -1,0 +1,45 @@
+{
+ "label": "12월 12일(토) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -1.91,
+   "text": "-1.91%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QVlZqd0JUTU5INUJ4VFRkMFdId2pVbUJwYUlBMl84LUhDYVlIMlp5UU1waVkxOWFITUc5U0Y2WXlINFBwVHY4YU8yVXZmdGEzTnZKTjNRLXpVS25KRkFxTFVQQWs3M1BI?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "아프로",
+   "sub": "가상자산",
+   "pct": 266.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 6,345만원…빗썸 아프로 266% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QbE8wZUMyTXAxcElwOUF2N2lCSG5fZ2FNZXdLTnRJaHBEX29hYTlLRWlVV0QxWGxBR1htZnM4UFdhMnJqRjQ2LVpKaVViMWNoNEhvbF9acHNoRzhqQ29Rb9IBZkFVX3lxTE5qYzBvNFYwdm0wUTZJdl9DTmFOSFByWlJ1bEoxb3FXRENFZWV5ZUcwQ3BTSTdqaHBqTjRJci10U0RucmNFcVB1ODk1dTdnUEpwdVI4WmNDRGk4MFZpYmJjeGdTMTR5Zw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-12T07:30:41+09:00"
+    }
+   ]
+  },
+  {
+   "name": "롬바드",
+   "sub": "BARD",
+   "pct": 38.89,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인(BTC) 0.30% 약보합…롬바드(BARD) 38.89% 급등, 알트로 거래대금 쏠려",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0xUF9CZXlmTHhzU295SV9EUTlrbXVvM0EwVVBYYTA1RGpsbFBLcXRtOGt0MXBldVBDXy03MnBkeGNUTVZRdUJmblB3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-12T08:02:54+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-13T02:53:51.034242+09:00"
+}
