@@ -1,0 +1,53 @@
+{
+ "label": "미국 12월 11일(금) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.32,
+   "text": "-0.32%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGpWazI4a0kzWFRycGdNM29aV2NDcmFSMGhRcG9ueWRMeTJoZENtNlUxYmZnVlZiR0JZUGZmU3ZIYUhEenoxRll0OWRYU1NqVi02WGs2V1BUblpuTDFtVlNYWlVfeU1kbldpOURzbFN2aU5GQWtweW5SS1ZqckNxYndHbkJPc2pWSUJGSE9wOWxyanBuN2dneHEzbnpQRXVqa1B2VmZoVURoV3NNVVdBRzVCSnYyMDhhc1JMYk1rUlpHdjlSeTZv?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 1.09,
+   "text": "+1.09%",
+   "exact": true,
+   "source": "제민일보",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NdlNFbmxUU1R5N0xTS1QwWFpEN0ZJV3lsWmhjUHBJNUp4Ym5xY2IxMl8wRFB5OWdDMFF6NWRCaFFXUnlHdFVkdm9mWHEzQmJjYjdac29WTVA3QlRlak1OcmRVZUZndw?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Stitch Fix",
+   "sub": "SFIX",
+   "pct": 47.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Stitch Fix jumps 47% as revenue per client rises 5% and results top its plan",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQXZtRGxnenJDS3ZydXl6aTRrbFV6c1luallUczhRSng4UFpJbTJhWnplZ1RCWDFPTWxab25mUS14VjdXdGEwTWtXekdsVXItS1Zuc1d4WU5MaTdWcGxKZ1h4WENUVGlUWTA5b2JiQ1RRSGNHVFkwTXM4dGdyMnAtbzhDcFU2eTRuSk1IZTlNTUhxUkJOMDZsQVk1VQ?oc=5",
+     "source": "MLQ.ai",
+     "time": "2026-12-12T04:02:32+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Corcept",
+   "sub": "CORT",
+   "pct": 30.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Corcept stock surges 30% following FDA review extension for Relacorilant",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemg4WEVSRDVRZF9ycEU4dHVZamtobDhnWTFpWjFocjhfMzhMZEkzRVBVdHBSaWYtUFd3eDdyUy1ITVIxdVBjTG1BanA1Q0ZWYkItcXlqRDZ6cjVScUl4YlpBbm9BMHpPMExGRVJ2ZUNqcW5nb0ZsZ3hWMTBRMVN2UkxUNWNjSXhndkhrMmQtangzUnBZSVIwRW1xVC1ETmFHZmtaajlSY2lldzdZRDdWT0h5MGE4d3ZaQ0pObmhmM2ZBUnJYTDE0?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-12T07:30:48+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-12T20:45:30.267869+09:00"
+}
