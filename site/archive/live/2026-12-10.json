@@ -1,6 +1,6 @@
 {
  "label": "12월 10일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-11T20:58:34.901153+09:00",
+ "updatedAt": "2026-12-12T09:00:04.647869+09:00",
  "items": [
   {
    "title": "InvestingPro, 우양에이치씨 59% 급락 전 고평가 경고 By Investing.com",
@@ -15,6 +15,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "안랩, 투자경고종목 상태서 주가 급등 시 매매거래정지 예고",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1bGhVRVFvYi14VkNBc3VRY1kyY1ZhdVhHM0FsRGJNWGt1RWZSSnpGMG1YM2FFbUhTNTc2aFZSZTFsUEdoZXVkblg3ZWtiQzNxZ19xNHBkdWRxdkFFUTVkMTVkZTdsRTNoOVVfV1FWQ2tKdw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-10T20:09:42+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "주가로 읽는 K-뷰티 ODM주: 주가·수급 ‘제각각’...씨앤씨인터내셔널, 외국인 지분율 최저",
@@ -333,6 +347,20 @@
    "dir": "up"
   },
   {
+   "title": "[마감분석] 지니언스, 7.77% 상승하며 7만 2100원에 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40b3YzOXRESnhGcFMxbTBVbGNjeHlYQWJFU000REZNRHg1Zkk5anl1bEtUM0Nja0s4azY4SG9ZZExrM1hoblRKdGFnaw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-10T15:50:23+09:00",
+   "stocks": [
+    {
+     "name": "지니언스",
+     "code": "263860"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[마감분석] 안랩, 10.45% 급등하며 21만 3500원에 거래 마감",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1VcWhteEtnY25hSkNsS1JJZlVTanBuUjhaTk1nVDdaWVhDeE1IbzRPcGRueDcwRlU4UE96bTBWRklQdTJvSEJ1OFQ4NA?oc=5",
    "source": "재경일보",
@@ -344,6 +372,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 스톤브릿지벤처스, 18.35% 급등하며 5,320원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZMmZSckdoeGhkQ25lcjFrcjJRTnZOUzE5eUJITHh3OThFSlZiM1B6Z0Ezc2dYYUJjMGZtYXdoQ0d5X29KLW82VDNhRQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-10T15:49:10+09:00",
+   "stocks": [
+    {
+     "name": "스톤브릿지벤처스",
+     "code": "330730"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
@@ -404,6 +446,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] SK하이닉스, 3.17% 상승하며 126만 8,000원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CSWQ0anVKN1ZYek9BMmVfQlJQTEIxZUJlTl9Kd2twRFVwcWFIU2JVM2x3bVRzOFZLX0x1S01JZzBkWm5Hamk3YnVnNA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-10T15:45:35+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
@@ -753,6 +809,20 @@
     {
      "name": "LG이노텍",
      "code": "011070"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "티로보틱스, 포드에너지와 133억 규모 공급계약 체결...주가 4%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rV1NVTFJxZWxQb0dXelZLWERzX2VzbDBZOGg1LV9oVDh2SnYwNEJMUkVrZVR6R2FJbnE0TlpFdjhSckQ2d1owaVd0OVNFM1hwQmVlWjVPZHEwLWhNNThaM0Rram5rQVJXUV9tMC1NOEZCU1lJN2Zz0gF3QVVfeXFMT2tXU1VMUnFlbFBvR1d6VktYRHNfZXNsMFk4aDUtX2hUOHZKdjA0QkxSRWtlVHpHYUlucTROWkV2OFJyRDZ3WjBpV3Q5U0UzWHBCZWVaNU9kcTAtaE01OFozRGtqbmtBUldRX20wLU04RkJTWUk3ZnM?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-10T13:17:17+09:00",
+   "stocks": [
+    {
+     "name": "티로보틱스",
+     "code": "117730"
     }
    ],
    "thin": false,
@@ -1477,6 +1547,24 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[리포트 브리핑]한올바이오파마, '시간은 우리편' 목표가 77,000원 - 다올투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nRDFaWTRnX0FPSnJMRnlEM0tfUTZyZjhnWl9MYzg2SUJpWkY5ZzREYnlid2lrWXZhRzZsZTZEWFJYVWZ0U1g1M2pHRXBwdElXaXc0UXgxbGkwekNR?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-10T09:45:00+09:00",
+   "stocks": [
+    {
+     "name": "한올바이오파마",
+     "code": "009420"
+    },
+    {
+     "name": "다올투자증권",
+     "code": "030210"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[특징주] 삼성에스디에스 5%·LG씨엔에스 2%대 강세…보안 투자 확대 기대",
