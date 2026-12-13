@@ -1,0 +1,265 @@
+{
+ "label": "12월 11일(금) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": -5.36,
+   "text": "-5.36%",
+   "exact": true,
+   "source": "뉴스핌",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oMXlnN25RdjN6VGE5cHg5YmlseE00NEhjNnNvTFA2c1Q3Ql9QMkRFeHpuTHlubC03cVI5SS1Yd1hpNmFZSk1XaWcxdGZpUk1BWVJXRU5VbXMtd1cy?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": -3.53,
+   "text": "-3.53%",
+   "exact": true,
+   "source": "뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0WjJKQ3ZjQWh5ZEtCRDJ3YzAtRmh4VThvTk5WSzg2ektzRFJ6em05d2c5aTg2YVRiX2IwLU43b0JfZG1LUU5WdDdFVUp6dlZ5QmhZQWlhOE94YVQwYWxr?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "한국피아이엠",
+   "sub": "코스닥 · 448900",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 6,
+   "articles": [
+    {
+     "title": "[마감분석] 한국피아이엠 19%대 급등 8만4400원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1telFQMF9jLS04dml3dzFoNm1iUEE4SFpaUFZsczNadU5aNmlReThDQ0Q1d3E4ME95WDVHQ2QxNVdlRlhTYWNLUi1iQQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-11T15:50:30+09:00"
+    },
+    {
+     "title": "한국피아이엠 주가 23%대 급등…美 휴머노이드 부품 공급 기대감",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yY0NsQVVDLXpTZDNGWGlfcXBaRWMtNEFNWTczYXZkVU1Kb1d2VEFVQmxodFVEUGF4Vy01a25rVU1jdWYwYWF2Q0xDYkF0MmlPS09nakg0S1dKemx0SXFIMjRNTTRwZUJL?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-11T10:39:06+09:00"
+    },
+    {
+     "title": "한국피아이엠, 美 휴머노이드 부품 공급에 20%대 급등[핫종목]",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tTDJGT0RmTk1OcXR1ejRiNUZOZUVUUE9CNi1ja0ZjNFhhMjl1TEsyTWI2VG5Nc2l3TGJWS3VKVXA4WkZOUnJMdVJXNURRMWZlRkhTZlBkcTlHeHZLY0FZ?oc=5",
+     "source": "뉴스1",
+     "time": "2026-12-11T10:25:03+09:00"
+    },
+    {
+     "title": "[속보] 한국피아이엠 VI 잇따라 발동…주가 25% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZNTRUTThKWHlGTWswdEwyQ1lTaGd0ZERBWU11MUhGMWJhNU5VOWRKS3h1Z2ZsN1JGN3d5ZEF0b0J3dWdtd01fWEpkcXA3NEpmanJjMFdoYmU0bEJ3dHdjdE9qd0JZSjUx?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-11T10:05:05+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이스트에이드",
+   "sub": "코스닥 · 239340",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "이스트에이드, 이틀째 상한가…임시주총은 내년 1월 8일",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qSjFzZTR0VHlGRW93azR5Q3V2QjdyYlFlZmxVc0ROcnNuZG1HdjFOdmg0TmxSSUhwWlVTZlhiMDgtTzdkZ1l1cDBSWnMtUWQzTXR6QWh1MEV6RTBoWDV2a1BwODBFZmJpdFhUeU930gFyQVVfeXFMTkNieS00a3Q3c1p6TnBEc09VNWVHSUNjYkFySjFuX3V3RUl6d1lWX1dUZS1nY05hdDlVWWxBQlRITGRVVDRPcXBaZVF5Q0hIcXJlRDgzZm84U0Jua3hUSGlUQnBmbWRNMU9nV1lpdG5obkRn?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-11T15:54:53+09:00"
+    },
+    {
+     "title": "[상승주] 엔키화이트햇 206% 급등…이스트에이드·인텔리빅스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUGhJOHhrUllKcmVfaFNFaTV0LTV4WFhyQzhMVWFFZTVUYUtRSkhsWkRIT0dVZXE0OTZKU1UxYkd2LWRySWc5Si1SdDhqV3BTMGNqMGpDQUttZWw5YWNoT2tDY18wMXZNZmc?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-11T13:36:53+09:00"
+    },
+    {
+     "title": "이스트에이드 주가, 상한가... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11ZEtFb3dDNjcxS3NvT09NOE5najRzRzBaTm1pRllTS29EVGtzeGF0TWZ3X19jSUsyaWJSTHdLMjhSVmpsbXpkR0NLQ0x5SDVpQURzdVIzM0M4cXB3TjNWOTFVYWRmalN2?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-11T09:13:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "인텔리빅스",
+   "sub": "코스닥 · 420610",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[상승주] 엔키화이트햇 206% 급등…이스트에이드·인텔리빅스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUGhJOHhrUllKcmVfaFNFaTV0LTV4WFhyQzhMVWFFZTVUYUtRSkhsWkRIT0dVZXE0OTZKU1UxYkd2LWRySWc5Si1SdDhqV3BTMGNqMGpDQUttZWw5YWNoT2tDY18wMXZNZmc?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-11T13:36:53+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파인디앤씨",
+   "sub": "코스닥 · 049120",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "파인디앤씨 주가 상한가 배경과 50억 규모 유상증자 결정의 실질적 의미",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZThqYWlXUmFkaHRhWUtSSEZpdmZSZWZFcWJjZFFuUzEzNTRTc000VHBUS1A1aWMzYjM3bERDdlNVZXVUSFkydG5qUHFBMjEyRVFHNkJCdXdqMTJsTVc5OW1BcnF0cm5zblYwS1JyRzZabmU1TXQ0aDkwRDZ4aGpseTZfTDMwRWFZSXpDajRCWkg4Y2RqSk8wWUlYQ3JQems?oc=5",
+     "source": "블로그차트",
+     "time": "2026-12-12T21:22:25+09:00"
+    }
+   ]
+  },
+  {
+   "name": "대한항공",
+   "sub": "코스피 · 003490",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "대한항공 우선주 상한가 뒤 숨겨진 지분 경쟁과 투자 주의점",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0J1MGlsdUFQdk9qSEN6UXlNdjJaOGVOX1VtUGtFZ3cwbV90LTlpbzJMVHJ1NGhLUG9CZ0R1WG96aTJlT3ZRd2RENzJ3SFFBWHp5RkJvZENBVTVKWFZRd3ZxYXgzYnVIMjhuVFVQN0h1V2dpNUtKQnBYVjJZeUFha09WcElnTEUwTUVwQUkxeGh2OEo1MXNtMFpuRkR4Rm8?oc=5",
+     "source": "블로그차트",
+     "time": "2026-12-12T21:12:51+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엘디티",
+   "sub": "코스닥 · 096870",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "엘디티 주가 상한가 반등에도 시총 200억 회복이 관건인 이유",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaG9SdEV6X0syXzhJaGxMUzZuelVIOFYyUGZoTkxUalJHMS1CSGx6cW90TUZRa1UzSFdJZmNvVlRRalNselRuRmNiZEN5QXRTQXdTbnk2WGlEWlp2UTQ5d2xmM2hNem9Sd1JGU20tVGZLYUJydU9pbXBJZFpZckhZSkFxUDVhREE?oc=5",
+     "source": "블로그차트",
+     "time": "2026-12-12T05:29:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비츠로시스",
+   "sub": "코스닥 · 054220",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비츠로시스 주식 무상감자 전 상한가 반등과 거래정지 일정 주의사항",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDZ2RFNJRnJYcWtsVWktcVRFU2NNRl9RZ3VzODgxcHlNMHUxdHFmc0tVODBNTXFQVTQ4RnhkbTlSYVhCaEdQQml0SFRraGk3X0E3WHNOT0tVRkJsX3IwbnZvdkFfX3ZrdFNCTjZBVElqd0FZN1RKaThhTmo5d2dDWlhuM2tDdGw3djMza2xzNGFNQUlHZWhyRm5jWFNhamM?oc=5",
+     "source": "블로그차트",
+     "time": "2026-12-12T05:20:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "브릴스",
+   "sub": "코스닥 · 468670",
+   "pct": 28.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 브릴스 공시 없이 28%대 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xa1Fsbm9wZFMtNk14U3ZDUDB6LU1ERHdUbnRfSUdTdDYyRVJsZktzWTdtU2FOU0JQYWRvS19MdnNQQjlrbHp4eXp5MA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-11T15:49:52+09:00"
+    },
+    {
+     "title": "[특징주] 브릴스, 장중 15%대 급등하며 1만4900원선 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aZ0lJczRfRDlWY0FxaW9kclFUQ25nZDNwNHpjeVhSWkk1dDFtdE5udFAwTlp3Qk1aNUs0Z0JBb25wQWxxYXRvR0Zjcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-11T10:23:20+09:00"
+    }
+   ]
+  },
+  {
+   "name": "하이젠알앤엠",
+   "sub": "코스닥 · 160190",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[특징주]하이젠알앤엠, 로봇 구동부품주 부각에 19.76% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWEhaVFkwa1hXWXBhNjk0WGNFaVg2SGltV3JWeFBxZlI4RmlfVHFqTVFGQy1NaWJDYkRfYzEyakV2Mm04SEZMOFEtVU1xcncyUWZZNUxlU094a2hOVzhoTENrNTd2TTlLU3c?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-11T16:34:26+09:00"
+    },
+    {
+     "title": "[마감분석] 하이젠알앤엠, 뚜렷한 공시 없이 19.76% 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UZDlBZlJrT1o3V3ZzTnNXc0xwLWROYi1Jc2VKOUlUT2dyX0NKZ1JKZkF0SmJUbDBXcFVhSTlVNEtES1NqT0dKMkFUTQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-11T15:50:07+09:00"
+    },
+    {
+     "title": "레인보우로보틱스·두산로보틱스 등 로봇주 혼조…하이젠알앤엠 20%대 강세",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DLUFDNkJsY2ViSVBhbEIzY05JaEhfRE5TMWxmRHBFcHNwUXlmM1VaRlJfSjBSaDRKZC1PTF82MzNBaUIyVjBLS0pYVXQ2YzN2cllzX1JaTTVfUzU3QlJ0QTNSY3dneFho?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-12T08:41:54+09:00"
+    }
+   ]
+  },
+  {
+   "name": "삼성전자",
+   "sub": "코스피 · 005930",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "삼성전자 11% 내릴 때…나홀로 20% 급등한 '이곳'",
+     "link": "https://www.hankyung.com/article/202612114778i",
+     "source": "한국경제",
+     "time": "2026-12-11T16:11:59+09:00"
+    }
+   ]
+  },
+  {
+   "name": "화신정공",
+   "sub": "코스닥 · 126640",
+   "pct": 19.57,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "화신정공, 19.57% 급등하며 3,635원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Kc3lYTUdwZ0tac0tUTVBRRUZaVEIwUklmXzRNMWp3b3JWM2lhMFc0OXpXWllaQWZWNVlzd051Q3c5RG5RLWZjdEVTcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-11T15:50:14+09:00"
+    }
+   ]
+  },
+  {
+   "name": "서연이화",
+   "sub": "코스피 · 200880",
+   "pct": 15.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "“현대차 뛸 때 같이 날아오른다” 서연이화 15%대 폭등… 부품주 재평가 '부르릉'",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHRnNKMjdFVDVSMmtWZFZ0b0t1T3NLQ3B3M1FYbjgzRWdfMlFfRU91QmQ3QTFpdUhYc2NDNHZhaWpycTF6cVhKTGwwWk1iMGVZZkNBQjdzN01QazdsMFE1YXhOaC1IMzVIdnRNaVAtSGVCNUHSAXdBVV95cUxQOEdvN05qblB6S2toZzBQQjN3cW5TYU1LdTMtNEQ4WUNhUnlFRlV2b3JYcHljSk1pLVFtRnVqd2lwOE5rcHVPbHVNYWhHNUhDdXROZWYtRDVDb3JhZDZQWEZIbDdpTVRST3pnMDBGbURLQ0k1X3ZMOA?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-11T09:59:05+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-13T11:49:52.421738+09:00"
+}
