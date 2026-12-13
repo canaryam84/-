@@ -1,7 +1,21 @@
 {
  "label": "12월 12일(토) 국내 종목 뉴스",
- "updatedAt": "2026-12-13T18:57:27.047480+09:00",
+ "updatedAt": "2026-12-14T07:25:24.044181+09:00",
  "items": [
+  {
+   "title": "라온피플 주식 병합 후 실적 개선과 AI 의료 시장 진출의 향방",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjlHdGFqME5VTTdhWnJvOGU3dFBTQVJnb0lnejFGOXNDT2VHRXNjTThVYnlFb294MjFsazhZSGpaQ01fRDAyWWI2SHg2Y0xZUkhOZlhzNDNNWFFVNWw0RUZlS1lEVnlEUzJiMk1Bc1l2dWp2UGZtbWZCeXEwZ25ITHdsUU5vY0tPZHV1SzU5SFNSVEU?oc=5",
+   "source": "블로그차트",
+   "time": "2026-12-12T16:54:13+09:00",
+   "stocks": [
+    {
+     "name": "라온피플",
+     "code": "300120"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
   {
    "title": "[특징주] TS트릴리온 급등…우노머티리얼즈와 인수 계약",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvWDJiLXhPWlF5UVYyRFFwYUM2M2lHVE9JRm5UWTFQTE1VWk03RTFVcW5YVmhfaVQtc1VlZ2VuUC1vajEzc0ljU1NKMHZhc1dvcGtIRjVjTl8tSGNsNklPeGRhVndJdzA?oc=5",
@@ -15,6 +29,48 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "현대모비스 주가 9% 상승…피지컬AI 기대감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ZMnBJVGQ4QnlkcjNQX0E2V3V3YnoyMUl4X3lwYmVaU1VPNC13b3RiM0NzRHJwMzdaQWNJR01pbkRnMDFwNUFrSVM1Zw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-12T12:55:00+09:00",
+   "stocks": [
+    {
+     "name": "현대모비스",
+     "code": "012330"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "현대모비스 주가 3.4% 상승…전동화·로보틱스 부각",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43Tmd6UGlZZFVNY3JjalB2RFU5YlEtbTFzNUlSVXBmXzFackJBTF9NRnRoU3pRUl80MFBGb0FvVjYwUHZNcEtjR1Fxcw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-12T12:48:57+09:00",
+   "stocks": [
+    {
+     "name": "현대모비스",
+     "code": "012330"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "코오롱티슈진, 급등 뒤 13%대 하락…변동 컸던 한주",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zMU1GZU03TGdJQUdHWTAyVEpFbTVKa25LWm1KWFQ3RE1aZXktWmxXcnhicVp6Rm9RVmpQeHhJeV9BSkNXSVdrMFFmZ3VHQ0daekRzTVhGODFyY3BfbVB5bWRYUk14TnJL?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-12T12:07:00+09:00",
+   "stocks": [
+    {
+     "name": "코오롱티슈진",
+     "code": "950160"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "[특징주] 엔키화이트햇 상장일 급등…폭락장 속 최고가 마감",

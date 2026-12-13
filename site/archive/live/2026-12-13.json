@@ -1,0 +1,352 @@
+{
+ "label": "12월 13일(일) 국내 종목 뉴스",
+ "updatedAt": "2026-12-14T07:25:24.044181+09:00",
+ "items": [
+  {
+   "title": "삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJSGFGaEo1ZFQ3LXhlNnZfZk82TXdwbWZ2azYzcVB0TkRobVBMMVhWTDJtZFRXSjU4QVhDZ01ZaUNOakxfSnRPY3E0dElTZ2lJR3MwLTVJTGk1Zlp1N2ZkNEJDS1MtNGJW?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-13T17:38:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전기",
+     "code": "009150"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[공시] 한미반도체·제테마·NHN KCP 등 18개 종목, 14일 공매도 금지",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HTmZHbVdqOUVmNDNJTGJ3NERSOWZpcjFCa0tWQzZBUWVCeGJFSDk3ZGZtSkpzelpScGRwSTU2TkMzVEdDOVFkZ0w4akpkRHA0X3pXaEc5ejlZRnl3enRyTUoxN1pPT0pSdGc?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-13T17:16:27+09:00",
+   "stocks": [
+    {
+     "name": "한미반도체",
+     "code": "042700"
+    },
+    {
+     "name": "제테마",
+     "code": "216080"
+    },
+    {
+     "name": "NHN KCP",
+     "code": "060250"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "SK하이닉스 8% 급락했는데 20조 자사주 매입마저 끝나간다…15일 전후 수급 변화 주목",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUa0ZfRTJqb3NEZFRTcUdJcVB4SHpxU3laS0xlZE9CVDFjalZscTFKQmZlZE1TaUJNVzhpRWtXVXl2blpWZ09hUnpaUXFvQzVHNXgxM2dFZHBsWU1fZ1gxVkJtUFNWNGFvQmRHal9n?oc=5",
+   "source": "데일리25",
+   "time": "2026-12-13T16:53:27+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 시총 비중 44.6%… 7개월 만에 최저",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/CN7F3K7OU5EXHPBFNV2RDYYVRM/",
+   "source": "조선비즈",
+   "time": "2026-12-13T16:45:37+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "아날로그 디바이스(ADI) 주가는 116% 급등했음에도 불구하고 공정 가치에 근접한 것으로 보인다",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQTRBeU5HTFpvLWZPeW9nTVZqWGg3SWVMN3hHeGhJTVZiZzV3OXU4d252VldlRkFaT0F3ZUZMUmZJY1NjRENLTW5FNktLeWNHdWpmMkcyWjkxVTNtSUN4UlRRWDJ4REVSSU5lMlF3cE56OTVrTnpvTC1iNzNmS3ZnNDB0bEJrVXQxRzQ0YTZtblR1R3lGLW8xM2pGbHBBQdIBowFBVV95cUxQVnBnTTJQNmZwSVBQcGtqOG8xdVo3SGV0MkRQZndJeEpPM2NHZm1aUDRBRVlaNVZsSUFheVRFazRQY1puRTh3clhCc1ZEZW5Mc1dUbWlDNi1FX2ZKUlVEbmt6cGJyaW40Ym5YWlZkYk85dlVWRHZidGQ1X0Nud0tCR2FvR0pNTzFQZW1ZZHhpcDkyd3JOSXB1UVpDRVJ0djJNSV8w?oc=5",
+   "source": "Simply Wall St",
+   "time": "2026-12-13T16:11:16+09:00",
+   "stocks": [
+    {
+     "name": "디바이스",
+     "code": "187870"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "스카이라이프·드림텍, 4분기 실적 눈높이 '쑥'…인터플렉스·에프에스티는 30%대 하향",
+   "link": "https://www.hankyung.com/article/202612136540i",
+   "source": "한국경제",
+   "time": "2026-12-13T14:26:37+09:00",
+   "stocks": [
+    {
+     "name": "드림텍",
+     "code": "192650"
+    },
+    {
+     "name": "인터플렉스",
+     "code": "051370"
+    },
+    {
+     "name": "에프에스티",
+     "code": "036810"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 시총 비중 45% 붕괴...7개월 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SSjB1eUh1SE9qaHYycEV4WEQ4NlA2TXY4czdRdWdpUGRIRFBweFdFRzc3clA2MkkwR3Jod3BQQ0RMdXRlMWw2OXA4MDZIQmtRX01NMThZTmNDTGVNWUJwMGNUR0tmNFk?oc=5",
+   "source": "M이코노미뉴스",
+   "time": "2026-12-13T14:19:32+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p",
+   "link": "https://www.yna.co.kr/view/AKR20261213029200003",
+   "source": "연합뉴스",
+   "time": "2026-12-13T13:08:08+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "‘주가 누르기 방지법’ 즉효…롯데·세아제강지주·한화 급등[저PBR-지주]",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PYW91dmtiNmVTTFlOV252NTc1Y3VjWVVzVHNSSFduN044Z2dPYTA2YkNSNHFPNmM2MzdvUGZzME1EOXZ1LVVWdm0wUmlCRzdVODIxSE1NODF4clk?oc=5",
+   "source": "에너지경제신문",
+   "time": "2026-12-13T13:00:00+09:00",
+   "stocks": [
+    {
+     "name": "세아제강지주",
+     "code": "003030"
+    },
+    {
+     "name": "한화",
+     "code": "000880"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "현대그린푸드 \"베즐리 크리스마스 케이크 예약 매출 292% 증가\"",
+   "link": "https://www.yna.co.kr/view/AKR20261213020200030",
+   "source": "연합뉴스",
+   "time": "2026-12-13T11:26:22+09:00",
+   "stocks": [
+    {
+     "name": "현대그린푸드",
+     "code": "453340"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "애경산업 루나, 日 '큐텐재팬' 매출 28% 성장…컨실러 호조",
+   "link": "https://www.yna.co.kr/view/AKR20261213018500030",
+   "source": "연합뉴스",
+   "time": "2026-12-13T11:24:23+09:00",
+   "stocks": [
+    {
+     "name": "애경산업",
+     "code": "018250"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "탄핵정국서 주목받은 정치 테마주 '코나아이' [급등주 지금은]",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Fci00SEJNQTFkaUlHemlOX0NFYjhQdHFJM215U0ZqeldHbVJKcnJGV1JBRWdlUmxGZUlEQXdQcy1UUnd4Y1ZEUnplRXAtM1g5eFlnLXF2SXFoT2NWNWpoYjVVZVNDeUVibW52N3pYQmh3QmE0RktiMNIBeEFVX3lxTE9Fci00SEJNQTFkaUlHemlOX0NFYjhQdHFJM215U0ZqeldHbVJKcnJGV1JBRWdlUmxGZUlEQXdQcy1UUnd4Y1ZEUnplRXAtM1g5eFlnLXF2SXFoT2NWNWpoYjVVZVNDeUVibW52N3pYQmh3QmE0RktiMA?oc=5",
+   "source": "뉴시스",
+   "time": "2026-12-13T11:00:00+09:00",
+   "stocks": [
+    {
+     "name": "코나아이",
+     "code": "052400"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 시총 비중 44%대로 추락…7개월 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FNTJfUWpPbmo5c2dpUVdQVW5ucjRZMFBJLXpnOEM2QUhYM292NTNfUC1KWlVFeldmMmhZckEzYjUxVk9CVzBfTFM3R3BETndmeVA3cXRQdkFlV1R4cXgxQkZyWFFHSS1pV01LWkd6T0rSAXRBVV95cUxNUkhxZnRjT1l4VVFkRGZNRWtmc1BhTFFLOUJ5NDBLMi1XYllmS3NRTmNVWXJ2YUJhN0NJamJTc0RuVE44VVdaR2pwUVdKSDRERkVxYXB6MjMyTE5yNmlSWFI4aGFFUmZqS1FTTERiS2Jucnl4Sw?oc=5",
+   "source": "산경투데이",
+   "time": "2026-12-13T10:41:25+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "‘태양의 후예’ 산 아이치이 주가 폭락…상장폐지 위기",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Eb1hqNzh4d2VBOVVSQm9VWjdES0FnbEFmclJGOFN0TWxNR25tTnNVdDBvajNLVDhGalZVSWhJNjZVOVBFX3NGbHMwRQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-13T09:42:04+09:00",
+   "stocks": [
+    {
+     "name": "태양",
+     "code": "053620"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "현대건설, 불가리아 코즐로두이 대형원전 추가설계 계약 체결",
+   "link": "https://www.newsis.com/view/NISX20261213_0003906602",
+   "source": "뉴시스",
+   "time": "2026-12-13T09:34:04+09:00",
+   "stocks": [
+    {
+     "name": "현대건설",
+     "code": "000720"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "AI 수익성 논란에 삼성전자·SK하이닉스 시가총액 비중 7개월 만에 최저",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/13/GE4DCYLEMRRGKNZVMUYTCZDGGA/",
+   "source": "조선비즈",
+   "time": "2026-12-13T09:31:56+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "현대건설, 불가리아 코즐로두이 신규원전 추가 설계계약",
+   "link": "https://www.yna.co.kr/view/AKR20261213014300003",
+   "source": "연합뉴스",
+   "time": "2026-12-13T09:31:39+09:00",
+   "stocks": [
+    {
+     "name": "현대건설",
+     "code": "000720"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "제테마, 이유 모를 하한가…코오롱티슈진, 그룹 지원 약발 끝?[바이오 맥짚기]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNzVCUW9HTVh1MFJQcWh4Y1pQUGM3TGpfVXBHS0RjWmlGaHVIdE5XSEVVcWdkN0RRZ2RIVTFtbXpLX3NkNjF3dnhGeGtBQl9ka1VvTDJBaEdneWNxNC02VGlkNFpHb1AwQk9WeUpQbTd5SGxIYkZrM0hLMFZ6eHVZUw?oc=5",
+   "source": "이데일리",
+   "time": "2026-12-13T08:17:02+09:00",
+   "stocks": [
+    {
+     "name": "제테마",
+     "code": "216080"
+    },
+    {
+     "name": "코오롱티슈진",
+     "code": "950160"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "현대차·기아, 인도 진출 30년만에 첫 연간 판매 90만대 돌파",
+   "link": "https://www.yna.co.kr/view/AKR20261211175400003",
+   "source": "연합뉴스",
+   "time": "2026-12-13T07:01:00+09:00",
+   "stocks": [
+    {
+     "name": "기아",
+     "code": "000270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "SK디스커버리 주식 사들이는 美 달튼…공동대표는 SK 출신",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbWpLcG5NSjRfcGlUZ0pZV3N0WHU4Y0JaWWxXVFlyR0VsbEk1dUI3QzB5SGhIQ3NhMEFyWUlwSm5yN3VTbWFCOUgzN0h4NWQwUXBOa3poeW5aMlRkT2F6NUFVd3ZuQ0t0NEZvTm5xbmNOWWxnWWxjbFUwVFFMb0ptV1RTUU43eDl6bklDMXpWcWdFNlRlMXVNUnU3dkhOZkpnSm1ENHVnSnlEdFdyamItMWFUR0wxM3VGRGNYTHYyTEM5azV0akw2N2g4RTMwQUlDUm5keEVMdmRVakp1eHBtbTE0QnVtX0FIQ2JvNVR6MF9uOVlSbUkwSFQ3LUI4X2wyUFdWZElfTm1ySVdFMFE?oc=5",
+   "source": "데일리안",
+   "time": "2026-12-13T07:00:00+09:00",
+   "stocks": [
+    {
+     "name": "SK디스커버리",
+     "code": "006120"
+    },
+    {
+     "name": "SK",
+     "code": "034730"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1QjVweUsxMlRodTRod3FMVVFaMlJhRFlNS0h0anQ3UW0yWVAxUEZmU2Uwa29MbXlZa1BqaEl5UFBTVjU2MmxxUTZfMjU5VjVQZWN2akIzb3hsenBtMUtnb21UbVBENGszUWVELWZn?oc=5",
+   "source": "데일리25",
+   "time": "2026-12-13T00:47:23+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  }
+ ]
+}
