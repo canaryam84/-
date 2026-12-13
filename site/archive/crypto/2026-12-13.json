@@ -1,0 +1,45 @@
+{
+ "label": "12월 13일(일) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 3.11,
+   "text": "+3.11%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvblJmbnhJelM4VzJkY2J1dzg2QUZPVFd4cnFlc25Kb0pxbUZkU2oweW9wZGRLbXJaUUhpaTZMaFd2aDB4V1QzblFDQVl3cUdiWENMTUFIYjBoSTBoUmVrNHphaVIxdElF?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "에이프코인",
+   "sub": "가상자산",
+   "pct": 62.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 6,510만원…빗썸 에이프코인 62% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RVHhkMElOQVZqZXZFcC1HNGg3TURZaUJpbXJ3SXl2cFhBSk9IWEtZaWdPeTc3WFBnRUpsVzJGRFY3Z0lNd0VaSkprOFJ4WWlDZXhiVHFINUlIdTE0QldHMndZOXFZUdIBZkFVX3lxTE5RVHhkMElOQVZqZXZFcC1HNGg3TURZaUJpbXJ3SXl2cFhBSk9IWEtZaWdPeTc3WFBnRUpsVzJGRFY3Z0lNd0VaSkprOFJ4WWlDZXhiVHFINUlIdTE0QldHMndZOXFZUQ?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-13T07:30:33+09:00"
+    }
+   ]
+  },
+  {
+   "name": "쎄타퓨엘",
+   "sub": "TFUEL",
+   "pct": 27.09,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[업비트 TOP10] 쎄타퓨엘(TFUEL) 27.09% 급등 1위…10% 넘게 오른 종목 3개",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1BcS1vTl9FYVBadGlRdjNTbVZWQWhpRVhRZEdyTjlCR1JKUGNMcVNmOTlCRTJHVWJ2WHlrZUxDc1pHMklCOTktYWFR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-12T12:01:31+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-14T02:14:29.402980+09:00"
+}
