@@ -1,0 +1,63 @@
+{
+ "label": "12월 14일(월) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -1.33,
+   "text": "-1.33%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ELXhNNG9iLXFKSjJvR1Q4Q1NyV0Q1RjUxNnNOYnZtMXZPYVRRcm0tVklTX25MQ3N4bDhOSUJkM1lVY2cxRHBxcERFd2VudHV4X1NRYlhGYlJ6bkJTY0pUR0kzSi1OdVdv?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "콘플럭스",
+   "sub": "가상자산",
+   "pct": 280.0,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 6,446만원…업비트 콘플럭스 243% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE52ZmJScDc3dnItNVVKUnllejFsS3VoeHBFNXFJWVU0dnVSaDczeE1MX2hGU2pDcUtlTDBDcVBoRFJHNG5hX1JQN193MnpmMUhpOExBUE9Id29Ra1hReHRfMtIBZkFVX3lxTFB6TkRRdDBkMG01MTd2dmhIalRtX3pvMHVzaHljTnJHZFFZMnkzOC1WWllxeTA4Q0wzQXRIdWpIRU9XLTlid2hHalZlczg2TUlEWERaMUUxZHVZa3A3UzZWMmhBUE5iQQ?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-14T07:30:37+09:00"
+    },
+    {
+     "title": "비트코인 시세·리플 소폭 상승…콘플럭스 183%대 급등, 거래 쏠림",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tZ0duNVdIbVo3QkkxQkVOVV9zeDhySE5TdFJGQkZQcW0zeWItRmpXY1J6azBXVWg1M3I5Z1BrcmtLWmVPWm50M3N5NS0tdmdJVXJBQ2I3U1R4WGtxa0ktaVM1MDczMDhPbVBIcVZUVV96QQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-14T07:15:43+09:00"
+    },
+    {
+     "title": "콘플럭스(CFX) 212% 급등…업비트 거래대금은 리추얼(RITUAL) 1,661억원 1위",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBLYl96WW94VjFZTlk0al9CVDJ1OWN3blBhdFhxdExfOWdsMXZkNkVZaUpXLVJiQy1BMjN4bGRzUTgyOWpDY0dLc0FR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-13T20:01:59+09:00"
+    },
+    {
+     "title": "콘플럭스(CFX) 271% 급등…업비트 거래대금 1위는 리추얼(RITUAL)",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBwbEFZdG9KQVdaOGJSYkdKSGtNbTU0Mlc4V3RJN3hyR2FSa2ZhUjdiWUh3TWxnaVI2TTd1VDA0RHdiTUppY0dKTklR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-13T13:01:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "전일비",
+   "sub": "가상자산",
+   "pct": 271.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "콘플럭스, 업비트 전일비 271% 급등…OKX 24시간 보합",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uM3podDZSbDMyY25UaGNzak55ckJrNnV5ZDRUUWgxREJjMWpkdWQ2Rkd2R044Ry1IUWo1cTZzSldIRTBzelQ2M1VacHBBQVJVNXZxbnVzQUxXN2dWV0HSAV5BVV95cUxPbjN6aHQ2UmwzMmNuVGhjc2pOeXJCazZ1eWQ0VFFoMURCYzFqZHVkNkZHdkdOOEctSFFqNXE2c0pXSEUwc3pUNjNVWnBwQUFSVTV2cW51c0FMVzdnVldB?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-13T13:17:54+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-15T03:50:37.073266+09:00"
+}
