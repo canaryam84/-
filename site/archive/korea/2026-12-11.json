@@ -55,19 +55,41 @@
    ]
   },
   {
-   "name": "이스트에이드",
-   "sub": "코스닥 · 239340",
+   "name": "인텔리빅스",
+   "sub": "코스닥 · 420610",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
    "newsCount": 3,
    "articles": [
     {
-     "title": "이스트에이드, 이틀째 상한가…임시주총은 내년 1월 8일",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qSjFzZTR0VHlGRW93azR5Q3V2QjdyYlFlZmxVc0ROcnNuZG1HdjFOdmg0TmxSSUhwWlVTZlhiMDgtTzdkZ1l1cDBSWnMtUWQzTXR6QWh1MEV6RTBoWDV2a1BwODBFZmJpdFhUeU930gFyQVVfeXFMTkNieS00a3Q3c1p6TnBEc09VNWVHSUNjYkFySjFuX3V3RUl6d1lWX1dUZS1nY05hdDlVWWxBQlRITGRVVDRPcXBaZVF5Q0hIcXJlRDgzZm84U0Jua3hUSGlUQnBmbWRNMU9nV1lpdG5obkRn?oc=5",
-     "source": "잡포스트",
-     "time": "2026-12-11T15:54:53+09:00"
+     "title": "[마감분석] 인텔리빅스 상한가 기록하며 1만280원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RYlliRE1nZm5lODBNSjRWUjV6TnhmQUxEVEJMaVFSVXE5bE9FdXJQZnpFSlpieWxucE9uY1JiUHpibThGZGJlSWZsVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-11T15:49:18+09:00"
     },
+    {
+     "title": "[상승주] 엔키화이트햇 206% 급등…이스트에이드·인텔리빅스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUGhJOHhrUllKcmVfaFNFaTV0LTV4WFhyQzhMVWFFZTVUYUtRSkhsWkRIT0dVZXE0OTZKU1UxYkd2LWRySWc5Si1SdDhqV3BTMGNqMGpDQUttZWw5YWNoT2tDY18wMXZNZmc?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-11T13:36:53+09:00"
+    },
+    {
+     "title": "인텔리빅스 주가 한때 상한가 진입…美 금리 인상 여파 속 23%대 강세",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHMFlTbUlITTFhaVN2VGpGZFZaQTkxU2pXZUhVUlZzYXF4UUlHUFcxT1Fmd0ZPc3FmcFhSY3cxaDEwMXIzbTh2Vy1wdUdiUFpBZXNlaVVuY3dueFBFZi1KUTgxaW52TXk5?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-11T11:03:29+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이스트에이드",
+   "sub": "코스닥 · 239340",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
     {
      "title": "[상승주] 엔키화이트햇 206% 급등…이스트에이드·인텔리빅스 상한가",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUGhJOHhrUllKcmVfaFNFaTV0LTV4WFhyQzhMVWFFZTVUYUtRSkhsWkRIT0dVZXE0OTZKU1UxYkd2LWRySWc5Si1SdDhqV3BTMGNqMGpDQUttZWw5YWNoT2tDY18wMXZNZmc?oc=5",
@@ -79,54 +101,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11ZEtFb3dDNjcxS3NvT09NOE5najRzRzBaTm1pRllTS29EVGtzeGF0TWZ3X19jSUsyaWJSTHdLMjhSVmpsbXpkR0NLQ0x5SDVpQURzdVIzM0M4cXB3TjNWOTFVYWRmalN2?oc=5",
      "source": "금강일보",
      "time": "2026-12-11T09:13:48+09:00"
-    }
-   ]
-  },
-  {
-   "name": "인텔리빅스",
-   "sub": "코스닥 · 420610",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "[상승주] 엔키화이트햇 206% 급등…이스트에이드·인텔리빅스 상한가",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yUGhJOHhrUllKcmVfaFNFaTV0LTV4WFhyQzhMVWFFZTVUYUtRSkhsWkRIT0dVZXE0OTZKU1UxYkd2LWRySWc5Si1SdDhqV3BTMGNqMGpDQUttZWw5YWNoT2tDY18wMXZNZmc?oc=5",
-     "source": "뉴스티앤티",
-     "time": "2026-12-11T13:36:53+09:00"
-    }
-   ]
-  },
-  {
-   "name": "파인디앤씨",
-   "sub": "코스닥 · 049120",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "파인디앤씨 주가 상한가 배경과 50억 규모 유상증자 결정의 실질적 의미",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZThqYWlXUmFkaHRhWUtSSEZpdmZSZWZFcWJjZFFuUzEzNTRTc000VHBUS1A1aWMzYjM3bERDdlNVZXVUSFkydG5qUHFBMjEyRVFHNkJCdXdqMTJsTVc5OW1BcnF0cm5zblYwS1JyRzZabmU1TXQ0aDkwRDZ4aGpseTZfTDMwRWFZSXpDajRCWkg4Y2RqSk8wWUlYQ3JQems?oc=5",
-     "source": "블로그차트",
-     "time": "2026-12-12T21:22:25+09:00"
-    }
-   ]
-  },
-  {
-   "name": "대한항공",
-   "sub": "코스피 · 003490",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "대한항공 우선주 상한가 뒤 숨겨진 지분 경쟁과 투자 주의점",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0J1MGlsdUFQdk9qSEN6UXlNdjJaOGVOX1VtUGtFZ3cwbV90LTlpbzJMVHJ1NGhLUG9CZ0R1WG96aTJlT3ZRd2RENzJ3SFFBWHp5RkJvZENBVTVKWFZRd3ZxYXgzYnVIMjhuVFVQN0h1V2dpNUtKQnBYVjJZeUFha09WcElnTEUwTUVwQUkxeGh2OEo1MXNtMFpuRkR4Rm8?oc=5",
-     "source": "블로그차트",
-     "time": "2026-12-12T21:12:51+09:00"
     }
    ]
   },
@@ -190,14 +164,8 @@
    "pct": 20.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 3,
+   "newsCount": 2,
    "articles": [
-    {
-     "title": "[특징주]하이젠알앤엠, 로봇 구동부품주 부각에 19.76% 급등",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvWEhaVFkwa1hXWXBhNjk0WGNFaVg2SGltV3JWeFBxZlI4RmlfVHFqTVFGQy1NaWJDYkRfYzEyakV2Mm04SEZMOFEtVU1xcncyUWZZNUxlU094a2hOVzhoTENrNTd2TTlLU3c?oc=5",
-     "source": "https://www.moneystorm.kr/",
-     "time": "2026-12-11T16:34:26+09:00"
-    },
     {
      "title": "[마감분석] 하이젠알앤엠, 뚜렷한 공시 없이 19.76% 급등 마감",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9UZDlBZlJrT1o3V3ZzTnNXc0xwLWROYi1Jc2VKOUlUT2dyX0NKZ1JKZkF0SmJUbDBXcFVhSTlVNEtES1NqT0dKMkFUTQ?oc=5",
@@ -213,34 +181,46 @@
    ]
   },
   {
-   "name": "삼성전자",
-   "sub": "코스피 · 005930",
+   "name": "에스피지",
+   "sub": "코스닥 · 058610",
    "pct": 20.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 1,
+   "newsCount": 2,
    "articles": [
     {
-     "title": "삼성전자 11% 내릴 때…나홀로 20% 급등한 '이곳'",
-     "link": "https://www.hankyung.com/article/202612114778i",
-     "source": "한국경제",
-     "time": "2026-12-11T16:11:59+09:00"
+     "title": "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급망 재편 기대에 로봇株 질주",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FajFIcVNmOFpLUmZhYjRwN3llMEx1ZDhvcWZnUFV0SmNRSER4cnpacTdxa3A3WGo1WDhoMHllTEotUC1BUW5DeWtZX1FIV0FOS3fSAVNBVV95cUxNaWxGSmlRQ1hSd3pQY2dCcVBKUnV0SFk5TDAxT1dfWnhNU1NOSUstb2dtSklSQ0dKLUUtdno4dlgxNmxrMUR4ZnVzc2NZS1BaNFVJTQ?oc=5",
+     "source": "서울경제",
+     "time": "2026-12-13T18:16:14+09:00"
+    },
+    {
+     "title": "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급…-증권플러스",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54clM0Ni1jNDBCdTZfZ0pROTluMkR6TFY1QzF5QUlxY0l0TFRWTzhqekxFYjFWRGhab1hJT0ZUWUd5ZDI2NkJySFp1WmxSSFN6R2k0VHkyaw?oc=5",
+     "source": "증권플러스",
+     "time": "2026-12-13T01:16:00+09:00"
     }
    ]
   },
   {
-   "name": "화신정공",
-   "sub": "코스닥 · 126640",
-   "pct": 19.57,
+   "name": "에스비비테크",
+   "sub": "코스닥 · 389500",
+   "pct": 20.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 1,
+   "newsCount": 2,
    "articles": [
     {
-     "title": "화신정공, 19.57% 급등하며 3,635원 마감",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Kc3lYTUdwZ0tac0tUTVBRRUZaVEIwUklmXzRNMWp3b3JWM2lhMFc0OXpXWllaQWZWNVlzd051Q3c5RG5RLWZjdEVTcw?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-11T15:50:14+09:00"
+     "title": "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급망 재편 기대에 로봇株 질주",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1FajFIcVNmOFpLUmZhYjRwN3llMEx1ZDhvcWZnUFV0SmNRSER4cnpacTdxa3A3WGo1WDhoMHllTEotUC1BUW5DeWtZX1FIV0FOS3fSAVNBVV95cUxNaWxGSmlRQ1hSd3pQY2dCcVBKUnV0SFk5TDAxT1dfWnhNU1NOSUstb2dtSklSQ0dKLUUtdno4dlgxNmxrMUR4ZnVzc2NZS1BaNFVJTQ?oc=5",
+     "source": "서울경제",
+     "time": "2026-12-13T18:16:14+09:00"
+    },
+    {
+     "title": "에스피지·에스비비테크 한 주 새 20%대 급등…美 공급…-증권플러스",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54clM0Ni1jNDBCdTZfZ0pROTluMkR6TFY1QzF5QUlxY0l0TFRWTzhqekxFYjFWRGhab1hJT0ZUWUd5ZDI2NkJySFp1WmxSSFN6R2k0VHkyaw?oc=5",
+     "source": "증권플러스",
+     "time": "2026-12-13T01:16:00+09:00"
     }
    ]
   },
@@ -254,12 +234,12 @@
    "articles": [
     {
      "title": "“현대차 뛸 때 같이 날아오른다” 서연이화 15%대 폭등… 부품주 재평가 '부르릉'",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHRnNKMjdFVDVSMmtWZFZ0b0t1T3NLQ3B3M1FYbjgzRWdfMlFfRU91QmQ3QTFpdUhYc2NDNHZhaWpycTF6cVhKTGwwWk1iMGVZZkNBQjdzN01QazdsMFE1YXhOaC1IMzVIdnRNaVAtSGVCNUHSAXdBVV95cUxQOEdvN05qblB6S2toZzBQQjN3cW5TYU1LdTMtNEQ4WUNhUnlFRlV2b3JYcHljSk1pLVFtRnVqd2lwOE5rcHVPbHVNYWhHNUhDdXROZWYtRDVDb3JhZDZQWEZIbDdpTVRST3pnMDBGbURLQ0k1X3ZMOA?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA4R283TmpuUHpLa2hnMFBCM3dxblNhTUt1My00RDhZQ2FSeUVGVXZvclhweWNKTWktUW1GdWp3aXA4TmtwdU9sdU1haEc1SEN1dE5lZi1ENUNvcmFkNlBYRkhsN2lNVFJPemcwMEZtREtDSTVfdkw40gF3QVVfeXFMUDhHbzdOam5QektraGcwUEIzd3FuU2FNS3UzLTREOFlDYVJ5RUZVdm9yWHB5Y0pNaS1RbUZ1andpcDhOa3B1T2x1TWFoRzVIQ3V0TmVmLUQ1Q29yYWQ2UFhGSGw3aU1UUk96ZzAwRm1ES0NJNV92TDg?oc=5",
      "source": "핀포인트뉴스",
-     "time": "2026-12-11T09:59:05+09:00"
+     "time": "2026-12-11T10:01:53+09:00"
     }
    ]
   }
  ],
- "updatedAt": "2026-12-13T11:49:52.421738+09:00"
+ "updatedAt": "2026-12-14T11:27:06.068360+09:00"
 }
