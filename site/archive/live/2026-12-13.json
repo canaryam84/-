@@ -1,6 +1,6 @@
 {
  "label": "12월 13일(일) 국내 종목 뉴스",
- "updatedAt": "2026-12-14T19:04:05.316141+09:00",
+ "updatedAt": "2026-12-14T19:37:41.720424+09:00",
  "items": [
   {
    "title": "삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가",
@@ -361,6 +361,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "\"산일전기, AI 데이터센터 밸류체인 진입 긍정적…목표가↑\"-유안타",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mQXNBaDk1WTMweVlqdmsxQjN1d1V4WnFmQzZEczY1Y3JPazJKOE1FWVJWMVRKa1NqSWxDSkk3dWRvWGJTbFlTMTAzQkI3Z21VV2dFUXhWYU5YZDhuN1hvT2o0Y2MzNlpQ?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-13T06:04:04+09:00",
+   "stocks": [
+    {
+     "name": "산일전기",
+     "code": "062040"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "삼성전자·SK하이닉스 폭락 후 美 반도체 4.24% 급반등…14일 월요일 증시는",
