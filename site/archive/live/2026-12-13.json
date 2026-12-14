@@ -1,6 +1,6 @@
 {
  "label": "12월 13일(일) 국내 종목 뉴스",
- "updatedAt": "2026-12-14T07:25:24.044181+09:00",
+ "updatedAt": "2026-12-14T19:04:05.316141+09:00",
  "items": [
   {
    "title": "삼성전기, 코스피 급락 속 8.21% 하락…3분기 영업이익은 165.5% 증가",
@@ -71,6 +71,20 @@
    "dir": "none"
   },
   {
+   "title": "엔키화이트햇, 코스닥 상장 이후 상한가…공모가 대비 341% 상승",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMVA0Vk0wWFlHQVBtQndnY0kwd0lDN2xpT3dEaFRLZy1JQkg0MUpPb2k3UVp0TGZrMVZZNGRnempBeDk5S2RzRURLaGYzRnA4WVBqRzlxWjNPdVgwa0g1dFNkU1RySjA3QVFWTHBMTGMzYi03N1d2Ul9TZ0NlU0dpaXAyZXp5YXdJMHhBVQ?oc=5",
+   "source": "Traders Union",
+   "time": "2026-12-13T16:27:57+09:00",
+   "stocks": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "아날로그 디바이스(ADI) 주가는 116% 급등했음에도 불구하고 공정 가치에 근접한 것으로 보인다",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQTRBeU5HTFpvLWZPeW9nTVZqWGg3SWVMN3hHeGhJTVZiZzV3OXU4d252VldlRkFaT0F3ZUZMUmZJY1NjRENLTW5FNktLeWNHdWpmMkcyWjkxVTNtSUN4UlRRWDJ4REVSSU5lMlF3cE56OTVrTnpvTC1iNzNmS3ZnNDB0bEJrVXQxRzQ0YTZtblR1R3lGLW8xM2pGbHBBQdIBowFBVV95cUxQVnBnTTJQNmZwSVBQcGtqOG8xdVo3SGV0MkRQZndJeEpPM2NHZm1aUDRBRVlaNVZsSUFheVRFazRQY1puRTh3clhCc1ZEZW5Mc1dUbWlDNi1FX2ZKUlVEbmt6cGJyaW40Ym5YWlZkYk85dlVWRHZidGQ1X0Nud0tCR2FvR0pNTzFQZW1ZZHhpcDkyd3JOSXB1UVpDRVJ0djJNSV8w?oc=5",
    "source": "Simply Wall St",
@@ -123,6 +137,24 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "삼성전자 인수 소식에 삼성공조 급등…증시 흔드는 ‘이름 착각 투자’",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pRjh5ZFRONjBFRDZrVkZrckt2OGF2U3A4S2tRTzNBcTlnblJvNU5YMFVxbFI5aEstQW5PUy1OLVE5UHE5ckc2UUtNa0pIdktUX0RBaUQwSmZHd3l5bFpVX1RGZWI4NWpvUlNWVUNqZw?oc=5",
+   "source": "전남일보|진일보",
+   "time": "2026-12-13T13:56:37+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "삼성공조",
+     "code": "006660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "삼성전자 HBM 맹추격…SK하이닉스와 점유율 격차 1년새 33→9%p",
