@@ -1,0 +1,77 @@
+{
+ "label": "12월 15일(화) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -3.97,
+   "text": "-3.97%",
+   "exact": true,
+   "source": "코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1WelFvX2J1M2wtOWVuYTlfN29PaFRsQVRjV3JBRVIxc09WZ21ZNXBWdnpUbkVlMnQ2eEEycW9QdXhWNVZ4WXo4eHRR?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "오원익스체인지",
+   "sub": "O",
+   "pct": 83.4,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "오원익스체인지(O) 83.40% 급등…업비트 원화마켓 84%는 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zNFdOZkt3dl9uUUplSGVrUVdCS0JFWlNDQmhaR1gwSnhQMjRtbGlLZVcwNUt0OEJFNFprUWtycHhsMVB5WF9wQzJ3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-15T08:02:14+09:00"
+    },
+    {
+     "title": "[아침 시황] 비트코인 6,242만원…업비트 오원익스체인지 83% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0dEpmdFJoaW1jVGYtS3B1UkxCUGVjYmF3Tjh6dFhFTXlnc2wtZUlFeDR3SVM0d1FNN21PYTNBaXYxTGNBVkUtS3NZNXczZFEtNGNRY2RNc3Q3R2RhUU04ONIBZkFVX3lxTE9mUmVnMjlCZ0JjM3lCTVNseEt2N2pDWmRNYUJnVHFvM2piYU5aMVRJNEtBS0VFdFZaTHBCT0pJR1hpNzh4ZW1ScVR5M3c4bFBUMXlwcUlLcXJzOW1XSEwxMFAtdngxQQ?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-15T07:30:38+09:00"
+    }
+   ]
+  },
+  {
+   "name": "타이코",
+   "sub": "가상자산",
+   "pct": 74.26,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[코인브리핑] 비트코인, 6300만원대 약세…타이코 60%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jMWZhQ0Q1RzQ2dmJQUW1NWjRzc3pTUm1zWFZBLS1SRV9IU1NwYnZjRC1pWEhnckUtb0JyNHNXbkF5R012NWxWelNaLUc0d3czMzAwNVZZbjB3bS1SMUE?oc=5",
+     "source": "아시아타임즈",
+     "time": "2026-12-14T17:28:00+09:00"
+    },
+    {
+     "title": "타이코(TAIKO) 73.91% 급등…업비트 대형 코인 약보합 속 거래대금 쏠림",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMT1lGUDBUeGFrY3hNbmVCbUI5aGlac09lNmlSTW5UV3dTSVNpczMzLV9ZV29QU3NQaGswdHpXT3hYem1JejJPalJR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-14T13:01:39+09:00"
+    },
+    {
+     "title": "[업비트 TOP10] 타이코(TAIKO) 74.26% 급등 1위…상위 10개 중 2개 유의종목",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXNjZyVVlRaW1fMEZGTDlZcUtwOGxGRS1BNmFJeVFEc1RnVUQzcHJwcC1uLWxSNk81M2JHMEJOZW5mNl9wVU4zckJn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-14T12:01:31+09:00"
+    }
+   ]
+  },
+  {
+   "name": "사피엔",
+   "sub": "가상자산",
+   "pct": 36.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[인기 검색 코인 톱15] 대형주 주춤…타이코 65%·사피엔 36% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaSW1TUEJmQ2dBdXhoeE54Mk9GaURQQVNWU1BicUtOUVZwZVVmcUc2S2M0R1JMM25mTnc1QnJfZGRwb0V0LS1LUzlUdmNxU3NrX2ZhVQ?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-14T17:52:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-16T07:50:24.580773+09:00"
+}
