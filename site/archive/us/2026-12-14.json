@@ -1,0 +1,53 @@
+{
+ "label": "미국 12월 14일(월) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -1.18,
+   "text": "-1.18%",
+   "exact": true,
+   "source": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tNWdwdzFnU1ZVcWtBbEZITXU3RHRtUDl1czJvNDlDb0lxdE9VdHUtQURaSHkxeExVZXZzczRPU2tPa0xITTFTMnJ2a3NVYkVvX2JHZUo4ZnRxY293VFVjejN6NTFMSlluckRuejJzYw?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -1.18,
+   "text": "-1.18%",
+   "exact": true,
+   "source": "굿모닝경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhNXV1eHNfYThWQ2YzLTJkUXAwQ1dVU3NYcmJTNDBHOFlfeE9lWW5yalNsU1RlemlWTzM4Nk16enZPM0ppZTQxZDdoeTFiZ1pJdWRFSXM4TG9jOFZiR1ozUWc5OE1pSGlEbGYzUQ?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Atlassian",
+   "sub": "TEAM",
+   "pct": 35.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Atlassian shares surge 35% on Q4 earnings beat",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOE9NdS15NW11UGlMQ0Njalg0UjlWRWtmUVN4RGdONktLeEFlTnI4NzAzd1FVY0I1aEJTcWh3Rm1uM1VabHRIT2oyR19QanJ4bWpyNmUwWTdMc2FhbFQ5c2FhWTlndXQ4U2tud3VnaW1kRlJDdUhhMzFXZEVaSjd4WExoYnVfNXk4OU5aNUFrZzVzRWRoNDFNUF84LXRZT0FGdW11R3NoMXg?oc=5",
+     "source": "scanx.trade",
+     "time": "2026-12-15T13:04:51+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Oruka Therapeutics",
+   "sub": "ORKA",
+   "pct": 23.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Oruka Therapeutics soars 23% on positive one-year psoriasis data (ORKA)",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY3hWaXFSbktjaUZiSkJ4bnNIcEd6eFZ5SFhEdjk0SHYwZjQxeHc4anRsLVNTb2tGb2lwcS1nZXNJa1RaM2VZNG5zYkFyOUhFZGl0R2gtS1J2OWhiLUxIanNZVVltY2pMWGRnTHo2YVNzMG9vbF9EcUpURHRfVTZLNHRsZkNIWktwb2cxLXVDR2x6cnpfazU5WVJZLWVrcDRUUE1N?oc=5",
+     "source": "Seeking Alpha",
+     "time": "2026-12-15T00:35:44+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-16T00:57:31.623187+09:00"
+}
