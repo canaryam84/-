@@ -1,0 +1,87 @@
+{
+ "label": "12월 16일(수) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -2.14,
+   "text": "-2.14%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yZUNJVVNEQzc3TFJqQ2kwcFdpSTQyU0VlWURSX1RjbVFlWlpqdEVUVFdqTkduSGtlaDZXRHZydmtlRG9qVUFJbnlsTVBRbk1oNUtrWDhaVmlpRWVyQTYyWGJIZ1VYWFVK?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "베드록",
+   "sub": "가상자산",
+   "pct": 47.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[코인브리핑] 비트코인, 6000만원선도 '위태'…베드록 47% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BUjdDSy1jRnE5cUZ3Ylpsamk5Y2s2aTU4bTlXYnREcWRkdUNVclZVa0RVU3E0RFEtdlRYcEdoYmxHWW9jdHNOSDdSdVF2WGVyemljVTRPalV4RTdBQnc?oc=5",
+     "source": "아시아타임즈",
+     "time": "2026-12-15T17:26:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아크",
+   "sub": "ARK",
+   "pct": 47.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "센트리퓨지(CFG) 25% 급등·아크(ARK) 47% 폭등…트론(TRX)·수이(SUI) 알트코인 순환매",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PUXltcDlpOGt5SDVwamt4TG53YmhvRU1EcU9nVWFBWjI5WENGLUhJbTFNQkxzaGhaSGozbDhIVEFfdWNmZW9XRFlmSGhsZTRDaXcwZTdEWlVxS3pCT0ZCMVRnNWhPZjg?oc=5",
+     "source": "제민일보",
+     "time": "2026-12-16T06:48:55+09:00"
+    }
+   ]
+  },
+  {
+   "name": "복귀",
+   "sub": "가상자산",
+   "pct": 31.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[서학개미 레이더] 엔비디아 주가 119달러…황 복귀 31% 급등 ‘증발’",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Sb1JMTkZoOWl3bktuQVZHZk9WZF9BZlBWRkd2QkFKem12anh2cE0wX21OZ25LcEhrRFROaHlKQ0d3ZTR5WUQ1aEpB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-16T11:03:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "최고",
+   "sub": "가상자산",
+   "pct": 29.4,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[상장 1시간] 밈코인(MEME) 빗썸서 최고 29.4%↑…현재 18.1% 높아",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1HSDRra0Zqc3FnWE1VaHhTOHA5eGlHY1pzZS1tdnF0Ujl4N0hMRnQ0dU4wcFpLa3c5OGhTTDhQN19XTkxEVVFobkd3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-15T15:43:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "센트리퓨지",
+   "sub": "CFG",
+   "pct": 25.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "센트리퓨지(CFG) 25% 급등·아크(ARK) 47% 폭등…트론(TRX)·수이(SUI) 알트코인 순환매",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PUXltcDlpOGt5SDVwamt4TG53YmhvRU1EcU9nVWFBWjI5WENGLUhJbTFNQkxzaGhaSGozbDhIVEFfdWNmZW9XRFlmSGhsZTRDaXcwZTdEWlVxS3pCT0ZCMVRnNWhPZjg?oc=5",
+     "source": "제민일보",
+     "time": "2026-12-16T06:48:55+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-16T23:05:47.392841+09:00"
+}
