@@ -1,0 +1,445 @@
+{
+ "label": "12월 16일(수) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": 0.59,
+   "text": "+0.59%",
+   "exact": true,
+   "source": "한양경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdDVaQ0RxOWwxMkZoUmJjYWZvOFVyZkhQdS1ZdWJRbE1mbk1mSklxMmt0WnlIYkRZeEJzeW0xQ3JXSTloZnBuZFRVd0RPX2VZU0Y4OHhWbmVUd0tCZmEzR3pLQ1Q0eEM3MU5FRFNHdmwzZw?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": -1.08,
+   "text": "-1.08%",
+   "exact": true,
+   "source": "한양경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BdDVaQ0RxOWwxMkZoUmJjYWZvOFVyZkhQdS1ZdWJRbE1mbk1mSklxMmt0WnlIYkRZeEJzeW0xQ3JXSTloZnBuZFRVd0RPX2VZU0Y4OHhWbmVUd0tCZmEzR3pLQ1Q0eEM3MU5FRFNHdmwzZw?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "유수홀딩스",
+   "sub": "코스피 · 000700",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[마감분석] 유수홀딩스, 20.68% 급등하며 1만 2840원에 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fRlBkNjV0NU1teGFWblplRDlJQmVYOFQxY0tRRFVPY01oYk5ZUE1sLW9sUEI5NUdYMHduRDhSNF9fdFFxLXFjYkxDZw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T15:48:03+09:00"
+    },
+    {
+     "title": "[특징주] 유수홀딩스, 장중 20%대 급등세 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4weHVEV1h0VFdNTTZndmZZaHQyeFJlRThiQ2lrTGhtVW1Pek9QUFNka28td3RuZ3FtVlB6UlViZmxxNHlaLWhISmRlRQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T10:22:21+09:00"
+    },
+    {
+     "title": "[특징주] 유수홀딩스, 사흘째 급등세… 장 초반 20%대 강세",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/TBVZXH7XMVHWXGVDYUBIHHK7AE/",
+     "source": "조선비즈",
+     "time": "2026-12-16T09:44:11+09:00"
+    },
+    {
+     "title": "[특징주] 유수홀딩스, 공개매수·상장폐지 추진에 20%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92OHZoRTgzV1d2N0N4S095MlhmVUR0MU1JSXlmaWRFdkdtblhaSEROUWlTRmpnMFhMMkVOTTV6OVpQTE14MUFMVTRacTFxOHdfVDhhb2RFQ1lFQQ?oc=5",
+     "source": "브릿지경제",
+     "time": "2026-12-16T09:24:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "스마트레이더시스템",
+   "sub": "코스닥 · 424960",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsSGtRc1J2ZGoxaTJUN3VaWHRHSVJvaVFFcTU0WnBHQ0cybGNvOTVBRXRTVnpZc0VrNWwxRUl5U1JwamppVFh2aUpuRnFUcGZLeGtmZEdBbU5sRVVhZXdPQzItdm0?oc=5",
+     "source": "https://www.ppss.kr/",
+     "time": "2026-12-16T17:25:41+09:00"
+    },
+    {
+     "title": "퓨런티어·스마트레이더시스템 주가 상한가…테슬라 자율주행 호재, 수혜는 다르다",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tUkt1czZ3Z0szVnZLdFMwN0FBMUVhY0hySG9DMHp3OFNyeW45aWNZUXc2Q2NSbHRWUzFvQUZZYWpmU1VZNXc2RnBrWmtYTkRSUXc0cVUyLXFMb1JGT05OY0gwSWZuVkNvY1NOR0JjdS1RUQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T10:59:40+09:00"
+    },
+    {
+     "title": "[상승주] 스마트레이더시스템·코츠테크놀로지 상한가…자율주행주 강세",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLZzAtS2w2Y29UTG5hakFpeFNBblB3UWRScDhnbm44MmdiZjVLZVN5cUhkc0FENEFKUnQwMGJjZzFOc1pUNGZpUHpvQ1M5dmNLNFh5SlBNR2dzRWZNdUhwT1I2S25oZGRISFE?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-16T10:40:54+09:00"
+    },
+    {
+     "title": "스마트레이더시스템 주가, 상한가... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aRlNoVUpidGFOOUh4dHk1cDJtdVVSaF9vd0tJOE96TE5iR09Ib1VXU0l1NUhKYWxtbE5wTTBWYkVtNlR1TUlRQ3gzajJUa3RHMFhPbkYzVE9Xc0phbmU4dDZBSzJkSTZZbUE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-16T09:09:28+09:00"
+    }
+   ]
+  },
+  {
+   "name": "영광와이케이엠씨",
+   "sub": "코스닥 · 345290",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "영광와이케이엠씨 주가 상한가 도달…애프터마켓 흐름은?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKRXpmUDhVbU5oaDJ1bHFtT0k3LUVwR0tLSmY5NTNYUXMyS0ZJS0x1OHZEV2VtUzBDU21fbGdEMzdhMHpJMmdmRzJiMG1tS2VzQ1pjS3lQZ3JxQ2cydDM1OGJJbnJaLTlN?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-16T17:06:52+09:00"
+    },
+    {
+     "title": "[특징주] 영광와이케이엠씨, 66억 규모 반도체 설비투자 소식에 '상한가’",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbTRPenZOZjh0S2RiR1VoZEhIaWxJV3lpZFk1aWE2alNrRV9mdjNXZnQ1S2RwTVI0bEJGdHk2cDZ2SGxqdWN4R2hhd0tkaGlpU2V6SmRMRlJKR2tTa3gwYzBvaGQ4R1ZTeWc?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-16T16:28:33+09:00"
+    },
+    {
+     "title": "[마감분석] 영광와이케이엠씨 상한가 직행 9510원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mUVVGMVcyTC15S2VBTFZKX1BHa25ENm1TWmd2bGFVSXZKUEtGeUFFVW1VTFlhVVZralROSGJ4TkdqdkZyQnlWUzdEWQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T15:47:29+09:00"
+    },
+    {
+     "title": "영광와이케이엠씨 주가 장중 29% 급등…보호예수 181만주 해제에도 강세",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52TFJSMFRkbHk1NHRpQ0VLQ2dVSk9BbjQ2XzdKOWsxQnBuNkxKOXJQRmYzZnp0MTlIb1lUU0huczQxRGJRYWJqNzNLOWdGeFowbkoyNUhzX1VHa2F1TndhUEhjd1E3UklRTERyTURHY2M1QQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T14:33:41+09:00"
+    }
+   ]
+  },
+  {
+   "name": "깨끗한나라",
+   "sub": "코스피 · 004540",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[급등락주 짚어보기] 테슬라 EU 승인 기대에 자율주행주 '불기둥'…깨끗한나라우 이틀째 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NWVdEVTVNTGdHNkJPQmZ3bk1OVlphNmZCYWRoRlNaMkwzYk4xSVVKaERUbTJuTS1ocUJOR1Zzb0dfb0NycEtTMG1pc2JON1NLV1JfOQ?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-16T16:58:00+09:00"
+    },
+    {
+     "title": "깨끗한나라우, 투자경고 지정 예고에도 이틀 연속 상한가",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGswWWw2S01JQi1ybkRoeGxMcGNjTkI3VUpONjZodm9GR19ybDRqN3dBU2tIZEdBODIzazdTbDF5MFZSYVU0VGdIMUhMeDR4dWhSYUpFVTl5ZWxRcFM3dS1kVFM4blVnUnB4REViaTlKNkIyeEt3VUFGRTVpRkl1UXBWRHlOTEtRelRpREhvbFJmVTdPM3c?oc=5",
+     "source": "데일리바이트",
+     "time": "2026-12-16T10:45:04+09:00"
+    },
+    {
+     "title": "[특징주] 깨끗한나라우, 투자경고 지정 예고에도 이틀 연속 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YQVpCVnJKbUl5MUU2WGxON25Ha2lkQUFEeENCWUFzRDAyZ3NvMk9WWUdULUs2d01WWTl0WTRQY2VwbzUzQTQ1eVV0NnZXVThEemhtZ3N4NlZjdkxi?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-16T10:45:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코츠테크놀로지",
+   "sub": "코스닥 · 448710",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "코츠테크놀로지, CMMC 자체평가 등록 뒤 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WZWloVmJWaHd5YnE2NlM0MDFFRzJfUkZRMGt2emhlNVdJaUVmUlVGRWp6THNkdkJxQzVEVm9Id01TT1VHMW1QcG40Z2NUM2dlNHhEX0hkTUFjeEd5aERfZ200NnJCQQ?oc=5",
+     "source": "비건뉴스",
+     "time": "2026-12-17T01:38:01+09:00"
+    },
+    {
+     "title": "코츠테크놀로지 주가 상한가 이유는? 美 국방부 CMMC 1단계 요건 충족",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wV0tRbVRtNFFrcUhNTWFNeC1KYlhjWWF5dWNSYVVPNTVFTFpiem5zZ0NFSlFpY2djQVpCdzNmR2VOMEdIZTRKWjdQX2ZKRGhJTXRoeERuR084Y0dKLWR5YjdhdmQ4QVJmX3prQjVEWFZ1QQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T17:35:38+09:00"
+    },
+    {
+     "title": "[상승주] 스마트레이더시스템·코츠테크놀로지 상한가…자율주행주 강세",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLZzAtS2w2Y29UTG5hakFpeFNBblB3UWRScDhnbm44MmdiZjVLZVN5cUhkc0FENEFKUnQwMGJjZzFOc1pUNGZpUHpvQ1M5dmNLNFh5SlBNR2dzRWZNdUhwT1I2S25oZGRISFE?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-16T10:40:54+09:00"
+    }
+   ]
+  },
+  {
+   "name": "퓨런티어",
+   "sub": "코스닥 · 370090",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "퓨런티어·스마트레이더시스템 주가 상한가…테슬라 자율주행 호재, 수혜는 다르다",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tUkt1czZ3Z0szVnZLdFMwN0FBMUVhY0hySG9DMHp3OFNyeW45aWNZUXc2Q2NSbHRWUzFvQUZZYWpmU1VZNXc2RnBrWmtYTkRSUXc0cVUyLXFMb1JGT05OY0gwSWZuVkNvY1NOR0JjdS1RUQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T10:59:40+09:00"
+    },
+    {
+     "title": "[특징주] 퓨런티어, 자율주행 테마 매수세 유입에 상한가...전장용 카메라 자동화장비 부각",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54YWRKTkFtZmF5TWxCNWRQM1d6RjZlNDl6ZUhiaVdzWFpWVzMyaDhTdENDM0NmNzRiT3N3ak9vNTg3TUdtM2lRMGJ2bC1VZ2FmWkdnalBSYUdyVkZYb2ZSYnEwYlNNRWJDcVBJUA?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-16T10:28:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "위메이드맥스",
+   "sub": "코스닥 · 101730",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "위메이드맥스, 중국 자본 인수 가시화에 장중 상한가 기록",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hS09SRlEzN2VUdDEzenl1N2pwem1rSnJZNkp5M3lpRUlyTnZWSGZIMlZMdWNrNEF5Rkp1VU9jUmF0ZEVIOU85NW5yVkJHUm02NG5YM0o1LXBWTXU3X3ZmUlJpSTRLSF9zUFpRTWF6aUJIUQ?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-16T09:53:33+09:00"
+    },
+    {
+     "title": "中 자본 품에 안기는 위메이드, 주가도 상승...위메이드맥스 15%대 급등 [주가동향]",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ycEcydDZKSG9ScmhjTDZLSE92QWlwSnpIS0pEdWpuQXkyZGhPdFdsd0dkYWptd1g1N0lNTXN0SExtRjk0NjVqRXRESS1wNkFRWlRHNllkR3JSMVJ2UTUw?oc=5",
+     "source": "조세일보",
+     "time": "2026-12-16T09:10:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "루멘스바이오스",
+   "sub": "코스닥 · 038060",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "루멘스바이오스 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSDI3Vm9LNi1tWlVGLWwxX1A0NHgtQV9hNGp4SjZNN3hwR0Rta3ZwZU1hQ25yZ2Q1WGk2SlJaOHhZMWdwajJEcHowaDlQTVpwRGQ0dFVpc1llZXVtUVJvdHhlVmZQSDZZNUE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-16T09:16:18+09:00"
+    }
+   ]
+  },
+  {
+   "name": "KBI동양철관",
+   "sub": "코스피 · 008970",
+   "pct": 27.22,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[마감분석] KBI동양철관 27.22% 급등 1430원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IMzlDZkxrUm1abEotVXl3TWZLSjgxOXhaNGxiTVVhOWVCV2R0czBVWW1kM0w5dlkzSGpWWHdQdTlPWjBWcVNEWmxuVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T15:47:44+09:00"
+    },
+    {
+     "title": "KBI동양철관 주가 장중 23% 급등 이유…트럼프 알래스카 LNG 재언급, 실제 수혜는?",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WdTAtWkV3cHNhaEZhU282YU05NXdrQy1CZ1ZscldjUE5scnd4X1dXeDFPNF9nNTRRQm1XR1UxMURKUnZueXVaMUQ0NHBxemw2LUFhUUptQk1KUkNfbjM4RC1ENk5ndHEySHNlSEZBNnNkZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T13:44:26+09:00"
+    },
+    {
+     "title": "강관업체 관련주 대체로 강세…KBI동양철관 17% 급등, 이렘·하이스틸도 상승",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fa3Q0RTNNb3k0Zklkd3d5aWZuSlJBeVVUT2VpbXBMOEpqeVdwV0ZaejBmb1AtQTVxMHhYTjNiMDFBbEZnMlpUc01Hd2FQcl9Bb1hQOXFrcXFWTE5jSG16ZXNBbzVxX2JV?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-16T10:37:40+09:00"
+    }
+   ]
+  },
+  {
+   "name": "텔레칩스",
+   "sub": "코스닥 · 054450",
+   "pct": 25.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "텔레칩스, 테슬라 자율주행 승인 소식에 장중 25% 급등",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZmdQUmV4OGZiM2JQOWVvT19OS1dpbGFobktucHBxTVZwdUx0TG4xNVV6N3A0SDF1bG5mTXF4T1p3RW5YeXdtQW1OeFFuRkI1ZlpBSTV0T2huaVZENE1Nb2Z2U2NaTFZRUjc2UmJZQkd0Mkk?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-16T13:32:55+09:00"
+    },
+    {
+     "title": "텔레칩스 주가 장중 25% 급등·거래량 167배…자율주행 기대 속 실적은?",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vRm51VlZmd0dtTlA2YmlqRVkybGxLbTQxc0MxMnAtV3hmcTVTalVoaVE0S21Ya21KcnU2Zm5mOUsxdzdMYU1SS3RmdFNJNVBoWVU2bDdIdFJUeU8xY3NzRFJLMXBfaU00WWtlbEhrei1EZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T13:18:30+09:00"
+    },
+    {
+     "title": "자율주행차 관련주 일부 두자릿수 급등…스마트레이더시스템 상한가·텔레칩스 20%↑",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNzBET0t5RDFubGNzOEY0M2UyTDNWSUFCLVVXa2otM1Rsem4wQ0d2ZElwWUp6TEhZMFVzTjZNdkRETUppOEtRZ25YdmFmVWg1YUl3c2pvbXIxZUVPNThvX0h4QWdNaEti?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-16T09:23:58+09:00"
+    }
+   ]
+  },
+  {
+   "name": "팅크웨어",
+   "sub": "코스닥 · 084730",
+   "pct": 25.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주]테슬라 FSD 유럽 승인에 자율주행 강세…스마트레이더 30%·팅크웨어 25% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VkNaOERxWFVfcjc4cUFNS0dHUWVENHFOVk5JbEhVemN0T1hTRVZIU3k2OThXa2NObjhCVTRZWjV1STE5bDJ2WFdlSWwtMGY0VGQ2Vms0UER1QdIBWEFVX3lxTE1fQmZzd3lSbDhSSmlWU05XOVJtNGNxSjZ3UmdfVk1FdC14RXNlakRoV19jMDFaQU5VblhDRVI0WGE0cDhYby1PSGlWUDNaLXJVRmJlemtLN1Y?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-16T09:54:52+09:00"
+    }
+   ]
+  },
+  {
+   "name": "넥스트칩",
+   "sub": "코스닥 · 396270",
+   "pct": 23.49,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 넥스트칩, 23.49% 급등하며 1,840원에 거래 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rcURiQ3d1QmlsaDlVanlOSzVfaTNFVXlFVHdJZXR6X2Zmd04xNE1hTVJIRmNfTGFsMnBzOXJRQWk2dTFGVUxYMjNHTQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T15:47:53+09:00"
+    }
+   ]
+  },
+  {
+   "name": "래블업",
+   "sub": "코스닥 · 0147B0",
+   "pct": 22.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "래블업 주가 장중 22% 급등…GPU 구독 매출과 내년 순이익 흑자전환 전망",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqcXJTMUtJUWRqRDhJMi1sSElMRXY4c2RWZFVESklCM1NhVnRsMkRCOUtRZFprUWp2ZUEybmVSckdVSERySmVQS2tVbXNFSE12RVJkVTVNTmlGbTJGVFZLUjdOWHRMaUdvWlBSVWgyUy1lUQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T14:14:04+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국피아이엠",
+   "sub": "코스닥 · 448900",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "한국피아이엠 주가 20% 급등 이유는? 200% 무상증자…신주 받으려면",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSkpZTVYyRmpkb2JtUExsNTlvSF9zeXQzQktYQ2lrNWZXR251eU1md0RrOWNPNDRNZ3BSNWE1LXlDN3JkN1lWMkhyWnZOMjlQZ05rbHBJR2JpYnNoM3F0UUptX2ozWTZVYld1eHFaYndvZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T17:56:02+09:00"
+    },
+    {
+     "title": "[특징주] 한국피아이엠, 무상증자 결정에 20%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUjB1ZXBmakdZcHBDVmR1dTVZU2pnVG03NGZwNW0yaHV1ay0wXzBRM1RteUw4SHdIR0hDTm9rZjV2a1UxZk1GZ1VNbnc4NU9heXN0S01rWFMzU0Nib3c4RE9CU182U0xGaXVoVjk3VEg?oc=5",
+     "source": "비즈트리뷴",
+     "time": "2026-12-16T16:22:31+09:00"
+    },
+    {
+     "title": "[마감분석] 한국피아이엠 20%대 급등 10만2800원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaaDU4Rm1FNkROVmxZUFZVZTQ3bUsyYWR6YlpUd3doS19UNWtaM2JjTXEzUWJDMDJ0dTBTX01kN3NjSVNXeVZ2SjJGcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T15:50:04+09:00"
+    }
+   ]
+  },
+  {
+   "name": "앤씨앤",
+   "sub": "코스닥 · 092600",
+   "pct": 17.85,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 앤씨앤-뉴로모픽 반도체 테마 상승세에 17.85% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xeDNfaXY1U1IzQ3BVTWhOWWVFbFU5OTk5WHk3YUZJcTBINnFDMmE0dzJKbTk1bm40bTBCcGY5TVRhZTdWekYwWnFoSlFjMzMzTGc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-16T15:13:04+09:00"
+    }
+   ]
+  },
+  {
+   "name": "SFA반도체",
+   "sub": "코스닥 · 036540",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] SFA반도체 15.57% 급등 9650원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHgzWktBS1U4SWxpNDRLaWs1Szg3aTNndlhDWVpHRzJLYnZNeGlGSHBWSmxfc1BzRzhLVWJUVUVfYzAzZ0tfUGtfVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-16T15:49:29+09:00"
+    },
+    {
+     "title": "SFA반도체 주가 17% 급등…기관 315만주 순매수 이후 외국인 가세",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tOWlpOFZuMlVJNFZqQ0FTQzItU1VrUi1zeXZXV2FOejl5OVNLSFhKeHI5YzhXOE00cTZidkNmNndDNlVGdExPVjFQS0VaRXVsOE0tM0xtM19mRkEtaHdwUzVtd25IYXczT0R3V1g3cjIzZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-16T12:49:02+09:00"
+    }
+   ]
+  },
+  {
+   "name": "동원파츠",
+   "sub": "코스닥 · 0162D0",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 동원파츠, 반도체 대형주 반등 속 소부장 강세에 17%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yVWZybkpxYTZONVRJOVI1eGRYQTRwVjR2QmpZUUdwZFcyd2dGRkktcExqY2tPbVE2aFFKUXJnM29FdjhtV0l1cXpDUk0tWDNmVUJRenA4TGw4M2pITzRIbVFKcm0waVFqckhVNw?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-16T13:21:02+09:00"
+    }
+   ]
+  },
+  {
+   "name": "빅웨이브로보틱스",
+   "sub": "코스닥 · 0035S0",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 빅웨이브로보틱스, 피지컬 AI·실적 성장 전망 부각에 17%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxOFdPN016anBodjQ2ZG45SWJwSVByRVVwZS1qR21HQVEwaXE2S1ZjY3BqdDRGSE9lM3lqdFNVV2d1SjQwdEZiTnNZR244c2NRekg0UDJ3dmZNdTlMcnppUW16OXhJYmotV3JFbA?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-16T09:57:03+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-17T03:14:14.174457+09:00"
+}
