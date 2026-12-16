@@ -1,0 +1,24 @@
+{
+ "label": "미국 12월 15일(화) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -1.62,
+   "text": "-1.62%",
+   "exact": true,
+   "source": "아주경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EaE9hMHdkUW5sS3hIaVVpLTZRVjVSLXF0dTU3TlpxOU5aZk5tcGVGdzBVaUs1TzM4YUNNQ05fZ2p5YjMzMFJJcXhkcVc0MFMzODFKUXo2OENTZ9IBWEFVX3lxTE9HV1lNVE5zTWIwekNLOHFLT0t6aFdnUUlKVnFYcExyNFdHQXZUbzlCT05fRlZ4amg2NFlzWnlSSFROdWVuQlAxTjdNQ0l5eDRHZE5ueGZzTHI?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -0.87,
+   "text": "-0.87%",
+   "exact": true,
+   "source": "프라임경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxcDNkTzZRNWVwVXVZY3dOalIwNW04ckxfMU50M0R1UnRNZ3NtMnNtczlLcERRRUt4Z1NhNlFsVkp2REx6ZWFvdnVjbnZiZlZvaXV5RE04Y1Z6OFVtTkVrTmpWOGJyczVYUzQxbA?oc=5"
+  }
+ ],
+ "items": [],
+ "updatedAt": "2026-12-16T18:43:37.695806+09:00"
+}
