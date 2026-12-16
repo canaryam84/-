@@ -1,6 +1,6 @@
 {
  "label": "12월 15일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-16T12:19:28.782711+09:00",
+ "updatedAt": "2026-12-17T02:40:21.167325+09:00",
  "items": [
   {
    "title": "'국회의원 재산' 1위 안철수, 4000억 더 늘었다…안랩 주가 폭등",
@@ -2567,6 +2567,20 @@
    "dir": "none"
   },
   {
+   "title": "\"주당 1.3만원에 삽니다\"…유수홀딩스 이틀째 상한가 [핫종목]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyN3BjNjVIUjZZOU1nNDFkMEhoSEVQUWJWSDVndjNyREhvcm1vTkh6c0hXQ3lYQnpvcXZKREdkcU5iSldMVFJMbEZtU3cydWV2Wnk4bzRlM3Rldw?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "2026-12-15T09:34:49+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "유수홀딩스, 스틱인베스트먼트 경영권 인수·공개매수 소식에 이틀째 상한가",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tOExrdFpUSmw4NEx1T0E0U0p6bE1pRi04N1pLLXNNc1dQdVV5VUk4bUlINWZlTVRJb21McFNHTTJ0ZVBTT3N4bEljd3R5NFRGWXBGUlhyS0NtUFVZa0xvdGJ4YmdoZlNTQ3ZIcGdn?oc=5",
    "source": "이코노뉴스",
@@ -2579,20 +2593,6 @@
     {
      "name": "스틱인베스트먼트",
      "code": "026890"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "\"주당 1.3만원에 삽니다\"…유수홀딩스 이틀째 상한가 [핫종목]",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ILXRKMEtsNVFPTjRIbkRSb1VxeFpReHA5OXdITFpkLTdiSW1aemkxYnVUQjJ1ZUU5X2VCclkyeVoweFpjNUp0UjJKVFh6bk9QVzFNY21GdUVneTUtcjBV?oc=5",
-   "source": "뉴스1",
-   "time": "2026-12-15T09:34:10+09:00",
-   "stocks": [
-    {
-     "name": "유수홀딩스",
-     "code": "000700"
     }
    ],
    "thin": false,
@@ -3491,6 +3491,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "지투파워 주가, 장후 애프터마켓서 9%대 급등…8000원선 넘었다",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByOTU3SnJfZWRXWGlqN2pXZ3Y4ZmJSLThsYS1SVG5YNWZEMzBCYmdmRE9LVWFyNDVGODRxQnVFa3lXeERsTjZRV1V5bE5NTndCOGs1ajJDaXF1dWtpOWdEaUhpTQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-15T05:58:23+09:00",
+   "stocks": [
+    {
+     "name": "지투파워",
+     "code": "388050"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "샌즈랩, 14일 상한가 마감…거래량 11일의 10.5배",

@@ -1,0 +1,4110 @@
+{
+ "label": "12월 16일(수) 국내 종목 뉴스",
+ "updatedAt": "2026-12-17T02:40:21.167325+09:00",
+ "items": [
+  {
+   "title": "[상한가 종목] 유라클-퓨런티어 이어 스마트레이더시스템 등 마감",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JcnB0czJlNXlONkhkQllyQXRiaXk5TmM1TkxVLVpTX2QycTU3WTFhaGF3ZTNJWUJwQ1V3NEhycTJSYmxfYnBFZl9CWkQzS0wxSUhHd3hDMmdZVUxra3h4OEk3dHlxZ0Y4ZWF6UWVn?oc=5",
+   "source": "이코노뉴스",
+   "time": "2026-12-16T21:30:00+09:00",
+   "stocks": [
+    {
+     "name": "유라클",
+     "code": "088340"
+    },
+    {
+     "name": "퓨런티어",
+     "code": "370090"
+    },
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "금양그린파워 \"강동그린에너지 주식 108억원에 취득\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216170500008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T21:00:28+09:00",
+   "stocks": [
+    {
+     "name": "금양그린파워",
+     "code": "282720"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "HD현대마린솔루션 \"싱가포르 주식 3천379억원에 추가취득\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216169100008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T21:00:02+09:00",
+   "stocks": [
+    {
+     "name": "HD현대마린솔루션",
+     "code": "443060"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "대우건설 고평가 경고 적중…주가 두 달 만에 45% 하락",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uSG5LbmNQNmN4MVZKcEZ2MjNPa0Yza2o5eUIxSEhLMkUyUmZsZXdwN3Q2OVZsa25iQmZnYnVzZnB6V1lBTWp5WUx5dnNURHFOaXMxRVJya3A4NzEzM202TE1GUzVadUZyLWVhdlp2eG5FSGJscmc?oc=5",
+   "source": "Investing.com 한국어",
+   "time": "2026-12-16T20:46:00+09:00",
+   "stocks": [
+    {
+     "name": "대우건설",
+     "code": "047040"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "올릭스, 405억원 규모 전환우선주 제3자배정 유상증자 결정",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zT21YR25GM2s1cDY3WjNNYUJhbzZhaEZWTkNTNmZBei1vSnBYMFJ0SXB6el9odHRGOEg5MzY2djhLVGRjV2tFaVpWc1otc1RnRFRoWW01anFMR2VkUnFZNXhVNm0?oc=5",
+   "source": "베타뉴스",
+   "time": "2026-12-16T20:32:54+09:00",
+   "stocks": [
+    {
+     "name": "올릭스",
+     "code": "226950"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]",
+   "link": "https://www.hankyung.com/article/2026121643106",
+   "source": "한국경제",
+   "time": "2026-12-16T20:00:04+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "4대 금융지주 주가 반등…KB금융 1.27% 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1DT05MT25hRm4tZnBIdXV1aldYN0tvVFNkQ3V0ZTJkaWNlM0RsU3NVd1RVdzV2Y0stWVJ0dVEtWWJ4aF9mVlpoWU5QMA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T18:54:42+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "옵트론텍, 90억 CB 또 발행…공시엔 갚은 사채 30억 남아",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hX0Q5OFFUUkphSE5MRVVOSm9KYnRzMU1RUVZpZTBCX1B3elJsWWZMWHd6XzJBSGVVQkp3b18xOGZseGhacHRoOER4VDQ5VWNQbmkyMXdCUlBkOHVBalBtM2ZWNWlWU21TM25SdzM4VWI?oc=5",
+   "source": "리드경제",
+   "time": "2026-12-16T18:36:00+09:00",
+   "stocks": [
+    {
+     "name": "옵트론텍",
+     "code": "082210"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "금양그린파워, 강동그린에너지 지분 5% 취득",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04601846645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T18:21:58+09:00",
+   "stocks": [
+    {
+     "name": "금양그린파워",
+     "code": "282720"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 파두(440110), 엇갈린 실적·주가…수주 훈풍 속 6세대 반등 발판",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ybWR3bDFscWFJeUp3TTUzR0t4dDh5Wm5uTy1YbHFLOXRrMHNDa01HNDRFU2VxOTJfaFpRZFBlNTZ3YlBCQ0VPeGJYOExpRVVVZncxQVNDU0xrWHBWbEhCNC1WdFluYXh5ZEx2ak9kYmc?oc=5",
+   "source": "인천일보",
+   "time": "2026-12-16T17:58:00+09:00",
+   "stocks": [
+    {
+     "name": "파두",
+     "code": "440110"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 셀트리온(068270), 신약 개발·생산 거점 확대…글로벌 성장세 가속",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfZnlrSlRvSVlET0kxUlJ2Q0pFUnpvVkNYNWwwLUF2NWdoNjZGb1ZBY243U1A1T3M0c2VRTDhpS3ExdFFjWlJaQmxuSzhmeEQxRUE5SGlNcWwtUGdYWXg0dV93Q0tESVJVdGJNMEFuLXk?oc=5",
+   "source": "인천일보",
+   "time": "2026-12-16T17:58:00+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "\"고금리엔 자산 팔고, 배당 지키고\"…이지스·신한, 리츠들 재정비한다",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=04532966645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T17:56:02+09:00",
+   "stocks": [
+    {
+     "name": "이지스",
+     "code": "261520"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한국피아이엠 주가 20% 급등 이유는? 200% 무상증자…신주 받으려면",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BSkpZTVYyRmpkb2JtUExsNTlvSF9zeXQzQktYQ2lrNWZXR251eU1md0RrOWNPNDRNZ3BSNWE1LXlDN3JkN1lWMkhyWnZOMjlQZ05rbHBJR2JpYnNoM3F0UUptX2ozWTZVYld1eHFaYndvZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T17:56:02+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자 최광표 마스터·이석준 연구원, IEEE 펠로우 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261216168100003",
+   "source": "연합뉴스",
+   "time": "2026-12-16T17:43:44+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "엔키화이트햇 주가 12% 급락…SV인베스트먼트 635억 회수, 남은 지분은?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DSEUtd0FxSDVPUFd3VFhFblg4ZnhxazVYaEo5Z0NWQ3VEQnAtMWV5UEVmb09UN2VfVzh4bmZEN1FXWk1lMHJLTmJaSE4xMU5HLWk0VU5WNE45MEFPQ2t0cEhud0RQc1g5T0JEYXdubkxyQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T17:43:12+09:00",
+   "stocks": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0"
+    },
+    {
+     "name": "SV인베스트먼트",
+     "code": "289080"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "코츠테크놀로지 주가 상한가 이유는? 美 국방부 CMMC 1단계 요건 충족",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wV0tRbVRtNFFrcUhNTWFNeC1KYlhjWWF5dWNSYVVPNTVFTFpiem5zZ0NFSlFpY2djQVpCdzNmR2VOMEdIZTRKWjdQX2ZKRGhJTXRoeERuR084Y0dKLWR5YjdhdmQ4QVJmX3prQjVEWFZ1QQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T17:35:38+09:00",
+   "stocks": [
+    {
+     "name": "코츠테크놀로지",
+     "code": "448710"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "‘100일의 거짓말’ 대박이 불씨 살렸다…스튜디오드래곤 주가 급등",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IVXBPcFhyNlFELVE0RElRLUEzOEJTQkNQaEZCWkx3WlZkcWRvMlAzTWtFU05UUGlLU09zejBhZi1EZHlBMDE4bUlyZVlRbEE1MlVWdA?oc=5",
+   "source": "세계일보",
+   "time": "2026-12-16T17:30:00+09:00",
+   "stocks": [
+    {
+     "name": "스튜디오드래곤",
+     "code": "253450"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "카페24 주가 16% 급락 이유는? 투자경고 지정에 신용매수 제한",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tNV94MndUc1phdmtIMDZfUmI5X05JRjM5NUZya21KTnJMQ2p3UzRiZlIxaW9MM1Bha3JyNkhyTXJyVFRYallqX3RJYVllLWRHNHowTmNlMWltOEdZdmpzOU43RDhvZVBsS2h3aEZEanJRZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T17:27:31+09:00",
+   "stocks": [
+    {
+     "name": "카페24",
+     "code": "042000"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "HLB펩, 120억 제3자배정 유상증자",
+   "link": "https://www.yna.co.kr/view/AKR20261216162500008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T17:26:55+09:00",
+   "stocks": [
+    {
+     "name": "HLB펩",
+     "code": "196300"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsSGtRc1J2ZGoxaTJUN3VaWHRHSVJvaVFFcTU0WnBHQ0cybGNvOTVBRXRTVnpZc0VrNWwxRUl5U1JwamppVFh2aUpuRnFUcGZLeGtmZEdBbU5sRVVhZXdPQzItdm0?oc=5",
+   "source": "www.ppss.kr",
+   "time": "2026-12-16T17:25:41+09:00",
+   "stocks": [
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "HLB펩, 120억원 규모 유상증자",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04418166645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T17:22:47+09:00",
+   "stocks": [
+    {
+     "name": "HLB펩",
+     "code": "196300"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "카카오게임즈 주가 16% 급락 이유는? 라인게임즈 269억 투자에 주주 반발",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9BWjRNVGY4VUk3c0ZMcWJJcE9MVFNkY09JUEowZ2NWY1RKN2UwQ2tlckFNMkxTV18zVTViUmNSc3pWYnEwRE5pLXpiTU1BeVVnSHkzZ083SkFienlwdXRJRUNLUTZPVlZJMXNfZmpzYWNsQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T17:22:27+09:00",
+   "stocks": [
+    {
+     "name": "카카오게임즈",
+     "code": "293490"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "[Company Analysis] [코오롱티슈진] TG-C 임상 실패에도 주가 급반등…\"임상 재도전 기대, 신약 가치 하락 우려 공존\"",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mNUhvSkJVN2RUdWZyUG5WZDVuNlpPWFBIT1U2Wl9ld2o1UXVhWlhVeHRkVGZvanRMTnFRdzBRUnhDRk5hQlNOY1phZ0VRa1M0eHVNZTBKUWtyUFhEZkZvQU5DSkVUclR3bUw3S3R0Yw?oc=5",
+   "source": "비즈니스리포트",
+   "time": "2026-12-16T17:21:03+09:00",
+   "stocks": [
+    {
+     "name": "코오롱티슈진",
+     "code": "950160"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "KS인더스트리 \"이메디슨, 법원에 임시 주총 소집 허가 소송 제기\"",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04362406645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T17:16:35+09:00",
+   "stocks": [
+    {
+     "name": "KS인더스트리",
+     "code": "101000"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "비엘팜텍, 10억원 규모 유상증자",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04309926645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T17:07:11+09:00",
+   "stocks": [
+    {
+     "name": "비엘팜텍",
+     "code": "065170"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "영광와이케이엠씨 주가 상한가 도달…애프터마켓 흐름은?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKRXpmUDhVbU5oaDJ1bHFtT0k3LUVwR0tLSmY5NTNYUXMyS0ZJS0x1OHZEV2VtUzBDU21fbGdEMzdhMHpJMmdmRzJiMG1tS2VzQ1pjS3lQZ3JxQ2cydDM1OGJJbnJaLTlN?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T17:06:52+09:00",
+   "stocks": [
+    {
+     "name": "영광와이케이엠씨",
+     "code": "345290"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "한양디지텍 주가 12.28% 급등…장중 하락 뒤집은 반전, 등락률 차이는?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lbVdXNlpYUDAwTFRWVnA3Z0M5aUdjalFUdmtlMVpMU3hBQVV5VkRPN3BnaDA1NnVvcDNkdmFlMF9ib0NGYlZQTmRJVUJiTDJnNnBNR3ZjRGhlZ2FiOEhfUy1KcTdCbW1B?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T17:05:53+09:00",
+   "stocks": [
+    {
+     "name": "한양디지텍",
+     "code": "078350"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "AI 비서 띄운 네이버·카카오, 주가는 5%대 급락",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1YTE5FU3RWemtJTF90LVVRTEkxNTYtMF9MVHhIU3M2XzFWUFoyWFlZbFoteU05cmtTTVVQTXpQYXRUd3FoTFEyVzNuR1pQcFg1QV9FakpZVTNodVFramlMWnVQUlBrQWRVSXc?oc=5",
+   "source": "OBC 뉴스",
+   "time": "2026-12-16T17:05:12+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "KB금융, 주식소각 413만주 확정…주당가치 상승 기대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RSXctSC1BdmZWeXJzT05UNWFZWVU0Q2pxdTRBSFgyV0djUUVjMHFaRVpqWWxZbE5fc3dmOVJFd3RBWFJrczNtbU85UGlseGw5cFhzTThwbGNaS21ZVjNWX3R6aTNaZ2VILTB2QQ?oc=5",
+   "source": "한스경제",
+   "time": "2026-12-16T17:04:12+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "DB손해보험주식회사 최대주주, DB증권 주식 7만5938주 ↑…지분율 30.09%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBMS0tpNmxOMDE2aEt3bk9sMDh4UUZXT1RCODI4VTVkSHlxRnN2cmJ4aVpSS0Rrd0FQRFhtYWFuY0x2T0psWTNlOXotbldmU2VFQnN4SzNEUVViZ2txbHRkNDc1RHZ0SnFFMWxXM0MweDhCUQ?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T17:02:50+09:00",
+   "stocks": [
+    {
+     "name": "DB증권",
+     "code": "016610"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "김동민 대표이사, 제이엘케이 주식 4만1450주 ↑…지분율 2.57%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aV2dxeGZ4V0FZYnpHSDJLMVJfTWZ3VWp1TVhlVVhnTFVyUDlwWmN0NmYxWHpRY3lzRGxicVg3MkNHenBja0d2RDBIMTVWSDJuMkVfQ3d4QV94eUFoeGJUQk5FdnpiVVp4ZGNjMHpNcXFtQQ?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T17:00:10+09:00",
+   "stocks": [
+    {
+     "name": "제이엘케이",
+     "code": "322510"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[급등락주 짚어보기] 테슬라 EU 승인 기대에 자율주행주 '불기둥'…깨끗한나라우 이틀째 상한가",
+   "link": "https://www.etoday.co.kr/news/view/2661842",
+   "source": "이투데이",
+   "time": "2026-12-16T16:58:00+09:00",
+   "stocks": [
+    {
+     "name": "깨끗한나라",
+     "code": "004540"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "“미국 수주가 관건”…두산퓨얼셀, 목표가 상향에도 ‘보유’ 유지",
+   "link": "https://www.etoday.co.kr/news/view/2570564",
+   "source": "이투데이",
+   "time": "2026-12-16T16:57:00+09:00",
+   "stocks": [
+    {
+     "name": "두산퓨얼셀",
+     "code": "336260"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "세미티에스 NH스팩29호와 합병, 확보 자금 ‘천정형 로봇’ 개발에 투입",
+   "link": "https://www.etoday.co.kr/news/view/2571068",
+   "source": "이투데이",
+   "time": "2026-12-16T16:56:00+09:00",
+   "stocks": [
+    {
+     "name": "세미티에스",
+     "code": "0017J0"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "“차량이 생활공간으로”…오토앤, SDV 시대 새 판 짠다[코스닥人]",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04214806645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T16:52:22+09:00",
+   "stocks": [
+    {
+     "name": "오토앤",
+     "code": "353590"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "멀티캠퍼스, 50억원 규모 자기주식 취득 결정",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VOFVtOXMzcDBmbzZUMU9RTTdzX2g2VGRuRGJFWVQzcHFReEczTXJXYzJfbzlOWTBjZklzSHZ4NHA0TldNYUVpVWgycVIycW1VdTVfREQwQmxHOFhkenc0VlJiSjg5bVFBb0ZaQndXdV9JbmM?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T16:38:30+09:00",
+   "stocks": [
+    {
+     "name": "멀티캠퍼스",
+     "code": "067280"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[오늘의 특징주] 레인보우로보틱스·유수홀딩스·지니언스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11QzV3WU5Dem5TOWRHY3VpNDI3TXZoZnVEZXFteldYUm5tOTBNSVlJS1pHbnF5dmw0X3F4MFJTb0xzenZIYUdTQzBfTGluT3R6MmJidEpibDRPckp0ekxCTExSRU0xYWs?oc=5",
+   "source": "빅터뉴스",
+   "time": "2026-12-16T16:37:25+09:00",
+   "stocks": [
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810"
+    },
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    },
+    {
+     "name": "지니언스",
+     "code": "263860"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "네오위즈, 자회사 겜플리트·네오팝 흡수합병",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=04113126645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T16:31:48+09:00",
+   "stocks": [
+    {
+     "name": "네오위즈",
+     "code": "095660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 영광와이케이엠씨, 66억 규모 반도체 설비투자 소식에 '상한가’",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wbTRPenZOZjh0S2RiR1VoZEhIaWxJV3lpZFk1aWE2alNrRV9mdjNXZnQ1S2RwTVI0bEJGdHk2cDZ2SGxqdWN4R2hhd0tkaGlpU2V6SmRMRlJKR2tTa3gwYzBvaGQ4R1ZTeWc?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-16T16:28:33+09:00",
+   "stocks": [
+    {
+     "name": "영광와이케이엠씨",
+     "code": "345290"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자 투자한 ‘피 한 번 암 검사’ 美 첫 승인···그레일 주가 11% 급락, 왜",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kclVwT3pIVUlJT3BicldrX21Lbi0xWFRHQi1fSjlyMFJlV0VPWW5GN0tOeXZHNjAwa3dMYk8tb3FfN3YtTXdWSjZHVnhkd25oSDBQMUZYcG9id2J6R3NHLXBwcnBtbkRmZ0tUMlZEOHF3V1HSAXdBVV95cUxNLV9ySFFWSjlfUElWdnJjbm9sanVITzdtcXRfRlpDcjhZNzQ3ZXNEYjhXQng5anM1MThScDNJcmxWN1YxMTBqcEZURUc4X0s2VGRqMWlYVkpQUWdiTGhGeGQ5QzNuRjFwRWY4X1ZxX2piZGZxVExSaw?oc=5",
+   "source": "여성경제신문",
+   "time": "2026-12-16T16:28:16+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 한국피아이엠, 무상증자 결정에 20%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsUjB1ZXBmakdZcHBDVmR1dTVZU2pnVG03NGZwNW0yaHV1ay0wXzBRM1RteUw4SHdIR0hDTm9rZjV2a1UxZk1GZ1VNbnc4NU9heXN0S01rWFMzU0Nib3c4RE9CU182U0xGaXVoVjk3VEg?oc=5",
+   "source": "비즈트리뷴",
+   "time": "2026-12-16T16:22:31+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "“삼성전자 결산배당, 작년 11배 '6270원' 가능성”…연말 배당주 '들썩'",
+   "link": "https://www.hankyung.com/article/202612163637i",
+   "source": "한국경제",
+   "time": "2026-12-16T16:21:48+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한국피아이엠 \"주당 2주 무상증자…내년 1월29일 신주 상장\"",
+   "link": "https://www.hankyung.com/article/2026121642496",
+   "source": "한국경제",
+   "time": "2026-12-16T16:16:41+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "하이로닉, ‘미글로우’ 美 FDA 510(k) 시판 전 허가 획득",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03952406645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T16:08:44+09:00",
+   "stocks": [
+    {
+     "name": "하이로닉",
+     "code": "149980"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "웨이버스, 상장 후 첫 현금배당…주당 100원씩 총 9.3억원",
+   "link": "https://www.hankyung.com/article/2026121642046",
+   "source": "한국경제",
+   "time": "2026-12-16T16:08:16+09:00",
+   "stocks": [
+    {
+     "name": "웨이버스",
+     "code": "336060"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "발행가 대비 주가 3분의 1토막…셀레믹스, 100억 유증 또 연기",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QQ2lGNi1UQlpuY3FfUmRoclZMUU9FdHdjV2d1dWVtbF9fb0QzTTJUaHJTR2hQSHo3SnRIOVdicktucURmNUFvcTdOTTB3RlNBZGRndlUyWVp1dDk4dGJqaENsT18zcDFE?oc=5",
+   "source": "녹색경제신문",
+   "time": "2026-12-16T16:02:54+09:00",
+   "stocks": [
+    {
+     "name": "셀레믹스",
+     "code": "331920"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주]심텍, 외국인·기관 순매수에 7.61% 뛰어…3분기 영업익 473% 증가",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sSXo5TU5oVzcxTWhUMWRndkcwUjByeDROdzNYVkZDZmlVM24tVk84dVRtemZXZHk5WlJqSWZJazBRR1hObXR5bEE1VlI2M0lKeUlDVXlMUm15R1MwUUZqZDhKdF9hNEJNWnBUMtIBcEFVX3lxTE1rLXphMkx0Tk9tajBrNnRJV2JZendqSGpsZzNNZWwtX1lWWG93dDk5Q3dMQmFxTVdlWm54WkpRZ2I5U0Fka0ZZb2RaZ0s1Z1plYk5ub2pZWUR3ZE1Cb3JoNnhUY05SQXdPaDhxUlN1Y18?oc=5",
+   "source": "남도일보",
+   "time": "2026-12-16T16:00:40+09:00",
+   "stocks": [
+    {
+     "name": "심텍",
+     "code": "222800"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[마감분석] 한국피아이엠 20%대 급등 10만2800원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaaDU4Rm1FNkROVmxZUFZVZTQ3bUsyYWR6YlpUd3doS19UNWtaM2JjTXEzUWJDMDJ0dTBTX01kN3NjSVNXeVZ2SjJGcw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:50:04+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] SFA반도체 15.57% 급등 9650원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnZHgzWktBS1U4SWxpNDRLaWs1Szg3aTNndlhDWVpHRzJLYnZNeGlGSHBWSmxfc1BzRzhLVWJUVUVfYzAzZ0tfUGtfVQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:49:29+09:00",
+   "stocks": [
+    {
+     "name": "SFA반도체",
+     "code": "036540"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 유수홀딩스, 20.68% 급등하며 1만 2840원에 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fRlBkNjV0NU1teGFWblplRDlJQmVYOFQxY0tRRFVPY01oYk5ZUE1sLW9sUEI5NUdYMHduRDhSNF9fdFFxLXFjYkxDZw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:48:03+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 넥스트칩, 23.49% 급등하며 1,840원에 거래 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rcURiQ3d1QmlsaDlVanlOSzVfaTNFVXlFVHdJZXR6X2Zmd04xNE1hTVJIRmNfTGFsMnBzOXJRQWk2dTFGVUxYMjNHTQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:47:53+09:00",
+   "stocks": [
+    {
+     "name": "넥스트칩",
+     "code": "396270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] KBI동양철관 27.22% 급등 1430원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IMzlDZkxrUm1abEotVXl3TWZLSjgxOXhaNGxiTVVhOWVCV2R0czBVWW1kM0w5dlkzSGpWWHdQdTlPWjBWcVNEWmxuVQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:47:44+09:00",
+   "stocks": [
+    {
+     "name": "KBI동양철관",
+     "code": "008970"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 영광와이케이엠씨 상한가 직행 9510원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mUVVGMVcyTC15S2VBTFZKX1BHa25ENm1TWmd2bGFVSXZKUEtGeUFFVW1VTFlhVVZralROSGJ4TkdqdkZyQnlWUzdEWQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:47:29+09:00",
+   "stocks": [
+    {
+     "name": "영광와이케이엠씨",
+     "code": "345290"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "SK스퀘어, 자기주식 처분 결정 공시 속 3.69% 상승 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnNDNUc2IyZ2NITlp2dkJobnVyRG4yTmJoNEtIeTQwYWlOMFF6UVl4Sy1YZmtGbzlEbEM1YjE2UWo5Z2pKTGRHdUprbw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:45:40+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] SK하이닉스 117만 6천 원 마감, 전일 대비 1.82% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PcGNsU3B2UmdWVEl6SGFPX1hrUzFiRU5HYlFlVVU1elp4ZGtRNDlKWHpxc2pIY1UyZzZQRlE0eWJ6VlJQM3F6MGNuOA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T15:45:28+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "인바이츠지노믹스주식회사, CG인바이츠 주식 195만1969주 ↑…지분율 4.05%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HcWZ1YXl1TkU0NUVUUXZhSmI3a1lWZkM2aFZRa3J2Ym5SMGs3dEpESU5PTThDcU1hMFhyMm5OaXYzWUtNS1lnMmh0NG5HMFhCYnRDa2xHVTE3VVp3MEhTak5SNkx0NDZiRzgzdE5KVDVENmc?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T15:40:17+09:00",
+   "stocks": [
+    {
+     "name": "CG인바이츠",
+     "code": "083790"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 버넥트, 서울시 화재순찰로봇 공급계약에 '上'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RTGtZcVlhRlQyVFlheGhSTDJxRFF0cnBEb1ZkMUJoaW1jYnBLbHV2SDVMZjBrZzFnaEZTV19Pd3FCSmZIOXo3QmNTOUhOX1JhMFBGTnJUTzd1bHVHY3JjaFY4bGxtRGFpaGVqSHBfcWM?oc=5",
+   "source": "비즈트리뷴",
+   "time": "2026-12-16T15:38:49+09:00",
+   "stocks": [
+    {
+     "name": "버넥트",
+     "code": "438700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[속보]코스피, 이틀 만에 상승…SK하이닉스 자사주 매입에 기관도 '사자'",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03785126645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T15:33:15+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "거창군, 키스트론과 311억 투자협약…제2공장 신설·50명 고용",
+   "link": "https://www.yna.co.kr/view/AKR20261216136900052",
+   "source": "연합뉴스",
+   "time": "2026-12-16T15:28:51+09:00",
+   "stocks": [
+    {
+     "name": "키스트론",
+     "code": "475430"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "아이비젼웍스, 50억원 유상증자…티엘홀딩스에 제3자배정",
+   "link": "https://www.yna.co.kr/view/AKR20261216135500008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T15:24:20+09:00",
+   "stocks": [
+    {
+     "name": "아이비젼웍스",
+     "code": "469750"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "웨이버스, 상장 후 첫 현금배당…주당 100원·시가배당률 3%대",
+   "link": "https://view.asiae.co.kr/article/2026121615240712835",
+   "source": "아시아경제",
+   "time": "2026-12-16T15:24:08+09:00",
+   "stocks": [
+    {
+     "name": "웨이버스",
+     "code": "336060"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "안랩 주가 28만3000원 거래…보안 수요 기대와 안철수 지분 가치 주목 : 사회",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9OSnRUTEt2NVgxUE1qemw4d3hwUDZJZDZ2WFd1WGJMT0NKazZDNExySmJQWFNPSldfb2NxV1c1VWFQdWs?oc=5",
+   "source": "veritas.kr",
+   "time": "2026-12-16T15:23:28+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 엘티씨, AI 데이터센터 SOFC 기대감·반도체 소부장 강세에 11%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LYzdPVHNjdUZOeHRWajVNaUpyeGR6TlJFcUJwclBVLWxXRXZvTnNMQzZzcmZnTWp3Sk5LR2hNYzZGQnVESW5Zem55UXhRY1p3MWJIdXQ0cXJSZmNyOHFSaGFjc1FhbzZuak1aZA?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T15:19:42+09:00",
+   "stocks": [
+    {
+     "name": "엘티씨",
+     "code": "170920"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "“토큰상품도 주식처럼”…미래에셋증권, 홍콩서 전용 마켓플레이스 출시",
+   "link": "https://www.hankyung.com/article/202612163816i",
+   "source": "한국경제",
+   "time": "2026-12-16T15:12:03+09:00",
+   "stocks": [
+    {
+     "name": "미래에셋증권",
+     "code": "006800"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 영광와이케이엠씨, 보호예수 해제일에도 반도체 소부장 강세에 27%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WZTFrNzl6Wjh3UHFoOUdPZDhRNEVKTkFlZG1hLVI0dGg3M2FEMUlyazNsUlV2RjFRanBlbmt4WFVqQ21BdmNZTkVCWlZJTG40dk5hXy1MV2x6NFUyZWhPanNDdWhMdHNOWnhndw?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T15:08:17+09:00",
+   "stocks": [
+    {
+     "name": "영광와이케이엠씨",
+     "code": "345290"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "호전실업, 2% 주식배당 결정…2030년 현금배당성향 25% 목표",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03627686645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T15:07:36+09:00",
+   "stocks": [
+    {
+     "name": "호전실업",
+     "code": "111110"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 하이스틸, 트럼프 '알래스카 LNG' 재언급 속 강관주 강세에 10%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMWDRZYmhKLXQzMnY0X3I1akQ3X1U3NFpuZGZ0by1CMS12OHhHTzVJZHZ3a0FmZlpmZnhLcWV6SzY1OGxwUTk0T3VnY0EyakJCdmxycjl1SWZpcXNkcGwyX1RmV1h4RHNCS0MtbA?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T15:03:35+09:00",
+   "stocks": [
+    {
+     "name": "하이스틸",
+     "code": "071090"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한국피아이엠, 1주당 2주 배정 200% 무상증자 결정…주주가치 제고",
+   "link": "https://www.etoday.co.kr/news/view/2661746",
+   "source": "이투데이",
+   "time": "2026-12-16T15:01:00+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "버넥트, 서울시와 11억원 규모 공급 계약",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03503046645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T14:41:15+09:00",
+   "stocks": [
+    {
+     "name": "버넥트",
+     "code": "438700"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "포도테라퓨틱스, 셀트리온 항암신약 검증 연구계약",
+   "link": "https://www.etoday.co.kr/news/view/2661712",
+   "source": "이투데이",
+   "time": "2026-12-16T14:37:00+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한국피아이엠, 주당 2주 무상증자…\"주주가치 제고\"",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03486646645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T14:36:17+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[ET특징주]스페코, 시총 미달 관리종목 지정에 하락세",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ueVRhOWVKenYtczk5azU2V0gtbVBkX2tvNGNDd1Q3dFBsd2l5RVQ3UFlFc1Q5NVhaUzN1ck1pbkNQc2RFaEJXQ3NianBFdw?oc=5",
+   "source": "전자신문",
+   "time": "2026-12-16T14:34:53+09:00",
+   "stocks": [
+    {
+     "name": "스페코",
+     "code": "013810"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "영광와이케이엠씨 주가 장중 29% 급등…보호예수 181만주 해제에도 강세",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52TFJSMFRkbHk1NHRpQ0VLQ2dVSk9BbjQ2XzdKOWsxQnBuNkxKOXJQRmYzZnp0MTlIb1lUU0huczQxRGJRYWJqNzNLOWdGeFowbkoyNUhzX1VHa2F1TndhUEhjd1E3UklRTERyTURHY2M1QQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T14:33:41+09:00",
+   "stocks": [
+    {
+     "name": "영광와이케이엠씨",
+     "code": "345290"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "넥스트칩·퓨런티어 주가 덩실덩실… ADAS 밸류체인 상승탄력 이어질까",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00VjJZSFlYc1k0Wm1mVzcyTERZVDZVcjJDT044MjJJSElyOEpITGduRnJ0d2pibW9ScWNIdEJFWndCM0daNW1tNmJWZWx6XzBRbFkyek5TT1dydUU1Q3p1Rjk3Q1NQUG1VTHZuSGprQmRkOVnSAXdBVV95cUxNX3VUYS1MZmxZR213UVd3NXRnXzkwcmRNaEhnN0ladFZVbndVYWlYaVJ6RHhPNUNwMGprQ0VxT2xMajFDQVdvb0w3a2FXUnRRcVJTT1NkUFNNQXZvVEZjQ2R5ZjdIM01EUE5XV1lQbzI0SFd3cnZONA?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-16T14:29:46+09:00",
+   "stocks": [
+    {
+     "name": "넥스트칩",
+     "code": "396270"
+    },
+    {
+     "name": "퓨런티어",
+     "code": "370090"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "SV인베, 엔키화이트햇 일부 처분…매도분 수익 원금 15배",
+   "link": "https://view.asiae.co.kr/article/2026121614221902004",
+   "source": "아시아경제",
+   "time": "2026-12-16T14:22:19+09:00",
+   "stocks": [
+    {
+     "name": "엔키화이트햇",
+     "code": "0091L0"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한국피아이엠, 주당 2.0주 무상증자 결정",
+   "link": "https://www.yna.co.kr/view/AKR20261216120100008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T14:21:50+09:00",
+   "stocks": [
+    {
+     "name": "한국피아이엠",
+     "code": "448900"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "래블업 주가 장중 22% 급등…GPU 구독 매출과 내년 순이익 흑자전환 전망",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqcXJTMUtJUWRqRDhJMi1sSElMRXY4c2RWZFVESklCM1NhVnRsMkRCOUtRZFprUWp2ZUEybmVSckdVSERySmVQS2tVbXNFSE12RVJkVTVNTmlGbTJGVFZLUjdOWHRMaUdvWlBSVWgyUy1lUQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T14:14:04+09:00",
+   "stocks": [
+    {
+     "name": "래블업",
+     "code": "0147B0"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 네오셈-CXL(컴퓨트익스프레스링크) 테마 상승세에 5.42% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBhcTVRWFJLNEdwNzYzd0FSSkE1cXM4UVNLVFlVdURkdDcyRlJWT2JpcVpIc21acXZYSGNMUUpWYk5uQXJUbWk2RDAyOXVVNFVBLVE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T14:13:13+09:00",
+   "stocks": [
+    {
+     "name": "네오셈",
+     "code": "253590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 엑시콘-CXL(컴퓨트익스프레스링크) 테마 상승세에 10.07% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHOHNjd3lNSklHM3VLM190VEJsdUQxZDFSWDlldWJ4Z0pOWHN5Sm80clV6VnlkQ0thRFVPN0dxb2ZZN0VrdGkxcHVVUUg0Tk1FRVE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T14:13:10+09:00",
+   "stocks": [
+    {
+     "name": "엑시콘",
+     "code": "092870"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 오킨스전자-CXL(컴퓨트익스프레스링크) 테마 상승세에 7.73% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SM2ZWS3VVcVA3cEFDTmk4a1d1N0RQYl9mVU9kUWM3bFozUVpNazVkNUx1VVFPLTFocFpPQU5qaDFwUTAtQkd4cno5bmE3M2VDSEE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T14:13:07+09:00",
+   "stocks": [
+    {
+     "name": "오킨스전자",
+     "code": "080580"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "진양곤 의장, HLB이노베이션 주식 30억원 규모 매수",
+   "link": "https://view.asiae.co.kr/article/2026121614062756009",
+   "source": "아시아경제",
+   "time": "2026-12-16T14:06:27+09:00",
+   "stocks": [
+    {
+     "name": "HLB이노베이션",
+     "code": "024850"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "이용진 대표이사, 한주라이트메탈 주식 7980주 ↑…지분율 11.60%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE85S1RPT285N2R3R3hMUGxKRlVwWWMxVDZrMTh4bUtuTVMxU1pzQ1lfUVY0TTF2Mkk0Und1VjBDNmhhdFRERmE3WkZPX3oyUU1scDVEMzlIbFpvNVlnS3I1QTlKcURhMmZ6U1hXVjVTVHJLdw?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T13:57:37+09:00",
+   "stocks": [
+    {
+     "name": "한주라이트메탈",
+     "code": "198940"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "특징주, 디케이락-남-북-러 가스관사업 테마 상승세에 5.52% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwNlBNYk9VWnlTNURKMEFzY2hxQkhNMnloQTlPSGx3Y2ZKSDFMRExaSGsxNko3ZDZyRjUtak1xQm1kc0xRY3VJeUloMWswMjdLekE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T13:53:05+09:00",
+   "stocks": [
+    {
+     "name": "디케이락",
+     "code": "105740"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "두산에너빌리티 주가 상승 전환…체코 원전 5조6000억원 계약 이행 협력 강화",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RZXlsZ3V4OTl4NHBETkZHakJheEVkRTZfQnFqc0ozdHRJU1FCc1J5TFpXc25kUDlBWlRzOEN1ZG1GVXZ3YlF2TmJmWnhYeGpKaXUzTzZjNFByNHV1TGh1cXpuQzUxd2J4?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T13:50:50+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 아스트라제네카, 비만치료제 개발사 리듬 인수 계약…LG화학 5%↑",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZVElEMzBFTDZmU1owWVI4eUlmdjU0WTBKeVNlYlpYRnhDUGhuYmZXazB0d0Fla3NWanI4aGFtWEJPZ3Q5cDhxaGg5ZElHV0VvQms0VkhveDlsMTk5b2VqZ0pQbXlVYXFXTGhMMFAzMNIBc0FVX3lxTE5OM3NZM0xPbjFSc0NLdldMck5UcnNacGk3eVk4amhMMWZkTVVqbkViQ1E4V0h5VUUxV2FscEZNTDZxTThzcFNFZ3QteXNxNG42Q2k2V20yQ2lRY0tQbEFRV3JyNGdhNjZSRFVaRjFvTGFDbFU?oc=5",
+   "source": "뉴스웍스",
+   "time": "2026-12-16T13:48:30+09:00",
+   "stocks": [
+    {
+     "name": "LG화학",
+     "code": "051910"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KBI동양철관 주가 장중 23% 급등 이유…트럼프 알래스카 LNG 재언급, 실제 수혜는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WdTAtWkV3cHNhaEZhU282YU05NXdrQy1CZ1ZscldjUE5scnd4X1dXeDFPNF9nNTRRQm1XR1UxMURKUnZueXVaMUQ0NHBxemw2LUFhUUptQk1KUkNfbjM4RC1ENk5ndHEySHNlSEZBNnNkZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T13:44:26+09:00",
+   "stocks": [
+    {
+     "name": "KBI동양철관",
+     "code": "008970"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 대동스틸-남-북-러 가스관사업 테마 상승세에 6.08% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40U1BjOVhvaUdLYnNFbFUxcnZrSUV4ZHNCWXJpRkp6TmlqZUNybzIwc3JBZk1lcGNVY0ctbjlZcm1qcXFPbC1GWGVDZU9SanI1YXc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T13:43:06+09:00",
+   "stocks": [
+    {
+     "name": "대동스틸",
+     "code": "048470"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "홍동기 감사, 나노실리칸첨단소재 주식 2만620주 ↑…지분율 0.23%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QeUpnaFpWcUlEMWhuSjBaU2I5dHFYY2t0RGVJYkxhUlFRS1JzZGw3Z0hTUmtVdGxlazB4eFRtQmR3ZlVvZDNubWcxellZeE9RWmVoakJZUlRpRUZmbHYxQ2VYWm5EU3plMGtxWi1HYTlWTTg?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T13:36:19+09:00",
+   "stocks": [
+    {
+     "name": "나노실리칸첨단소재",
+     "code": "286750"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "텔레칩스, 테슬라 자율주행 승인 소식에 장중 25% 급등",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VZmdQUmV4OGZiM2JQOWVvT19OS1dpbGFobktucHBxTVZwdUx0TG4xNVV6N3A0SDF1bG5mTXF4T1p3RW5YeXdtQW1OeFFuRkI1ZlpBSTV0T2huaVZENE1Nb2Z2U2NaTFZRUjc2UmJZQkd0Mkk?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T13:32:55+09:00",
+   "stocks": [
+    {
+     "name": "텔레칩스",
+     "code": "054450"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 루멘스바이오스, 적색 마이크로LED 기술 확보에 거래재개 첫날 上",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9raDRoMXZwYVo0UHRYdEJzajl2SkVETHM0YjBKN0tVTWQyYmFkdXI4VmljdFRfU1BkRjFWeUJDVXJIbHB0U3poVkozcmtJbDRGcm1uZElZSHJjQdIBWEFVX3lxTE9XbU1zWnRDODdCLXJkbTdlczlLZzYtcmpTdzVQRG9qdWxOSHdpY2Z4TVJKb2ZQSEhjRF93VFI0VndPTlAwci00UHB5amlVVXRycEkzQ0F6cGo?oc=5",
+   "source": "아주경제",
+   "time": "2026-12-16T13:29:30+09:00",
+   "stocks": [
+    {
+     "name": "루멘스바이오스",
+     "code": "038060"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "안동시, 유네스코 등재·국가유산 6건 지정 성과…경북도 평가 ‘대상’",
+   "link": "https://www.etoday.co.kr/news/view/2661646",
+   "source": "이투데이",
+   "time": "2026-12-16T13:29:00+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "하이로닉, 극초단파 의료기기 ‘미글로우’ 美 FDA 510(k) 승인 획득",
+   "link": "https://www.etoday.co.kr/news/view/2661643",
+   "source": "이투데이",
+   "time": "2026-12-16T13:26:00+09:00",
+   "stocks": [
+    {
+     "name": "하이로닉",
+     "code": "149980"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 테슬라 자율주행 EU 승인 기대감…스마트레이더시스템 '上'",
+   "link": "https://www.etoday.co.kr/news/view/2661642",
+   "source": "이투데이",
+   "time": "2026-12-16T13:24:00+09:00",
+   "stocks": [
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "텔레칩스 주가 장중 25% 급등·거래량 167배…자율주행 기대 속 실적은?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vRm51VlZmd0dtTlA2YmlqRVkybGxLbTQxc0MxMnAtV3hmcTVTalVoaVE0S21Ya21KcnU2Zm5mOUsxdzdMYU1SS3RmdFNJNVBoWVU2bDdIdFJUeU8xY3NzRFJLMXBfaU00WWtlbEhrei1EZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T13:18:30+09:00",
+   "stocks": [
+    {
+     "name": "텔레칩스",
+     "code": "054450"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "대한항공, 통합 항공사 운항증명 최종 승인…17일 0시부터 통합 운항",
+   "link": "https://www.etoday.co.kr/news/view/2661637",
+   "source": "이투데이",
+   "time": "2026-12-16T13:16:00+09:00",
+   "stocks": [
+    {
+     "name": "대한항공",
+     "code": "003490"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "하이브 주가 6% 급락…BTS 월드투어 호재 반납, 엔터주 동반 약세",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94cFEyTDNJM3FVQk9WaWF4X3R5U25aT3ltWXdpSHBsZHhFR0p5YmVrVjhqMjlxaGVRZHpkZ25yc0FKenpRclBKallFNmRIaGktQncwalJORHJoSXA3aFl2aVpCNWhuQUZDNHJ5Rm1ZLU9Ndw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T13:03:25+09:00",
+   "stocks": [
+    {
+     "name": "하이브",
+     "code": "352820"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "오너 매수에 2원 차로 관리종목 모면…진양화학 5배 급등",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBXWGcyOTlPam1OTlRXWlh0XzlGbkx4ZmNtN1BCTFdKU2pnZVducHBuR3psUGdRNkoyQUI1dktQaC1XOW8zZUhtLUZleU9qT3BiSE03NTJ3RkhNMU5QSlNvWHcxWWlGaEtjQ0dhLW9ITEU?oc=5",
+   "source": "리드경제",
+   "time": "2026-12-16T13:03:00+09:00",
+   "stocks": [
+    {
+     "name": "진양화학",
+     "code": "051630"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "진양곤 사내이사, HLB이노베이션 주식 2만7150주 ↑…지분율 0.83%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zWkN6UGVqejNTd3BQM2U0bEVXU3BJOFFOUlY3OUNmMlJhYksycEdSS0lYSXJ1bUFVd3pDYU5tdEtRcjBjbEVoVnFHUEZVOUpQRDctbmdvRTZFR18wdTRWdGdTZ015a2cxRElyMmpyWDFxZ2M?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T12:54:32+09:00",
+   "stocks": [
+    {
+     "name": "HLB이노베이션",
+     "code": "024850"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "제주항공, 항공유 급락에 목표주가 1만5천원으로 상향",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOX29xeHVxNzNGaUtmanA4Z1pTQVVuTUEwbGg0Rm5KZmtMSWhOcUdIaE1jU1BGblJmbkR3S1VDVXhVR0NXOGNwN3Itd1lhbDJrN0xGOE5FWkxob2RnRWtfdnk2dnJfdkJ2VU5adTQ2andjcEYwVEJhbi1tZ2ViWFZOOFZ0VU5jNlp5RXU1Q2w5b0s1Nkw5YWc?oc=5",
+   "source": "데일리바이트",
+   "time": "2026-12-16T12:50:00+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "SFA반도체 주가 17% 급등…기관 315만주 순매수 이후 외국인 가세",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tOWlpOFZuMlVJNFZqQ0FTQzItU1VrUi1zeXZXV2FOejl5OVNLSFhKeHI5YzhXOE00cTZidkNmNndDNlVGdExPVjFQS0VaRXVsOE0tM0xtM19mRkEtaHdwUzVtd25IYXczT0R3V1g3cjIzZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T12:49:02+09:00",
+   "stocks": [
+    {
+     "name": "SFA반도체",
+     "code": "036540"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주]동원파츠, 반도체주 반등 타고 14.88% 올라…3분기 누적 영업익 224억 원",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13VGx6dVowUUdCYldjYmI0VEQ3X1V4Y3JqRU5YWlhrQTctdnM1RjJpcVc3a1E5eHhnTDhvVlZsanh5VXd2SXpGRk5wbHpKbnUxOGQzSGxLd0hPWjFDX1pPTGhkUi1MZ0RFdEQwR9IBcEFVX3lxTE1INmM3SmdDSUNDNFE0ckxKZDNaeWQxb2tIWmkwWS1IemZjb1pwM1BQVVdZSlN4d0pSSXNmX2VkcGUtcE9LQnZxV2NGa0JYQW5HVTAyeWVwOVVfV2taSWxROFdvQXhxcWlVMW1Ca3JNYk8?oc=5",
+   "source": "남도일보",
+   "time": "2026-12-16T12:47:48+09:00",
+   "stocks": [
+    {
+     "name": "동원파츠",
+     "code": "0162D0"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "1년 새 안철수 재산 '4000억' 불었다…안랩 주가 급등 '대박'",
+   "link": "https://www.hankyung.com/article/2026121635527",
+   "source": "한국경제",
+   "time": "2026-12-16T12:43:14+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "“모두의 AI야, 너희 회사 주가는 왜…” 네이버·카카오 동반 -6% 급락 [내가샀다]",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WUWxqVGE0blFaQTNVN0NmRHZvWXVqOUkwUXZxSXlXM0tOTlhyb0dPRFBTbmxLWDZiMWlmQkdjM25sb3k3eGdKcVp6Tm5oVmxLSXFiRmpJRnJxYlMwem5KWUpZVk5Rc01rbllyZ2FoT3pJSEhvcWI3Q2F3dEpyZw?oc=5",
+   "source": "서울신문",
+   "time": "2026-12-16T12:39:50+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[게시판] 코웨이, 제주신화월드·힐러비와 MOU",
+   "link": "https://www.yna.co.kr/view/AKR20261216067700030",
+   "source": "연합뉴스",
+   "time": "2026-12-16T12:39:40+09:00",
+   "stocks": [
+    {
+     "name": "코웨이",
+     "code": "021240"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 삼성전기-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.06% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WUWZPaGR2azBSLVZjcTFRd3FhRVBHX1dNTHZYYmhPd3NwcnZDR1JOOWVjNGVqT3lvRWEwZHpCbjB2UnVnRWViX1lSVVBHT0V2Wmc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T12:33:04+09:00",
+   "stocks": [
+    {
+     "name": "삼성전기",
+     "code": "009150"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "새 주식만 기존의 2배…아이오케이이엔엠, 주주 지분 3토막 위기",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLb2dGRXcxTjh4Tmx5bHhxdWJQXzRINDNDeVRhdnNSdlNYYkp4R2xSbU9ibXlnblVTWVFTUTBiWEZBd0VTaE5MSldFQ3NiQU9IaXNIWVhYY3p0UUxBLXQzMEZPamkyMm5HZUE0?oc=5",
+   "source": "한국신용신문",
+   "time": "2026-12-16T12:18:00+09:00",
+   "stocks": [
+    {
+     "name": "아이오케이이엔엠",
+     "code": "078860"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "네이버 주가 5% 가까이 하락…카카오 동반 급락 이유는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LZjZDdzVhTlhmZ0xDUjhFc1BTOEp5bzEtaTVvV2pPcWNOdHN5VU9RQVAtQl9vdG5oN0lCYWV4Sk5ZY0ZReFh4QnNZTXFCZTg2dGhDSWZxaGpxZi1vZW83VG5EcjB0akVHSUx3bmlheTd5Zw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T12:14:43+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "특징주, 기가비스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 10.33% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ydWxRUXBJSzcwUVc1LUFtakJXemt1RWlqdGd1T0M2YUR4ZTZLaVVsQVpNZGV1eXQtMHN2Q3cwX0daaV9udFRfQVk0cVNZUERlQ1E?oc=5",
+   "source": "매일경제",
+   "time": "2026-12-16T12:13:38+09:00",
+   "stocks": [
+    {
+     "name": "기가비스",
+     "code": "420770"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 티에프이-소캠(SOCAMM) 테마 상승세에 7.93% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBBdFBzTk1BRkw1Z1hvNmVkTE9ORG9PVlBYR042cDg0TjcwcDNUUmFvdVdxSUxuVlA3Rzd5aGNPNFVlY0lMVDdETkxVc1hpVlRmUlE?oc=5",
+   "source": "매일경제",
+   "time": "2026-12-16T12:13:38+09:00",
+   "stocks": [
+    {
+     "name": "티에프이",
+     "code": "425420"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 심텍-소캠(SOCAMM) 테마 상승세에 6.89% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OYm43RC05a0o0dFR5VkgzaEdoTXRCN3ctV1U2cDYzWHhXMEpKVV9OWThRSDA2RnFhREVQd2ZIdnVORjNmSVdqeVVwMWF1UDhzeWc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T12:13:12+09:00",
+   "stocks": [
+    {
+     "name": "심텍",
+     "code": "222800"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 인텍플러스-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 5.88% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2MFVKVXpPdnpoalpQclE3UEltR19FSThmbUhOOGdnaDFncVRTUFdiTzA3a1MyMkJPQWh4YnA4bnk3bHJ5R2VTMy1fa3JOekVPdEE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T12:13:09+09:00",
+   "stocks": [
+    {
+     "name": "인텍플러스",
+     "code": "064290"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "미래에셋벤처투자 주가 10% 급등…리벨리온 투자 1140억, 실제 수혜는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XUV92YVkwanR2ZzlvSHl1Ri1NbVlOMk5GdjZVSlVBMWpqNnBNNWplVmhieEtGQ3VCS3FmMmdxYlhjQWhSNXkwb2RXVkRBWWRkTklZMWQyTXdEb3JfV1FWNk5KUTRMeDVxa2tEU3VsS1R5dw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T12:12:30+09:00",
+   "stocks": [
+    {
+     "name": "미래에셋벤처투자",
+     "code": "100790"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "백화점 주가 최대 11% 급락…한화證 \"비관보다 낙관\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnNThobkk1WXp5SlA2T2xWVzhYcV9MTzBMWDFvTUFJTHBNUW9CeTVhMXl3bS1NeGc2azFTUUFLQWd6VWZKbG1takpITlBWTlZST0czNXpvVzJiSk1lVGNTeHVlOUhHUk1h?oc=5",
+   "source": "엔지오프레스",
+   "time": "2026-12-16T12:06:43+09:00",
+   "stocks": [
+    {
+     "name": "한화",
+     "code": "000880"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "[ET특징주] 항공유 가격 하락세에…제주항공, 주가 8% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5zVlEzVUxMNUk0VFNZdlhRaTc2a0ZjRE8xelRIS3Z6ZEFPMnBUaWFzcTFsY0t1TlRtVkRxVU9aRUlrZEZSSnh6eG54ZDFQZw?oc=5",
+   "source": "전자신문",
+   "time": "2026-12-16T12:04:12+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "제주항공·진에어 주가 급등 이유는?…항공유 하락에 제주항공 기관 매수 집중",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xRk04YnBwdjlBaEtIbzV3T25wUHRvVWN1S3VYb0hTNDNmdENlcmNPYWRsbUNkUS13b0ZIUmdGTWJJVkN4SUJuSktVdmJ4OEtIek1ubWtyR0JMNnFjbTFIdGNPOFVWUEY3cmY2NWdXc1pBZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T12:01:14+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "진에어",
+     "code": "272450"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "오리엔트정공(065500), 액면병합 후 거래재개일 상한가…2026년 분기 영업적자 4개 분기 이어져",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mWFdIeHdFOFBVaDVuYnp3ZklKQnRUaDVURVR1QWZkdEYxOFgzSDJmZ21XdDNvS0tqbTBqdW1KX1hrUVhoaE1EUVh5Z2wybFpDZVFYa1hsVnBxcVNBdWxHYTRR?oc=5",
+   "source": "시사매거진",
+   "time": "2026-12-16T11:32:29+09:00",
+   "stocks": [
+    {
+     "name": "오리엔트정공",
+     "code": "065500"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 외국인 '카카오페이·더즌' 매도…기관 '제주항공·엔키AX' 매수",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96aTlTR2xGR0Nsbk03S3dQSUp5MVBGSVMzRk5mTGtjZVRIdWQyempRS3l3X1NfNkdwVXY3ZTR1eDVGMDdwSzVYdFA2cm9NM3BKTEQtaklSYUFEU1dKQ3QwaEhFRHh1Yl85SUE?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-16T11:32:27+09:00",
+   "stocks": [
+    {
+     "name": "카카오페이",
+     "code": "377300"
+    },
+    {
+     "name": "더즌",
+     "code": "462860"
+    },
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "엔키AX",
+     "code": "134580"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[게시판] 풀무원, 한국노인인력개발원과 노인 일자리 확대 협약",
+   "link": "https://www.yna.co.kr/view/AKR20261216034100030",
+   "source": "연합뉴스",
+   "time": "2026-12-16T11:28:03+09:00",
+   "stocks": [
+    {
+     "name": "풀무원",
+     "code": "017810"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[ET특징주] 유수홀딩스, 경영권 매각에 주가 사흘째 강세…20%↑",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YRUVYMlQ3b0pPWm1XeVhxMEx4b0VBblVKREMxOVRTZ0FXc3Zka0F0c1F6VzVNUjRUN190bmZQYk80dHBfVml1ODNkakNjdw?oc=5",
+   "source": "전자신문",
+   "time": "2026-12-16T11:21:51+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "카카오 주가, 주요 이동평균선 하회 후 약 6% 급락…약세 모멘텀 지속",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTdaTk01UWtfd25UTkJBQnB2ZTZZNUtsRk1KR1RVaWViYkVBRkdwMnlGTTdCTDBZb0JCUjBpYWViU0JfZW83M0U1N3dYeFJzXy1GaUFESGI0RTh4djFWcVNrQkNmYzh0UmxBdVp5V3liQ1QwUHZKaFRGc0FlbHBHWmV4dTR4WFZHaUprb0dXdG9SYnR0?oc=5",
+   "source": "Traders Union",
+   "time": "2026-12-16T11:19:29+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "에스오에스랩, 세계 자율주행 대회 우승팀 ‘UNIST 유니콘 레이싱’과 MOU",
+   "link": "https://www.etoday.co.kr/news/view/2661598",
+   "source": "이투데이",
+   "time": "2026-12-16T11:19:00+09:00",
+   "stocks": [
+    {
+     "name": "에스오에스랩",
+     "code": "464080"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "기유진 상무이사, 매드업 주식 5600주 ↑…지분율 1.39%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41VGdMd3Z5Vm9RTUhTdzItb2dFdnNLYlY2U3pjWnlYNlJNZjlyd0ZzMzBtNDZMVzdxZmV4cG9lX21MZFZlX2dWazl3bGJubHFJSmdRV2dvZl8tRXdtVkNtUjhROHJKaVo0SWpJMlcxM0ZLdEk?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T11:16:51+09:00",
+   "stocks": [
+    {
+     "name": "매드업",
+     "code": "0039P0"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 미래에셋증권, 고금리 따른 신용위험 부각 '하락'",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pRG1rcDFIZ2F2Q005ZmNsa21fd055aTVHdDh4a2ZfdWxKY1QyNjFUZXJFeFByRlFmeEFyNVhuOHI3aWNQMWVmNHZQS2RJdTBfMWRZeTFRX01kUURVVWVNdGJ5YzBvdDR4Z1NwWHVB?oc=5",
+   "source": "전국매일신문",
+   "time": "2026-12-16T11:14:48+09:00",
+   "stocks": [
+    {
+     "name": "미래에셋증권",
+     "code": "006800"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "아바코, 주당 500원 현금배당 추진…3년 연속 배당·자사주 소각 병행",
+   "link": "https://www.mk.co.kr/news/stock/12235434",
+   "source": "매일경제",
+   "time": "2026-12-16T11:12:29+09:00",
+   "stocks": [
+    {
+     "name": "아바코",
+     "code": "083930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "안랩 3개월간 346% 급등…안철수 지분가치 4000억 증가 [핫종목]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNdnFMZXp2SXRJRVpscmRYMENSSmt2WFEwald1NUhsQmpkUXNWTU55bmY4anN5c29jcjJQWXkyQVhiZTBFTG5kcGlacmV6RnhIcU56VlJNcjFiUUlabUw0?oc=5",
+   "source": "뉴스1",
+   "time": "2026-12-16T11:11:46+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "제주항공, 항공유 급락에 목표가 67%↑…SK텔레콤, 앤트로픽 상장 뒤 22% 급락은 비중 확대 기회 [株토피아]",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kNjZnQVhxb0dDYmJSenJCbmNLRGtjbnNKUG9GSlpjYXNnTDZvT1NheWI5amRWOHMtRFk0T3MxQ2xfTEs2cV84UDd4aHdNdWJFRl9iVmFRWlZBUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "2026-12-16T11:10:09+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "빅텍, 방위사업청과 111억원 규모 소형전장비 공급계약",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=02837206645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T11:09:43+09:00",
+   "stocks": [
+    {
+     "name": "빅텍",
+     "code": "065450"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "주가 6만 원 뛸 때도 '보유'…삼지전자 친인척 매도 270일 늑장 공시",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LUmpVOWxfRzIxRWttUlJMdHpaTjZZanc2NGRDSFlHdHZpaFBQRXlfOGpwZno4R25HS1JtbHhKQjZxUXYyWFc2X0Rjc0JmSURHenN2X3Q4eWJHUEh5alhlMXF4NzVoRHYydEQ5Ymo2eFE?oc=5",
+   "source": "리드경제",
+   "time": "2026-12-16T11:07:00+09:00",
+   "stocks": [
+    {
+     "name": "삼지전자",
+     "code": "037460"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "초고수, 삼전닉스 풀매수…레인보우로보틱스는 ‘차익 실현’[주식 초고수는 지금]",
+   "link": "https://www.mk.co.kr/news/stock/12235409",
+   "source": "매일경제",
+   "time": "2026-12-16T11:01:09+09:00",
+   "stocks": [
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 빅텍, 방위사업청과 110억 규모 전자전장비 공급계약",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04ZkJ3Yk1vdDl0MUVYMWNGZmpWQl9abDhvSll1T0hBMUVLRjgyaVZUUGJCUUR1b3RSR3VKdWc2WHdQQ096VWFUSTN2NTdqeGZVdW1pUGFtTDdrN21BMUZVU2ItblZDQ2NVUVE?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-16T11:00:41+09:00",
+   "stocks": [
+    {
+     "name": "빅텍",
+     "code": "065450"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "퓨런티어·스마트레이더시스템 주가 상한가…테슬라 자율주행 호재, 수혜는 다르다",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tUkt1czZ3Z0szVnZLdFMwN0FBMUVhY0hySG9DMHp3OFNyeW45aWNZUXc2Q2NSbHRWUzFvQUZZYWpmU1VZNXc2RnBrWmtYTkRSUXc0cVUyLXFMb1JGT05OY0gwSWZuVkNvY1NOR0JjdS1RUQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T10:59:40+09:00",
+   "stocks": [
+    {
+     "name": "퓨런티어",
+     "code": "370090"
+    },
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "실트론 인수 나선 두산, 에너빌리티 지분 절반 묶인다…주가 급락 탓 물량 불어",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjQzaXVtX2lnU3g1NVRjY1d3NHZYUDZPMlFycUU0dVZTa1F6YV9ZX2xGS1RsUFg1cnQtTHoyVENyc2d2VE5CejhkZ1lUQi1aeGdTNF9TSmFlbFc0eGIxR0xYbS1sWW1hN0ZtUnlaVE41Y2oweGhWcG14X0piRHZYcG5uRQ?oc=5",
+   "source": "인베스트조선",
+   "time": "2026-12-16T10:57:00+09:00",
+   "stocks": [
+    {
+     "name": "두산",
+     "code": "000150"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "선지영 대표이사, 와이엠 주식 2000주 ↑…지분율 22.87%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5UnlGUlBxS1pnSWtRWWd3XzZzZ0thMEpfWWhNR2h1Y0pvcjRZa1NuMTdxOVJCQm10dVZMVml3V2hSM0NGWmdRSkhjNFJyd2VpSXZoS3daQzVBaFNhZU9ISFNMTW1LYW1YNzdsYk9CVUJIRlU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T10:55:22+09:00",
+   "stocks": [
+    {
+     "name": "와이엠",
+     "code": "007530"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 넥스트칩, 자율주행 테마 수급 집중에 급등...차량용 영상인식 반도체 전문기업 부각",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wczQ4N2ZuWV82UXc4cGtpdERZMTJNMVZSMWd4N2JGRldwSGpUSFQ1SGtadTQwRDA3dXNLWGNpT1FDeFJLaTBzdVFwa1pOU1V0S2Z4UU9LWWl0aGF6TUtocS13S3VLT0hSYTMwaQ?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T10:53:59+09:00",
+   "stocks": [
+    {
+     "name": "넥스트칩",
+     "code": "396270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "깨끗한나라우, 투자경고 지정 예고에도 이틀 연속 상한가",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGswWWw2S01JQi1ybkRoeGxMcGNjTkI3VUpONjZodm9GR19ybDRqN3dBU2tIZEdBODIzazdTbDF5MFZSYVU0VGdIMUhMeDR4dWhSYUpFVTl5ZWxRcFM3dS1kVFM4blVnUnB4REViaTlKNkIyeEt3VUFGRTVpRkl1UXBWRHlOTEtRelRpREhvbFJmVTdPM3c?oc=5",
+   "source": "데일리바이트",
+   "time": "2026-12-16T10:45:04+09:00",
+   "stocks": [
+    {
+     "name": "깨끗한나라",
+     "code": "004540"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 깨끗한나라우, 투자경고 지정 예고에도 이틀 연속 상한가",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YQVpCVnJKbUl5MUU2WGxON25Ha2lkQUFEeENCWUFzRDAyZ3NvMk9WWUdULUs2d01WWTl0WTRQY2VwbzUzQTQ1eVV0NnZXVThEemhtZ3N4NlZjdkxi?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T10:45:00+09:00",
+   "stocks": [
+    {
+     "name": "깨끗한나라",
+     "code": "004540"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 화성밸브-남-북-러 가스관사업 테마 상승세에 8.61% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwUnpjUVVnSE9HWFF1bUtseE5oRzVaNm01Y0lDaXJBLTVzYi04X1MwTldjQ0VTUzJEZ0h1UGdxd2tXaGR5M1A3cW9JUnB3dDRoS3c?oc=5",
+   "source": "매일경제",
+   "time": "2026-12-16T10:43:27+09:00",
+   "stocks": [
+    {
+     "name": "화성밸브",
+     "code": "039610"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화證 \"제주항공, 항공유 가격 급락 반영...목표가 66.7% 상향\"",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxcllsS1hJWTZsdEx4WFZELXpRWlg0YmV1dnVyal94SDhsM0JiUElhaHZmVHYxaU9sU1I0M2ZmWTJUNUZfRHdDcmVyQkotbzdzNGMtN0xTdkU0eHp5WU5HTUFaUjg?oc=5",
+   "source": "매일일보",
+   "time": "2026-12-16T10:42:05+09:00",
+   "stocks": [
+    {
+     "name": "한화",
+     "code": "000880"
+    },
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[상승주] 스마트레이더시스템·코츠테크놀로지 상한가…자율주행주 강세",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLZzAtS2w2Y29UTG5hakFpeFNBblB3UWRScDhnbm44MmdiZjVLZVN5cUhkc0FENEFKUnQwMGJjZzFOc1pUNGZpUHpvQ1M5dmNLNFh5SlBNR2dzRWZNdUhwT1I2S25oZGRISFE?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-16T10:40:54+09:00",
+   "stocks": [
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    },
+    {
+     "name": "코츠테크놀로지",
+     "code": "448710"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "HD건설기계, 북미 발전용 엔진 3천800억 공급계약…올해 1조",
+   "link": "https://www.yna.co.kr/view/AKR20261216067500003",
+   "source": "연합뉴스",
+   "time": "2026-12-16T10:36:04+09:00",
+   "stocks": [
+    {
+     "name": "HD건설기계",
+     "code": "267270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한미약품 \"‘투스페티닙’ 신규 AML 1·2상 결과, 복합완전관해율 79%\"",
+   "link": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219478",
+   "source": "인포스탁데일리",
+   "time": "2026-12-16T10:31:06+09:00",
+   "stocks": [
+    {
+     "name": "한미약품",
+     "code": "128940"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "이렘, 뷰티 신사업 진출 모색…'플라워노즈' 국내 유통사와 MOU",
+   "link": "https://view.asiae.co.kr/article/2026121610301731631",
+   "source": "아시아경제",
+   "time": "2026-12-16T10:30:17+09:00",
+   "stocks": [
+    {
+     "name": "이렘",
+     "code": "009730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "안랩 주가 5개월새 5배 뛰어…안철수 재산 4200억 ‘수직 상승’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzYVRsalo5bVRmU0R2blJSVXF2bzhTTlFtTVotT2N1bGdNcDNOV3JCWWZzeXZweFNDZUo1bWV0dExXV3RqdHZxblg0RUVCWlpwSHc?oc=5",
+   "source": "JTBC",
+   "time": "2026-12-16T10:30:09+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 퓨런티어, 자율주행 테마 매수세 유입에 상한가...전장용 카메라 자동화장비 부각",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54YWRKTkFtZmF5TWxCNWRQM1d6RjZlNDl6ZUhiaVdzWFpWVzMyaDhTdENDM0NmNzRiT3N3ak9vNTg3TUdtM2lRMGJ2bC1VZ2FmWkdnalBSYUdyVkZYb2ZSYnEwYlNNRWJDcVBJUA?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T10:28:10+09:00",
+   "stocks": [
+    {
+     "name": "퓨런티어",
+     "code": "370090"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "뉴온, 롯데중앙연구소와 업무협약…기능성 표시식품 공동개발",
+   "link": "https://view.asiae.co.kr/article/2026121610241700149",
+   "source": "아시아경제",
+   "time": "2026-12-16T10:24:17+09:00",
+   "stocks": [
+    {
+     "name": "뉴온",
+     "code": "123840"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 빅웨이브로보틱스, 피지컬 AI 성장 기대.. 9%대 '급등'",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWnZ0UHZreDBKcHdHQnFLeXd1U0FXX3dsTTNBN2lxUVRKX2M1a3ZZallwZ3dZRU51bk8wckdkRnJNV1Y5aFVtU3ZwR1hIblRnRFR6eFdxOS1IbWQ2ZHd1N013QlZDRDhEMk8zbWtBaUVfSk1hTm4xeFpkd0NVSmZLWFpUVlc?oc=5",
+   "source": "글로벌이코노믹",
+   "time": "2026-12-16T10:24:17+09:00",
+   "stocks": [
+    {
+     "name": "빅웨이브로보틱스",
+     "code": "0035S0"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "태광, 미 LNG부터 데이터센터까지 플랜트 수주 호황…우주항공 추가 사업 논의 중",
+   "link": "https://www.etoday.co.kr/news/view/2660929",
+   "source": "이투데이",
+   "time": "2026-12-16T10:24:00+09:00",
+   "stocks": [
+    {
+     "name": "태광",
+     "code": "023160"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 플리토, 장중 11%대 급등 9200원선 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYNVJfaS1jdVUzVDFMXzhXb3ZsOFBDLTk3czA1RzdWWmlsdGpWMnJmMURsZXhjQWlXUGxpcTVuamhIb3VEbGxQZ0lKWQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T10:23:43+09:00",
+   "stocks": [
+    {
+     "name": "플리토",
+     "code": "300080"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 모트렉스, 뚜렷한 공시 없이 장중 8%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOMERvd2ZEeFZPMUFhQUlKY0xrdXNBelE3NkdvUlFHdmwtVFlTMWUwSTZVaWM4OXd6Z21yMUpRQnBRQ05waWdmandMbw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T10:23:28+09:00",
+   "stocks": [
+    {
+     "name": "모트렉스",
+     "code": "118990"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 세미파이브 장중 12% 급등 1만7000원대 진입",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB5NjFTcEpfaXN1MURYdm8tQXlPaVlOSlBvdVlXV0FuNjN1Vkc5V3hfVGR6akM5MWZUUDFOOUE2V3BBQ05FUzhWR1dtZw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T10:23:14+09:00",
+   "stocks": [
+    {
+     "name": "세미파이브",
+     "code": "490470"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "HD건설기계, 북미서 발전용 엔진 3800억원 수주…석 달 만에 1兆",
+   "link": "https://www.etoday.co.kr/news/view/2661558",
+   "source": "이투데이",
+   "time": "2026-12-16T10:23:00+09:00",
+   "stocks": [
+    {
+     "name": "HD건설기계",
+     "code": "267270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] SK하이닉스 장중 2%대 약세 112만5000원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0LWx3LWcxX2JJS01xZWxMNFFiOG1lTHoyOFlFdHlSelNiQnczOFRDNUdaWkp5T2l5Zm5YcGVWeHdYU1pYTVAtYThSYw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-16T10:20:37+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 제주항공, 항공유 급락에 실적 개선 기대…8%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IWDJVdUlPSDM4ajN0UzQyalVQbWdhclRoa0ZibUVlUW9VbkljMWROYUZ5bTA1MWtnWFp1YnYxQkpGUndaOVptMmtqY0dhZ0ppcFZFdjNSNlZ1STRsX1BpaDRvMWt0MFhPLS1z?oc=5",
+   "source": "한스경제",
+   "time": "2026-12-16T10:20:08+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "뉴온, 롯데중앙연구소와 기능성 표시식품 공동개발 MOU",
+   "link": "https://www.mk.co.kr/news/stock/12235356",
+   "source": "매일경제",
+   "time": "2026-12-16T10:12:47+09:00",
+   "stocks": [
+    {
+     "name": "뉴온",
+     "code": "123840"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "이렘, 뷰티 신사업 진출…‘플라워노즈’ 유통사 죠원인터내셔널과 MOU",
+   "link": "https://www.mk.co.kr/news/stock/12235353",
+   "source": "매일경제",
+   "time": "2026-12-16T10:10:13+09:00",
+   "stocks": [
+    {
+     "name": "이렘",
+     "code": "009730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "임차성 연구위원, 시큐레터 주식 15만1976주 ↑…지분율 30.51%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4tbWNVRUdDVGtLWUYzZS0yd3BueFprdXlUOVNkWlB2MEdqRW02WG83aUpjdlVwMmVVUE8tMkdwWXNGQjZ5NVdNdUlTMmdyZVNkWjFxYVhlWlhWSG9KN1RmWjhubVJQbm1wTUw4clRvVkZfOTA?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T10:05:00+09:00",
+   "stocks": [
+    {
+     "name": "시큐레터",
+     "code": "418250"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 제주항공, 연료비 부담 완화·수익성 개선 전망…8%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yOGFWSW5tVlBpWkhncXg4cWdaSEUxeWlvLVBidGZ4SFppMUUwczdqcFZmQWxVV3FPZzBydHFoRWVwVTBJcFM1Y0hJUFlkVUlIUUs0RkFWcWJNTUxqc3hVbENR?oc=5",
+   "source": "에너지경제신문",
+   "time": "2026-12-16T10:03:15+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] SK하이닉스·삼성바이오로직스 약세…코스피 시총상위株 낙폭 확대",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40d0R5ZmxLSGpiYUNMbUhkcndfLWFoWTU4T0x6R0NLMV9iM3R3LTNfRnVOTkMzMUlIZmJXaWJVd2FnNVpLbnA0eUN4RzRLY3cyR2FQalNfb2JldjRuMU1QcVpZTDh3cEY4alEyTw?oc=5",
+   "source": "센머니",
+   "time": "2026-12-16T10:03:05+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    },
+    {
+     "name": "삼성바이오로직스",
+     "code": "207940"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "한전KPS, 체코 원전 시운전정비 계약⋯유럽 시장 공략 가속",
+   "link": "https://www.etoday.co.kr/news/view/2661538",
+   "source": "이투데이",
+   "time": "2026-12-16T10:03:00+09:00",
+   "stocks": [
+    {
+     "name": "한전KPS",
+     "code": "051600"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[BioS]JW홀딩스, 엑스탈파이와 '피지컬 AI' 국내 독점계약",
+   "link": "https://www.etoday.co.kr/news/view/2661539",
+   "source": "이투데이",
+   "time": "2026-12-16T10:03:00+09:00",
+   "stocks": [
+    {
+     "name": "JW홀딩스",
+     "code": "096760"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "루멘스바이오스, InGaN 적색 마이크로LED 외부양자효율 20%대 기술 확보",
+   "link": "https://www.etoday.co.kr/news/view/2661534",
+   "source": "이투데이",
+   "time": "2026-12-16T10:01:00+09:00",
+   "stocks": [
+    {
+     "name": "루멘스바이오스",
+     "code": "038060"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 제주항공 등 항공주, 항공유 가격 하락.. 일제히 '급등'",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTmJERXNLYXVEMDQzVEQyLURoN2NFZGY4S0NwN3hqOC1FYjkyNUxsSmJ0bU1keF9yRHZZbVNqY2hUa2dyckpmbl84cm5qOEQyeXprVmpBU2ZFbXNBQzc0THJOVXV3d2pqRlA1VzZpQkRaZlNYbGQxeFlZdGx1UHJtVm9qTUg?oc=5",
+   "source": "글로벌이코노믹",
+   "time": "2026-12-16T09:59:03+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 공정위 조사·주택경기 악화에 건설주 약세⋯현대건설 5%↓",
+   "link": "https://www.etoday.co.kr/news/view/2661523",
+   "source": "이투데이",
+   "time": "2026-12-16T09:59:00+09:00",
+   "stocks": [
+    {
+     "name": "현대건설",
+     "code": "000720"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 모트렉스, 자율주행차 테마 강세 속 로보택시 행보 부각에 13%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Nd2o0UE1RUThsTzkwcUhnR2hWVHJzMnh2b29iRS1HQWRSQklmSmZhT1lJUTdiLThPNWJ6Mi1hUnV0cWZiTG43SkZYdmRHcVZNM2FiUUwxbmNhT3k1Nk5DTnJ3MXRFSUtqN01Lag?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T09:58:36+09:00",
+   "stocks": [
+    {
+     "name": "모트렉스",
+     "code": "118990"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] AI서비스 내놨지만…네이버·카카오 동반 약세",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sVFZxRXIydWlwZmVEYkVHME9WQjk0UmJpTm5mR080WDVnQ3hfbEJid3A0eDN2OVR0Qkw3dVNhTnBDeVJnaHl6SVVOZmxHY3drNm9KcHBFc0NxYmU0WU9LYkVsLUVxd0lUeVo2MFRR0gFuQVVfeXFMTmxUVnFFcjJ1aXBmZURiRUcwT1ZCOTRSYmlObmZHTzRYNWdDeF9sQmJ3cDR4M3Y5VHRCTDd1U2FOcEN5UmdoeXpJVU5mbEdjd2s2b0pwcEVzQ3FiZTRZT0tiRWwtRXF3SVR5WjYwVFE?oc=5",
+   "source": "뉴스드림",
+   "time": "2026-12-16T09:57:03+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 빅웨이브로보틱스, 피지컬 AI·실적 성장 전망 부각에 17%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxOFdPN016anBodjQ2ZG45SWJwSVByRVVwZS1qR21HQVEwaXE2S1ZjY3BqdDRGSE9lM3lqdFNVV2d1SjQwdEZiTnNZR244c2NRekg0UDJ3dmZNdTlMcnppUW16OXhJYmotV3JFbA?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T09:57:03+09:00",
+   "stocks": [
+    {
+     "name": "빅웨이브로보틱스",
+     "code": "0035S0"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화투자 \"제주항공 목표주가 상향, 유가 급락에 수익성 개선 가속 전망\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82c3gyZXFCdjNVblRDd0I4cnBGUlIxcF9jNlBNZ0hBeFNNWC1ZMkNHQmFqQXZJVXhOQmVYel9XbXplQjZPTWhveWRIa0JXUEZXMmVkQjI3SlZNUG42b3ZNSkx0RjdpcUFkLWFySUxTT1RCUlU?oc=5",
+   "source": "비즈니스포스트",
+   "time": "2026-12-16T09:56:13+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "온코닉테라퓨틱스, 자큐보 中 허가 이어 적응증 확대…헬리코박터 제균요법 허가 신청",
+   "link": "https://www.etoday.co.kr/news/view/2661493",
+   "source": "이투데이",
+   "time": "2026-12-16T09:56:00+09:00",
+   "stocks": [
+    {
+     "name": "온코닉테라퓨틱스",
+     "code": "476060"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "셀트리온, 美 AET 학회서 자가면역질환 신약 비임상 결과 첫 공개",
+   "link": "https://www.etoday.co.kr/news/view/2661414",
+   "source": "이투데이",
+   "time": "2026-12-16T09:55:00+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "휴온스, 네얼과 고농도 인공눈물 독점 공급 계약…내년 3월 출시 목표",
+   "link": "https://www.etoday.co.kr/news/view/2661465",
+   "source": "이투데이",
+   "time": "2026-12-16T09:55:00+09:00",
+   "stocks": [
+    {
+     "name": "휴온스",
+     "code": "243070"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주]테슬라 FSD 유럽 승인에 자율주행 강세…스마트레이더 30%·팅크웨어 25% 급등",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50VkNaOERxWFVfcjc4cUFNS0dHUWVENHFOVk5JbEhVemN0T1hTRVZIU3k2OThXa2NObjhCVTRZWjV1STE5bDJ2WFdlSWwtMGY0VGQ2Vms0UER1QdIBWEFVX3lxTE1fQmZzd3lSbDhSSmlWU05XOVJtNGNxSjZ3UmdfVk1FdC14RXNlakRoV19jMDFaQU5VblhDRVI0WGE0cDhYby1PSGlWUDNaLXJVRmJlemtLN1Y?oc=5",
+   "source": "아주경제",
+   "time": "2026-12-16T09:54:52+09:00",
+   "stocks": [
+    {
+     "name": "팅크웨어",
+     "code": "084730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "위메이드맥스, 중국 자본 인수 가시화에 장중 상한가 기록",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9hS09SRlEzN2VUdDEzenl1N2pwem1rSnJZNkp5M3lpRUlyTnZWSGZIMlZMdWNrNEF5Rkp1VU9jUmF0ZEVIOU85NW5yVkJHUm02NG5YM0o1LXBWTXU3X3ZmUlJpSTRLSF9zUFpRTWF6aUJIUQ?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T09:53:33+09:00",
+   "stocks": [
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 하이스틸-강관업체 테마 상승세에 10.1% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFT0RLaXRUMmJxbGllQXhZdWpxcHFRVGEyb0I1V2ZKNnlERmMySXU0SDZpV2JkVXktSlhJREpLUlowS1poTkJKX2I2QTNrSzgtWlE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:53:13+09:00",
+   "stocks": [
+    {
+     "name": "하이스틸",
+     "code": "071090"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 이렘-강관업체 테마 상승세에 11.94% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WdlhzS3AtekFST0M5bkk3QWNoWXdvRmNKVFpmbkF4NVRJclItUTJsaDE4OXk2MjVvVVIzbG5RVEtObWlZTXFjY3FMVWhfV1VlWGc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:53:10+09:00",
+   "stocks": [
+    {
+     "name": "이렘",
+     "code": "009730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, KBI동양철관-강관업체 테마 상승세에 16.37% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA5ak1oUmVaY09kMWpoVHNEUTNuYU5vYVN0LTkybGt2NjN3UGFPZDBGdllNQkNvUmpCbUxCQWtESkpVZG9HaTRiNnFId1hmUDN3NVE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:53:07+09:00",
+   "stocks": [
+    {
+     "name": "KBI동양철관",
+     "code": "008970"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 웹케시, 지역화폐 예산 확대 기대감 속 전일 상한가 이어 18%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SOWwzYWVFMmhDZjhTM2ZJVXNDdmZPZ3RaWGwwMm9fb3RaUGN6MDlFelZXSS1nTzBuSzViRHI1NmpCZmNBa2o2aWN5elhLYkUtSi0wUnpuejl5NFhTbkFhWjNfVGhkQ0w3akFXNw?oc=5",
+   "source": "와이드경제",
+   "time": "2026-12-16T09:51:40+09:00",
+   "stocks": [
+    {
+     "name": "웹케시",
+     "code": "053580"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "유수홀딩스, 공개매수가 육박에 '투자주의'… 상승 여력 1%대",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xLU9wLXpSWm9RWTlMQzA3RkFWNmxrbFNPVWFoVjJtMm5KdmtpTkY2R2NUUGdQVm1uc2JzdnhtOHEwcWIyaGtPaGJzdlV1WUdWb0FaX2NoOTlUZnNoNUlZOTkwZGFoQjBWbzVDLU9PTlpNTjg?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T09:51:35+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 스페코, 시총 미달 관리종목 지정에 21%대 급락",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpN1Zlajl5b3pIOHBGaE9XcENUUmZnYWd1aXJnVWZlOHRSQ1pfMXJUeXJPNnRBb25UZEtETjVCc25HWjRrWk1DWUNSeUhTS3JWVlFMSmxYWk92Q29H?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T09:51:00+09:00",
+   "stocks": [
+    {
+     "name": "스페코",
+     "code": "013810"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 AI 반도체주 부진.. '약세'",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzFSLUhyblhoQ20xbUNVMWVfUGhER0VGdDRUUEVteGFGcldqaHUtQWF0RTdIWXFMYUppRGJ1aW9IN21FSzhzM3I0ZXZVMDFLUVpFS2dhN3JaRkZYVGZiRnZ6S1gxMzJXZjhlSkRTM3BCTllQY2tQOC1CSU1ldklZVGcxQ1U?oc=5",
+   "source": "글로벌이코노믹",
+   "time": "2026-12-16T09:50:15+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 30억 자사주 소각 계획 발표에…KG케미칼 5%↑",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oUEdhVlprdkxRdmhMbjhrcmk3QllTTlpFVHJMYk1ZcU43eXpjX3J3dTg4c1hNSmNBSTBuR2VRYU9XV2MzZzZtMjJBMDUxckJvMXhqRERERVhjTWU5S2l1OWFqaVhTSklJM3NfSkEwNNIBc0FVX3lxTE9CV2tuRVFCVWhKN0ljY2Q1MEZXVnllMWVyUnlWVjZyeVNuX0k5UmdrTTFVeU11SU45ZXcyNm1VWGJqWmg1WmdqWGItYl9tSWk3UjFPLXltVmZCQTBGOS12TFpqWWFwZUhZVEhnQzFWNmhWakE?oc=5",
+   "source": "뉴스웍스",
+   "time": "2026-12-16T09:47:23+09:00",
+   "stocks": [
+    {
+     "name": "KG케미칼",
+     "code": "001390"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KB증권 “삼성전자 주가 하락 과도…배당수익률 10%·목표가 60만원”",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA3WFdfcE5ERklGVTRuRndoM3JMcnVRdUxWVGhkVVpXZHhCNHBldnBLcDJIcG1ONlR3M29UZEFuRE1Bai14YzV2WVNmallUdw?oc=5",
+   "source": "www.dt.co.kr",
+   "time": "2026-12-16T09:44:29+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 유수홀딩스, 사흘째 급등세… 장 초반 20%대 강세",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/TBVZXH7XMVHWXGVDYUBIHHK7AE/",
+   "source": "조선비즈",
+   "time": "2026-12-16T09:44:11+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 제주항공, 유가 부담 완화 전망에 7%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2ZGw1UE9MbUNTZl9NRGt3TzhuZ2lhOExjRjljakVEZFNVQTBtdnN3VV9TNXIwVWhpZkZKd3FRMDBUeFY5a3BWcUo2WHpFYWN2V1VsaThWS2twUdIBWEFVX3lxTE43ald2d1QxdE9uR21ZckRvZHJBV2JSV0N3WEJMN2lBSVJLU3J2WUp1Mm9zbHNYSV9xcUg5VE1BRkJGSThFZEtvWjJrMThMRXBlb2pVT3VwTlE?oc=5",
+   "source": "아주경제",
+   "time": "2026-12-16T09:44:04+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 루멘스바이오스, 감자 후 첫 거래 ‘上’…적색 마이크로LED 효율 20%대",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZWEpzLTJZdGJWVGRhYWFhZE5UbmkxOUE4dmd1aG9EbjZCMVdWVUVpYnFTMWNWb2N1T0FQVHBNVWZyaHU5VjU1V0JReGx4VFJYWWVtWHk4WUQ2MmFyaHZLbQ?oc=5",
+   "source": "메트로신문",
+   "time": "2026-12-16T09:43:23+09:00",
+   "stocks": [
+    {
+     "name": "루멘스바이오스",
+     "code": "038060"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[MK시그널] 코나아이, 지역화폐 예산 증액 수혜 등에 주가 상승세... MK시그널 추천 후 상승률 35.82% 기록",
+   "link": "https://www.mk.co.kr/news/stock/12235327",
+   "source": "매일경제",
+   "time": "2026-12-16T09:42:03+09:00",
+   "stocks": [
+    {
+     "name": "코나아이",
+     "code": "052400"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 툴젠 주가, 장 초반 7%대 급락... 3만원선 위협",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lZ005YXJwal9ZQUNjNWUxa3lTVGJZX0d6TFlxUUU3WDJ3MmZJRnJiaUowX2RPNzg1di1SNk5takJUOEZLajR3Z2FMR203bUhhVUpITE54dmZNSnlNdFA5aUN6THo0Qm40?oc=5",
+   "source": "금강일보",
+   "time": "2026-12-16T09:41:13+09:00",
+   "stocks": [
+    {
+     "name": "툴젠",
+     "code": "199800"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 스페코, 시가총액 미달 관리종목 지정에 20%대 급락",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/5P2CXDD6WNGTDOQYXSMR4LV6AU/",
+   "source": "조선비즈",
+   "time": "2026-12-16T09:40:58+09:00",
+   "stocks": [
+    {
+     "name": "스페코",
+     "code": "013810"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[MK 골든크로스 돌파종목 : 디티에스(0015M0) & 오비고(352910)]",
+   "link": "https://www.mk.co.kr/news/stock/12235323",
+   "source": "매일경제",
+   "time": "2026-12-16T09:40:20+09:00",
+   "stocks": [
+    {
+     "name": "디티에스",
+     "code": "0015M0"
+    },
+    {
+     "name": "오비고",
+     "code": "352910"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "제주항공 주가 장중 6%대 상승, 항공유 가격 급락에 실적 개선 기대감",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGMDY3cDJGWldLaXZOMTBmR3hScDlDcUFkT19DOE0zSWdoVzFjX3lUMG41UnVhRTNfcVJpUlR2dTRhcHpJUUVIYUhicGtjZnpId2xIWEtuQW40V1BSVXZndWxmMkt2R05uRTJMTTh5TEx2c0k?oc=5",
+   "source": "비즈니스포스트",
+   "time": "2026-12-16T09:39:52+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "현대차證 \"SK텔레콤, 본업 대비 과도한 주가 조정…목표가 상향\"",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nX2tUeWJzRVI5WXVjVy1qMWJPY2ZSWGhQSkpZMkFidXBPUG9mRWUwdTFBRC1FUElDdm9iOXZhU0hiRGZVTHJKOWMyRjhVSHM2RTFVOHVkUnhkejZqZUF3?oc=5",
+   "source": "뉴스1",
+   "time": "2026-12-16T09:38:27+09:00",
+   "stocks": [
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 제주항공, 항공유 가격 하락·실적 개선 기대에 8%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDLUZPeXA1RUEzN1NPVXJWYURYTFNZTmlISW5idXl3a2xHNFNIN1ZiT21KUVFCc3JaTWJjeU8xZkF3WjJHWm9wUk03UUc0M21yd0QtX1BkcUduQQ?oc=5",
+   "source": "브릿지경제",
+   "time": "2026-12-16T09:37:00+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "제주항공 목표주가 1만5천원 상향, 항공유 급락이 호재로",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nSTZLeXVSaVd5WlVFdDRzVlFkOWd3cTYzNkxjYjNnUkkyeFBNeVpLRWlwZkdPM0xpSW5UNGJNZzYtNHJuTGRkZ2NMUWR5eVpWM0JjaUl4SUQ2WjMwREdDZ25ET0h4ZjhR?oc=5",
+   "source": "공감신문",
+   "time": "2026-12-16T09:36:11+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "웹케시 주가 이틀간 60% 급등 이유는? AI 결제·스테이블코인 기대감",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hNEI0cDJPeTFmeEk3ZVRzd2pJVi1LanJXZVAyOWZMQk03OTdsZHpSTldtM0dXT2szZ1RvMFVpSEVoNGtXcjdGZklOUDFBcmhPZDdlS0pJMnhLSVBueEs4ekRuWG43ODBJdkhzRmR4STV5UQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T09:35:35+09:00",
+   "stocks": [
+    {
+     "name": "웹케시",
+     "code": "053580"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 위메이드·위메이드맥스, 中 컨소시엄 경영권 인수 임박에 강세",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wSDJacFRMUEpzVGgtbDVfWjh4VnBWX3U5TlFQUmNZOGtXOFNhSHRKc2VZanVnYkM3SDUtdl9Mc2ROTEc4SjctSFJZcENXajNhR2gxQWtyV3RVQQ?oc=5",
+   "source": "브릿지경제",
+   "time": "2026-12-16T09:35:00+09:00",
+   "stocks": [
+    {
+     "name": "위메이드",
+     "code": "112040"
+    },
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 유라클-지역화폐 테마 상승세에 11.15% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fSlpEdTl6SERveVBfeEFFX2wzSW9qbTY1b005Q0s0QWpPeTMzaFhJRnpQdk0yNW5BOXhpdmZSc1phVFgycmZHVUd3eHEyQjVOeFE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:33:08+09:00",
+   "stocks": [
+    {
+     "name": "유라클",
+     "code": "088340"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 코나아이-지역화폐 테마 상승세에 8.07% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIRFF5dGExMWJMN3pJSGNBX2ItWEhydmlGVXJJd2pwa1lBNEo5T1g5aEZiZ0ZHQ0w0cFFQS1ZOUDRvZ080N2ZIckZ3Q1FaMGcxSmc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:33:04+09:00",
+   "stocks": [
+    {
+     "name": "코나아이",
+     "code": "052400"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 루멘스바이오스, 마이크로LED 기술 확보 소식에 거래재개 첫날 상한가",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/BX6WN7L3LZC5VAHI3PHNNRTC7Y/",
+   "source": "조선비즈",
+   "time": "2026-12-16T09:31:43+09:00",
+   "stocks": [
+    {
+     "name": "루멘스바이오스",
+     "code": "038060"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 제주항공, 장 초반 7%대 급등…항공유 하락·실적 개선 기대",
+   "link": "https://www.etoday.co.kr/news/view/2661486",
+   "source": "이투데이",
+   "time": "2026-12-16T09:31:00+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "한화갤러리아 ‘제임스펄스’, 백화점 4사 입점…유통망 확대",
+   "link": "https://www.etoday.co.kr/news/view/2661421",
+   "source": "이투데이",
+   "time": "2026-12-16T09:30:00+09:00",
+   "stocks": [
+    {
+     "name": "한화갤러리아",
+     "code": "452260"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "위메이드맥스 주가 급등, 네오펄스 인수 및 이사회 개편 기대감",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa3JrMnNuYmY5RTd6eWt2TzV2QldOelFvYmJWcURyXzF1SmY1TkthLXEtaUlXX01FWkdGZ2daTW52LVVsdms5ellzcGg5QjM1UnB0b1VERERxTnUwWmgwWEY1eVFCSkdHd3FleGo0bkc0dmdtUHNFTmE3V2V2Yk5NZkUtWTh2SkJRU0lHeGVGbnRRU1p1NGc?oc=5",
+   "source": "데일리바이트",
+   "time": "2026-12-16T09:28:11+09:00",
+   "stocks": [
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 中 자본 인수 앞두고 위메이드그룹株 강세…위메이드맥스 16%↑",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtRTR6bmUySEliS2hnbmg3enVYS3JaRUtjQWhGdTJqRWlIM3JKMk53RU9raTAtU0EyMEhjVTVuM1VEYjhxZndOMUROWDNvTVpEUzF4SlNGR1F1bHN0?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T09:28:00+09:00",
+   "stocks": [
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 조선株, 일제히 약세…HD현대 4%·한화오션 3%대↓",
+   "link": "https://www.etoday.co.kr/news/view/2661479",
+   "source": "이투데이",
+   "time": "2026-12-16T09:25:00+09:00",
+   "stocks": [
+    {
+     "name": "HD현대",
+     "code": "267250"
+    },
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 유수홀딩스, 공개매수·상장폐지 추진에 20%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92OHZoRTgzV1d2N0N4S095MlhmVUR0MU1JSXlmaWRFdkdtblhaSEROUWlTRmpnMFhMMkVOTTV6OVpQTE14MUFMVTRacTFxOHdfVDhhb2RFQ1lFQQ?oc=5",
+   "source": "브릿지경제",
+   "time": "2026-12-16T09:24:00+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "자율주행차 관련주 일부 두자릿수 급등…스마트레이더시스템 상한가·텔레칩스 20%↑",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zNzBET0t5RDFubGNzOEY0M2UyTDNWSUFCLVVXa2otM1Rsem4wQ0d2ZElwWUp6TEhZMFVzTjZNdkRETUppOEtRZ25YdmFmVWg1YUl3c2pvbXIxZUVPNThvX0h4QWdNaEti?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T09:23:58+09:00",
+   "stocks": [
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    },
+    {
+     "name": "텔레칩스",
+     "code": "054450"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자 최광표·이석준, IEEE 펠로우 선정…영상·카메라 기술 공로",
+   "link": "https://www.etoday.co.kr/news/view/2661472",
+   "source": "이투데이",
+   "time": "2026-12-16T09:23:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[개장시황] 금리 인상 우려에 코스피 4800대로 … SK하이닉스 3%↓",
+   "link": "https://www.hankyung.com/article/202612162740i",
+   "source": "한국경제",
+   "time": "2026-12-16T09:21:32+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "SK텔레콤, 순차입금 감소…목표가 상향-현대차",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UbG5HbE1hRFlYS3o4amcxb19LZWlMS3lCRkpObHlQQjBtOHNDV0JidGZndTUyRWhUczRwblZOSS1NSlBYQjJJRzZ3UWRHZGJEOUU4ZFlXLUhoS1J5WHo0bXo2Y0htT1A10gFuQVVfeXFMUHdRQld1UXNxbXhhNnptX0lHY3J6bjgtSl9KTkstZEFrX0NGY1RiNFl3NzZ2LW9CWEZFM2E4ek9uVVUtei0zNVBTOEd1ejUzNkpua3Blb2x3Qlo1UDk3TWcwOG5aMl94Z09DbTJSNnc?oc=5",
+   "source": "머니투데이",
+   "time": "2026-12-16T09:21:10+09:00",
+   "stocks": [
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "뉴온, 롯데중앙연구소와 기능성 표시식품 개발 맞손…MOU 체결",
+   "link": "https://www.etoday.co.kr/news/view/2661467",
+   "source": "이투데이",
+   "time": "2026-12-16T09:18:00+09:00",
+   "stocks": [
+    {
+     "name": "뉴온",
+     "code": "123840"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주]에이엘로봇, CES 휴머노이드 기대감에 11.01% 상승",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvdlMzalVJRFVHRzR1ZlcyTHkzaFJ0ZFpkYmRaNDVid2dJNzI4cWg5ZUJZLTZpT1hSUXlSUFBXMXJRRGxXb3h6RUNHSVlvZ0VpYi1LV1ptY0sxLXZUZUNVVXJzWk85OW1VOExWZ9IBcEFVX3lxTE1LVGdnVm1KZmg1RXlGUjB3ajJNQ0tRWVVvZUNEMkZfekt1N3VSNlVuOXZKZnhlVWZYSDExWjlfMjN6SUYwd2czUDRfZWxEanFXelQzaGg0aFQ0YURTbm02RVM3S0xMRVpkZFFVbXlNMlU?oc=5",
+   "source": "남도일보",
+   "time": "2026-12-16T09:17:49+09:00",
+   "stocks": [
+    {
+     "name": "에이엘로봇",
+     "code": "471800"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화투자증권 \"은행주 급락은 과도, 이익 흔들림 적고 주주환원에 하락 폭 제한\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52NEhTVk41N0k3X1IxbjA0WUo2VUJSSnY2YmxJa0xDVXJpb09ZSDZmMUhzZkNGQXFfMVJBb0MwZUJ2QnJJTGc0M3gtV3ZOQW1xM3FzUkFZQW9FUDdLWDFVeEdFNXpCUlVtUUVIM2pDMjNNOE0?oc=5",
+   "source": "비즈니스포스트",
+   "time": "2026-12-16T09:16:51+09:00",
+   "stocks": [
+    {
+     "name": "한화투자증권",
+     "code": "003530"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "루멘스바이오스 주가, 상한가... 이유는?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xSDI3Vm9LNi1tWlVGLWwxX1A0NHgtQV9hNGp4SjZNN3hwR0Rta3ZwZU1hQ25yZ2Q1WGk2SlJaOHhZMWdwajJEcHowaDlQTVpwRGQ0dFVpc1llZXVtUVJvdHhlVmZQSDZZNUE?oc=5",
+   "source": "금강일보",
+   "time": "2026-12-16T09:16:18+09:00",
+   "stocks": [
+    {
+     "name": "루멘스바이오스",
+     "code": "038060"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 고효율 적색 마이크로LED 기술 확보…루멘스바이오스 '上'",
+   "link": "https://www.etoday.co.kr/news/view/2661460",
+   "source": "이투데이",
+   "time": "2026-12-16T09:15:00+09:00",
+   "stocks": [
+    {
+     "name": "루멘스바이오스",
+     "code": "038060"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 유수홀딩스, 이틀 연속 상한가 이어 20% 급등…공개매수가 근접",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YZkJIZTEtWmNaRDFZbFhkMjgzSW9qekhLZ0JsNFNQb3JfNWdIdlkwTFpXWXFrbnFuRkZOeURWd0o2NXBTdVhZOGc3T1czLWV0b0gtdV9DMTY4Z9IBWEFVX3lxTE8zNFhaM1M4cGtOWTVUNHlTb3lES0NNNHFTLTg2amhmUjN0S0lSSDhqeHdCZVAzdmk4R05ZbUJ2VlhSeFBxamZVOE5CYU1BRlc1OWQ5Vm9mbmE?oc=5",
+   "source": "아주경제",
+   "time": "2026-12-16T09:14:43+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 제주항공, 항공유 가격 급락에 실적 개선 기대…6%대 강세",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/E7RXR76YI5ETHKGV2G75DXHI3Y/",
+   "source": "조선비즈",
+   "time": "2026-12-16T09:14:27+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화투자증권 \"은행주 급락은 신용위험 탓…낙폭은 과도\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1tdWxIYVJsVl9GNDNJaEhMWnFJNHg1U1pEMlB3a2otZFpEanJZRW9nc0djWnVMNEJ3UGhWWnVMeHd3NE5aMXNsd1VWbkZaZ3F3enpNNk9FYWdudXkzcU56azBCVm1xb0F3VE1hOTRKMTkzbFE?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T09:13:31+09:00",
+   "stocks": [
+    {
+     "name": "한화투자증권",
+     "code": "003530"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 엔비디아 52주 신저가…삼성전자·SK하이닉스도 약세",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ic3NnWk1JZEcyR19xbUhiSkxJbjNVNzNTN3JfUWV5VlJ4aXBHSWZMTlJJWjhTbnkzZHR6SnFNNlIyTUluOGV0MVpyLXM2LXZkSkgweUU1bmZYb3FLd3QzX0ZwMA?oc=5",
+   "source": "에너지경제신문",
+   "time": "2026-12-16T09:11:19+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "中 자본 품에 안기는 위메이드, 주가도 상승...위메이드맥스 15%대 급등 [주가동향]",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ycEcydDZKSG9ScmhjTDZLSE92QWlwSnpIS0pEdWpuQXkyZGhPdFdsd0dkYWptd1g1N0lNTXN0SExtRjk0NjVqRXRESS1wNkFRWlRHNllkR3JSMVJ2UTUw?oc=5",
+   "source": "조세일보",
+   "time": "2026-12-16T09:10:00+09:00",
+   "stocks": [
+    {
+     "name": "위메이드",
+     "code": "112040"
+    },
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "스마트레이더시스템 주가, 상한가... 무슨 회사길래?",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aRlNoVUpidGFOOUh4dHk1cDJtdVVSaF9vd0tJOE96TE5iR09Ib1VXU0l1NUhKYWxtbE5wTTBWYkVtNlR1TUlRQ3gzajJUa3RHMFhPbkYzVE9Xc0phbmU4dDZBSzJkSTZZbUE?oc=5",
+   "source": "금강일보",
+   "time": "2026-12-16T09:09:28+09:00",
+   "stocks": [
+    {
+     "name": "스마트레이더시스템",
+     "code": "424960"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "KB證 “삼성전자 주가 하락 과도”…목표가 60만원·배당수익률 10%",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96b1AzQlItU3Q5SEw0Rjh1ZlZZSE1aTGQ0eWluRkJuOFg2QWFrdFU1N1o2M3RyNlc3Vy13dlRtYnByZUtLSnlwUnJuenNDSVBUV0s0TzNicExFMTFYNkxkODVuX3I1Q0VFeXc1Mg?oc=5",
+   "source": "뉴시안",
+   "time": "2026-12-16T09:08:13+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 AI 반도체주 약세에 동반 하락",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2Qk1mOHAzdHBmLVRON25xVExsSWE3dzBXRS1ZWjc0MlE3ZnRLSjI0T1VCWmktYW1vc0QwZ3pqWl9XRDJ1MzN4eXZVRzFhTmR0TVd3Y2M3TWNsQQ?oc=5",
+   "source": "브릿지경제",
+   "time": "2026-12-16T09:07:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "“BGF리테일, 편의점 업황 바닥 통과…안정적 실적 성장”",
+   "link": "https://www.etoday.co.kr/news/view/2661447",
+   "source": "이투데이",
+   "time": "2026-12-16T09:06:00+09:00",
+   "stocks": [
+    {
+     "name": "BGF리테일",
+     "code": "282330"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 쿠콘-지역화폐 테마 상승세에 5.35% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93LXZjbmhiRXljOUh6T0lwXy1rVnllVGRlbG82T25xMGJ0SHQ3aVg0TUpvc2V5N2RvcGRyVENMN2U5VUFhUDQ1VDkzNDZBRV8wT2c?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:03:08+09:00",
+   "stocks": [
+    {
+     "name": "쿠콘",
+     "code": "294570"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "특징주, 웹케시-지역화폐 테마 상승세에 9.03% ↑",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAycmlRa2Q4bjRXN1BUNzZQRENWVjc5d2pmeHd5LXpULTloOURWdHcyR2JnVWJPLVp4Qi01X1JRTkt3dWpyWm5Yb2lTZXc5S3liM2c?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:03:05+09:00",
+   "stocks": [
+    {
+     "name": "웹케시",
+     "code": "053580"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "제주항공, 증권사 목표가 상향에 강세…4.77%",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13MnVVOHF6Z0F4R0lmMW9NZUl6RVdEbXRDMEtnOXVMY0lrampIVlNROHVjSkNEMF9FX1Y4OTllYXc0ZllCYW0tTWhzajZrSENfX2c?oc=5",
+   "source": "매일경제 마켓",
+   "time": "2026-12-16T09:03:03+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화오션, 중형 가스운반선 시장 22년만에 재진입…2척 수주",
+   "link": "https://www.yna.co.kr/view/AKR20261216038500003",
+   "source": "연합뉴스",
+   "time": "2026-12-16T09:02:52+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한투證 “코리안리, 이익 둔화에도 배당 성장…5%대 배당수익률 유지 전망”",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/6FORRUUO3ZFU5BFNN6MN4ME4AA/",
+   "source": "조선비즈",
+   "time": "2026-12-16T09:01:43+09:00",
+   "stocks": [
+    {
+     "name": "코리안리",
+     "code": "003690"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "광무, 50억 규모 자사주 추가 소각…누적 150억 돌파",
+   "link": "https://view.asiae.co.kr/article/2026121608594507028",
+   "source": "아시아경제",
+   "time": "2026-12-16T08:59:45+09:00",
+   "stocks": [
+    {
+     "name": "광무",
+     "code": "029480"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "비스토스, 분만감시장치 3종 유럽 MDR 인증…해외 진출 본격화",
+   "link": "https://view.asiae.co.kr/article/2026121608555489066",
+   "source": "아시아경제",
+   "time": "2026-12-16T08:55:55+09:00",
+   "stocks": [
+    {
+     "name": "비스토스",
+     "code": "419540"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "제주항공, 항공유 가격 하락에 이익 개선 기대…목표가↑-한화",
+   "link": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219471",
+   "source": "인포스탁데일리",
+   "time": "2026-12-16T08:55:33+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "한화",
+     "code": "000880"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자, 과도한 주가 조정…내년 배당수익률 10% 기대-KB",
+   "link": "https://www.infostockdaily.co.kr/news/articleView.html?idxno=219470",
+   "source": "인포스탁데일리",
+   "time": "2026-12-16T08:55:33+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한화오션, 22년 만에 중형 가스운반선 수주…선종 다변화",
+   "link": "https://www.etoday.co.kr/news/view/2661403",
+   "source": "이투데이",
+   "time": "2026-12-16T08:55:00+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KB證 “삼성전자, 주가 하락 과도… 내년 10% 배당 매력 부각”",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/IKYOOMV76ZD7ZH2JXKQLYDW2WQ/",
+   "source": "조선비즈",
+   "time": "2026-12-16T08:53:20+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "BNK證 “SK스퀘어, SK하이닉스 배당 확대 수혜…내년 주주환원 대폭 늘 것”",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/GY4NQAUWENE2DMV463QJUUXJNY/",
+   "source": "조선비즈",
+   "time": "2026-12-16T08:49:59+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "“삼성·현대차·LG 총출동”... 로봇株, 세계 최대 IT전시회 CES 앞두고 강세",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/ME3DCOBVMEZTAZJRGE4WEY3DGU/",
+   "source": "조선비즈",
+   "time": "2026-12-16T08:47:02+09:00",
+   "stocks": [
+    {
+     "name": "LG",
+     "code": "003550"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화증권, 제주항공 목표가↑…\"항공유가 급락·이용객 견조\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216033300008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T08:46:37+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "삼성전자, 美 5위 주택 건설사에 가전 독점 공급…B2B 공략 확대",
+   "link": "https://www.etoday.co.kr/news/view/2661412",
+   "source": "이투데이",
+   "time": "2026-12-16T08:46:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한화투자證 “제주항공, 항공유 급락·이익 가시성 확보… 목표가 1만5000원”",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/YJMR5YW5Z5BKLPJQWRIEFJKN6I/",
+   "source": "조선비즈",
+   "time": "2026-12-16T08:42:48+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "\"SK텔레콤, 앤스로픽 상장 후 과도한 주가 하락…목표가↑\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zeUpCSXFqRDM4dW0yRHAzRGVoNnVuNDkyMEdrN2hCdks5RFJrbjF0LWRtUEVjUXdCNTl6Zkl5cVh3eDlYR3dESVE4T2pyYmFGT00zaF94SkdlQQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "2026-12-16T08:42:03+09:00",
+   "stocks": [
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "카카오페이 주가, 거래량 1.9배에 주가 하락",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZjdwSmdFQTRUaW5QejBnYmNxUVNrYUdibHV3YTlzLThOTnp1cnp6Rmw3MGVkekJyNVltT2dFeXRibXd2MklrMm44bzhnVjZaMnlvMGV6cldoWjBqU0RLQ2E2WlBCc3E3WVJULU5LMHRUMkJ0QWQ4bElKS3J5T2VmMVZEaWRsRTA4Mm0xX1hsRWQxVDMzaTBZVDNqaDBsSzU2c3ZWRzBuRlFnT0RqdHVQS1ljamFXckxMb2lfMjVncmtDQjk4ZFYxNmt4bDBEYUZvVXQxNUpkU3h3UkxsRkFsNkZ6YnRMY1p2UEQwdFB1UU1vMUZWX3NEMlZKUkVteXRVMVJDRVJhREtFUUNsMUFYRV9jdVZlcTA?oc=5",
+   "source": "티스토리",
+   "time": "2026-12-16T08:41:27+09:00",
+   "stocks": [
+    {
+     "name": "카카오페이",
+     "code": "377300"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[리포트 브리핑]HD현대일렉트릭, '초고압변압기, 발전기 국내 신공장 투자(공시) + 미국 복합 사업장 투자(언론보도)' 목표가 750,000원 - LS증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16ZGtuRWtmaWR1LUFEMkVfYzdzanFiRmVUWko3Z1hVMTZCWXZzVERQSjFMRmVTUDhmQmRtTXpUX1p5YTd5SEVaSGRCMVg3ZjJHSlhyX2hqZXlDTEJU?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T08:39:00+09:00",
+   "stocks": [
+    {
+     "name": "HD현대일렉트릭",
+     "code": "267260"
+    },
+    {
+     "name": "LS증권",
+     "code": "078020"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "머큐리, LG유플러스에 126억원 규모 와이파이6 공유기 공급",
+   "link": "https://www.etoday.co.kr/news/view/2661401",
+   "source": "이투데이",
+   "time": "2026-12-16T08:35:00+09:00",
+   "stocks": [
+    {
+     "name": "머큐리",
+     "code": "100590"
+    },
+    {
+     "name": "LG유플러스",
+     "code": "032640"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[리포트 브리핑]제주항공, '여전한 업사이드' 목표가 15,000원 - 한화투자증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rTnlLNlk2LUwyaHc2OTkxd00wX09mTW9aRmh2NEpka0hvT29BazlZYkVGMnNmOWxWWjJCbWJOamd5c1RfSlBySEZmU1lqdm1jcUEzYVJUUVlGWkRo?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T08:31:00+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "한화투자증권",
+     "code": "003530"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "“이마트, 할인점 넘어 부동산 개발·운영 확대”…목표가 10만원 유지",
+   "link": "https://www.mk.co.kr/news/stock/12235265",
+   "source": "매일경제",
+   "time": "2026-12-16T08:29:44+09:00",
+   "stocks": [
+    {
+     "name": "이마트",
+     "code": "139480"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "머큐리, LG유플러스와 126억 공급계약…통신 3사 거래 기반 확대",
+   "link": "https://view.asiae.co.kr/article/2026121608291849327",
+   "source": "아시아경제",
+   "time": "2026-12-16T08:29:18+09:00",
+   "stocks": [
+    {
+     "name": "머큐리",
+     "code": "100590"
+    },
+    {
+     "name": "LG유플러스",
+     "code": "032640"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "쿠콘 주가 20일 평균 거래량 대비 2.2배 급등",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNWC1zdmE4WXlvRTJRYm1mX01SLV9MTnR2WVdzRW9QNFN2b0xUdTVlM2taWU5ndFdnZnVaWjA4SWRZc0pjVnVMRlNtbXFXZVJJZFUxemJreFhSVjlnM2d0Wk1pdlJtQXoxd05jckl6VktYaUJkbFlESmhyeXNJR1FUek9uWXZYWWV5eEVESkJsbHpYR01MVmlmRlRJblY2ZkpBdkExc2F4d1NmcWhfOVI4R19QLTZycnlMcHdIdWVybHVGbzF0c0Q3U2tmTnZuc2tKYXJqRFI0T2VvWXlKcExlNklNZndrT1paT3hfRnUtMEVjWWp1NHR6b2JJbXZsaUdFVW90YWU5ZXNVOWpQdS03aw?oc=5",
+   "source": "티스토리",
+   "time": "2026-12-16T08:29:06+09:00",
+   "stocks": [
+    {
+     "name": "쿠콘",
+     "code": "294570"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[BioS]넥스아이, ‘TCTP 면역항암제’ KDDF 우수과제 “선정”",
+   "link": "https://www.etoday.co.kr/news/view/2661394",
+   "source": "이투데이",
+   "time": "2026-12-16T08:29:00+09:00",
+   "stocks": [
+    {
+     "name": "넥스아이",
+     "code": "493410"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "프레스티지바이오파마, PAUF 항체 기반 면역조직화학염색진단 기술 국내 특허",
+   "link": "https://view.asiae.co.kr/article/2026121608274344703",
+   "source": "아시아경제",
+   "time": "2026-12-16T08:27:43+09:00",
+   "stocks": [
+    {
+     "name": "프레스티지바이오파마",
+     "code": "950210"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한투증권 \"BGF리테일, 실적 안정성 부각에 주가 흐름 양호할 것\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216029000008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T08:26:48+09:00",
+   "stocks": [
+    {
+     "name": "BGF리테일",
+     "code": "282330"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KB증권 \"삼성전자, 10%의 배당매력…목표주가 60만원 유지\"",
+   "link": "https://www.yna.co.kr/view/AKR20261216028200008",
+   "source": "연합뉴스",
+   "time": "2026-12-16T08:26:08+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한화투자증권 \"제주항공, 항공유 급락에 이익 가시성 확보…목표가 상향\"",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDUzNvcWQ4UW5LcXhNQjBTVS1tajlrbWRYSGx6M3l0bnNPTGtsaTJUNTh2WkZSSm5ObnlTLWRkODZoQ0JBa0ZiaUtfdmRNcHpVM1R5TVRvcmV1b1M5aUt1VUhueVh3aVlKWVZfRllZdGdPbjg?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-16T08:23:39+09:00",
+   "stocks": [
+    {
+     "name": "한화투자증권",
+     "code": "003530"
+    },
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[모닝 리포트] 제주항공, 항공유 급락에 내년 실적 상향…목표주가 1만5000원",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94S1ItbkZ4UEFrQnNEWVF6YnJmZ2VqdHNHQ1dobXdDODM1R0FHZGJhb18zVVRPbE1JNV9aUWR2cV9zTUprV25RNW90NmlhRTAwLXQtLUd6OTk3LU1w?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T08:23:00+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[오늘의 증권가 콜] 제주항공·현대차 목표주가 희비 엇갈려…중견 건설사, 시멘트도 줄하향",
+   "link": "https://www.hankyung.com/article/202612162508i",
+   "source": "한국경제",
+   "time": "2026-12-16T08:19:42+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "위메이드맥스 주가 7.3% 급등, 거래량 1배 증가",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQMGk1OU4zWGVieEplelh6VmJ2REdLclRtZnVrcnkta19JQUxReDJjNzVfaHRLd09WbnAwSEIwT1dPOEdGYzM0N0VReTFlM1JPcTd1cmRGUnlpM3I1aVZuUnFiUEVLOUZRMTZjbHRhSWEtLUJ3Q3d4Ml9wbWlnTmtmeV9sWkxrZG9GQkNfYThVQ285WUxGYk1zUFNOMmhDYkg3dE9GNkRFTC0yUzRHZ2k4ZFRNeG5ta1cwbHViQjBMQnc5ZmFkRzdiSERRV2p2cXotbHdMQkFvYnZZMmtJNmkzazBHRmZPWVBQSy1EVTlWQWpEaVhBcHBoTlBvM28tSWlCNmpLUEVrNGJJVV80OEwyM09LRlpZOHA5WlE?oc=5",
+   "source": "티스토리",
+   "time": "2026-12-16T08:16:50+09:00",
+   "stocks": [
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "고려아연, 美 제련소 기대와 재무 부담 공존…목표가 150만원 유지-신한",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01931926645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T08:16:06+09:00",
+   "stocks": [
+    {
+     "name": "고려아연",
+     "code": "010130"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한화證, “제주항공, 항공유값 급락에 실적 기대⋯목표가 1.5만원↑”",
+   "link": "https://www.etoday.co.kr/news/view/2661371",
+   "source": "이투데이",
+   "time": "2026-12-16T08:11:00+09:00",
+   "stocks": [
+    {
+     "name": "한화",
+     "code": "000880"
+    },
+    {
+     "name": "제주항공",
+     "code": "089590"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[오늘의 증시일정] 대한항공·아시아나항공·앱튼 등",
+   "link": "https://www.etoday.co.kr/news/view/2661377",
+   "source": "이투데이",
+   "time": "2026-12-16T08:10:00+09:00",
+   "stocks": [
+    {
+     "name": "대한항공",
+     "code": "003490"
+    },
+    {
+     "name": "아시아나항공",
+     "code": "020560"
+    },
+    {
+     "name": "앱튼",
+     "code": "270520"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "신한투자證 \"고려아연, 4분기 실적 부진에도 3월 주총 모멘텀 주목\"",
+   "link": "https://www.etoday.co.kr/news/view/2661375",
+   "source": "이투데이",
+   "time": "2026-12-16T08:07:00+09:00",
+   "stocks": [
+    {
+     "name": "고려아연",
+     "code": "010130"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[증시키워드] 반도체 약세…레인보우로보틱스·안랩 등 로봇·보안주 급등",
+   "link": "https://www.etoday.co.kr/news/view/2661373",
+   "source": "이투데이",
+   "time": "2026-12-16T08:06:00+09:00",
+   "stocks": [
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810"
+    },
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[전일 주요공시] 계룡건설·올릭스·효성 등",
+   "link": "https://www.etoday.co.kr/news/view/2661369",
+   "source": "이투데이",
+   "time": "2026-12-16T08:01:00+09:00",
+   "stocks": [
+    {
+     "name": "올릭스",
+     "code": "226950"
+    },
+    {
+     "name": "효성",
+     "code": "004800"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "글로벌텍스프리 팔고도 이어지는 인연… 문양근, 인수자 회사에 50억 투자",
+   "link": "https://biz.chosun.com/stock/market_trend/2026/12/16/HPME2TVBVRFUREMFTI4WZ6DTXM/",
+   "source": "조선비즈",
+   "time": "2026-12-16T08:00:00+09:00",
+   "stocks": [
+    {
+     "name": "글로벌텍스프리",
+     "code": "204620"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "\"제주항공, 항공유 급락에 내년 영업익 두 배 전망…목표가↑\"-한화",
+   "link": "https://www.hankyung.com/article/2026121624756",
+   "source": "한국경제",
+   "time": "2026-12-16T07:59:20+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "한화",
+     "code": "000880"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "주가 반토막에도 이익 전망은 상향···삼성전자에 쏠리는 증권가의 눈",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IY1N0WEk0Ti1sSTY4Nkd1ZlZqeWVzZE1tNGNGYUFxSS1YRzJrUkVieWlSRVd6ME5wYUk3dTB2MkE4bHYtS1p0UFliVjFQV3gwOU0wS1JFVEtpY2lNZC0zV2JYWWJOb3lSM1Z3MA?oc=5",
+   "source": "스마트비즈",
+   "time": "2026-12-16T07:57:08+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[전날 애프터마켓] 위메이드맥스·래블업 급등…삼전 반등·SK하닉 하락",
+   "link": "https://www.etoday.co.kr/news/view/2661367",
+   "source": "이투데이",
+   "time": "2026-12-16T07:57:00+09:00",
+   "stocks": [
+    {
+     "name": "위메이드맥스",
+     "code": "101730"
+    },
+    {
+     "name": "래블업",
+     "code": "0147B0"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "제주항공, 항공유 가격 급락에 실적 개선 기대…목표가↑-한화",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01784326645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T07:56:01+09:00",
+   "stocks": [
+    {
+     "name": "제주항공",
+     "code": "089590"
+    },
+    {
+     "name": "한화",
+     "code": "000880"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KB證 “삼성전자, 내년 배당수익률 10% 기대⋯美 고배당주 웃돌아”",
+   "link": "https://www.etoday.co.kr/news/view/2661363",
+   "source": "이투데이",
+   "time": "2026-12-16T07:56:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "\"연말 배당락, 결산배당이 변수…91%가 삼성전자\"-대신",
+   "link": "https://www.hankyung.com/article/2026121624576",
+   "source": "한국경제",
+   "time": "2026-12-16T07:55:22+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "“한화오션, LNG선 수주 잭팟…실적 개선·가격 협상력 ‘두 토끼’”",
+   "link": "https://www.mk.co.kr/news/stock/12235244",
+   "source": "매일경제",
+   "time": "2026-12-16T07:54:56+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "\"반토막 삼성전자, 배당은 역대급?\"…고수가 던진 조언 보니",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01758086645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T07:50:26+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "한 달간 주가 반토막 난 삼성전자...\"저평가 구간\"-KB",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYllZMXVtSDRSU2F6Zk5mYmtGZFZoQzlqWkpqX19EU0xIUXU0b3BuZ3dfSE9JRGVnYlJpcU4yMFdhYnpCcjRJRGtCNWFIWDdYa0FudGN4UkRreDJmM3VibzVhUklNQzItUFZXandleDNHb3BkNmc5VGJ5X2Jac2hUcQ?oc=5",
+   "source": "이데일리",
+   "time": "2026-12-16T07:50:26+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "SK케미칼, 본업 실적 반등에 주주환원 확대 기대-DB",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01722006645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T07:43:58+09:00",
+   "stocks": [
+    {
+     "name": "SK케미칼",
+     "code": "285130"
+    },
+    {
+     "name": "DB",
+     "code": "012030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "\"HK이노엔, 日 소화성궤양용제 등 글로벌 시장 진출 본격화\"-대신",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01699046645679176",
+   "source": "이데일리",
+   "time": "2026-12-16T07:38:59+09:00",
+   "stocks": [
+    {
+     "name": "HK이노엔",
+     "code": "195940"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "국제유가, 수요 둔화 우려에 하락⋯WTI 1.86%↓ [상보]",
+   "link": "https://www.etoday.co.kr/news/view/2661346",
+   "source": "이투데이",
+   "time": "2026-12-16T06:38:00+09:00",
+   "stocks": [
+    {
+     "name": "상보",
+     "code": "027580"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "에이치PE, 아이티엠반도체 인수로 1호 펀드 소진… 내년 흑자전환 목표",
+   "link": "https://biz.chosun.com/stock/market_trend/2026/12/16/UDKQF7DYZVEKPGEEPF56ZS4KEU/",
+   "source": "조선비즈",
+   "time": "2026-12-16T06:00:01+09:00",
+   "stocks": [
+    {
+     "name": "아이티엠반도체",
+     "code": "084850"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "쓰리빌리언 300억원 메자닌 전환가 낮추자… 기관 물량 26% 불어, 지분 희석 우려",
+   "link": "https://biz.chosun.com/stock/stock_general/2026/12/16/A76G7HU6ZFFK7L7D3U4JW543EY/",
+   "source": "조선비즈",
+   "time": "2026-12-16T06:00:01+09:00",
+   "stocks": [
+    {
+     "name": "쓰리빌리언",
+     "code": "394800"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "\"하이브 급락, 당황스럽다\"…주가 떨어졌는데 깜짝 전망 나왔다 [종목+]",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oRkRWbWF0dzlyYXdRTFdxUkJwajVGOUVEbXRqcExyQ0VrNVYyTFgwNWJiS05Jb1NCczdvTWs2Rl9fSFZtWG9pV3R5NFM4Rnl4c3k0a0cyZWl3LWRVZlV1SHhqNWtDYUph?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-16T02:30:14+09:00",
+   "stocks": [
+    {
+     "name": "하이브",
+     "code": "352820"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "더즌, 거래량 1575만주로 상한가 마감",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56aXlzaE45bW5GQVlRejluRXlPUUh0LUhJOFpXTzFlR0hseUg0Y0lSSnVhc05XcktVMGxhOEthWG1oai1sbGg4aWhnQTNWRzRSYkxlV3pCVnlhNll6UnNMLTZ0Y0lxQQ?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-16T01:53:27+09:00",
+   "stocks": [
+    {
+     "name": "더즌",
+     "code": "462860"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "웹케시, 거래량 73.5배 늘어…상한가 8460원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1WGJ4cFZUWUpweU0xVENobXR5R2pBVG1Zc0hpOUo3a0N4X19kTl9TazNKVEJSY2ZyS3dlc3ExdW1tRGhBZk1LS0EwdUVyVDhDQjhrY25aaE9PanVvWEt3RHdOdFp5Zw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-16T01:40:07+09:00",
+   "stocks": [
+    {
+     "name": "웹케시",
+     "code": "053580"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "오리엔트바이오 상한가 마감…4거래일 연속 상승",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NSHJsNWNoRm84UkNIaVJFcXBYaUdMNWZRcGk3RmpVYWttNU1teU1ybGI2LTF0YVhpaU5yeTUtak5EcEdyVFNGQ0xfRk9nU3BRWHBfMkxxb0xlYTc1Nk9yN0JqN3VSZw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-16T01:28:56+09:00",
+   "stocks": [
+    {
+     "name": "오리엔트바이오",
+     "code": "002630"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "쿠콘, 상한가 3만5350원…4거래일간 59.59% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90ZFhCMHd5UTV1TlhnOElUVkt0U1VFUmxpTGk3c1dRTWRhcjUtSWhNaVVlN2RDR3FIR1ZTSzdiS1lCcnVIUjFaejMtSktaRW9jaHZnT3JDWm5RR0dUb2ZZQUMzTk9RZw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-16T01:13:16+09:00",
+   "stocks": [
+    {
+     "name": "쿠콘",
+     "code": "294570"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "KG케미칼, 30억원 자사주 매입…주당 200원 배당",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNGxjYU9rbnhQWEstNU5QRHhtbnMzUWYyWUNGcU1ITGhvQ2ZFTUMxMjg5SmhOdDh3TmxzTk9qUFgzR3htQ21zalV5cDYzb2xpNHRSMmF3NlJLZF9FV1RpdFpxc25ldw?oc=5",
+   "source": "비건뉴스",
+   "time": "2026-12-16T01:05:40+09:00",
+   "stocks": [
+    {
+     "name": "KG케미칼",
+     "code": "001390"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "마이크론 주가 상승·SK하이닉스 ADR 하락…엇갈린 이유는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ibGdYU0FQenJWTGdNUlZRRWxSQzFiNHAyc3NVUXE3TER1aEhZWFBZVnotcXhMa0tsaGJzQ0VoRmxscy14cGVnSXY4UjlrVFM0TXFCVUVNbjlid29VU1FmLWNxYlMyM1JwNWFQOThqU2Ywdw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-16T00:15:05+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "두산에너빌리티 주가, 코스피 급락 속 1.6%↓…향후 흐름은?",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1M0tVX3NOM3Rrd2pzblhVVTNrTFdWd2JhQlZhOU9CaktObEF6eDlOWnl6djJKdGk2bEo0LUZIRjliZ0NnZzNDWlJMMzVnTy04R1ZJdi1FQ1FZOF9IMjhMTEpIWDB3NVBS?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T00:01:00+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  }
+ ]
+}
