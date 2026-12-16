@@ -1,6 +1,6 @@
 {
  "label": "12월 15일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-16T01:38:11.769679+09:00",
+ "updatedAt": "2026-12-16T12:19:28.782711+09:00",
  "items": [
   {
    "title": "'국회의원 재산' 1위 안철수, 4000억 더 늘었다…안랩 주가 폭등",
@@ -67,6 +67,48 @@
     {
      "name": "위메이드맥스",
      "code": "101730"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "썸에이지, 투자위험종목 주가 상승 시 매매거래정지 예고",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFByX2o1UWZHb295ZUhnVGhtZW1hQ2dJdDZMUzAtNGZwWEl6eWJwTFRDSUhxMVpTaHA4dnpUN0dzWXRjdzYzZGhGWlFZV3NJYlJWbjRUV0Rtb2twT1BOY3lrVzlIVi0zYUthYkFjLTM3elJGZw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T20:11:58+09:00",
+   "stocks": [
+    {
+     "name": "썸에이지",
+     "code": "208640"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "대성하이텍, 투자경고종목 주가 급등 시 매매거래정지 예고",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9FWl9wUTI1X2J6dl9UdjlzcTBXbTRpcEM4Y2pkSUduWlhUdXBlb2YzZXN5NXVwSVE4S0YxZ01rckxGNXNmYTBQR3liQ2Ywb0t2VEdQakpCZzZ3OFNLWno3XzJWRkc4X05fYnFGeElFaXNoUQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T20:11:41+09:00",
+   "stocks": [
+    {
+     "name": "대성하이텍",
+     "code": "129920"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "에이엘로봇, 투자경고종목 주가 상승 시 매매거래정지 예고",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQdG5aa1FkSGF2ckdPeG1Fc205bmhkU09vVFl2TFl4dkxJVllKZUpGVUJCUHU3X21JZENEYXpUOXp1R1pqTnltUnNtS0tLcVRieGVGQV9QR0pYVEdnTXVVZXFJM3JndkhKT055TUY2RGlKQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T20:11:24+09:00",
+   "stocks": [
+    {
+     "name": "에이엘로봇",
+     "code": "471800"
     }
    ],
    "thin": true,
@@ -501,6 +543,20 @@
    "dir": "none"
   },
   {
+   "title": "\"삼성전자, 올해 영업익 204조 전망…목표가 25만원으로 상향\"-NH",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sRjdDQ25fWEFjMTNKWFZvZ1hsMm4wcEZscmVpWXhiZ0c5aHZlbDAtVlBnMDNuZ0NlZ3BBUGctQnEwSEx4M0VhNzRiSExTRXhqV212bkhQdmQ1bVhyWUFvZ3JTb2pBVGF0?oc=5",
+   "source": "TradingView",
+   "time": "2026-12-15T16:24:47+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 코나아이 21.75% 급등…한준호 테마주 거론",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GRWI1eUQ1dld0RjNocWRGbmZJb2FxSTE2ZGVfcnhHcm1BRTNMRGhjV2pTU056MnloeGxQT3VuZDhUTnBxQWRrdE5RRkRKaXlQRGVzU250aDVBWGlfdDluaS13S1lseDBo?oc=5",
    "source": "자본시장뉴스",
@@ -933,6 +989,20 @@
    "dir": "up"
   },
   {
+   "title": "마크로젠 주가 장중 20% 급등…동형암호 소식에 왜?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCU0w1Z1BfRzdWWEdzbUdqUlBtWmxhN0IzLXlGX212S3c4MXVSUkpfbEtUVTB2SmRBRGFXeHpRWkYzQ1d6LXNvVUh2aHJwLUZmclBsUGZQT1pQOW5SalJxVkp4LXh0YWNIeVVwWjBjM0RHQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T14:56:22+09:00",
+   "stocks": [
+    {
+     "name": "마크로젠",
+     "code": "038290"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "BTS, 매출로 비욘세 넘었다…“하이브 주식 지난달에 줍줍할걸”",
    "link": "https://www.mk.co.kr/news/stock/12234634",
    "source": "매일경제",
@@ -979,6 +1049,24 @@
    "dir": "up"
   },
   {
+   "title": "쿠콘 주가 22% 급등…웹케시·더즌까지 오른 이유는?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LaHd6dkIzX2I5UmdQNkJqejZ5OEFld1pUZUpKYm93UlE4cFo1NlhvdVA1VTVReEFsaktFUy16MkpiYUpIelFpa0dGakJKRmFGNExlcnJLdFl4dnMtY2RKS0RremQ5Ym9EejAzSEZTTzVaQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T14:40:20+09:00",
+   "stocks": [
+    {
+     "name": "쿠콘",
+     "code": "294570"
+    },
+    {
+     "name": "웹케시",
+     "code": "053580"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "“진짜 끝난거야?” SK하이닉스 -6% ‘와르르’…삼전 ‘시총 1000조’도 깨졌다 [내가샀다]",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vMFBGMzhyeEhncXhSNU9NUnZGYzFjWDhHaUZDbXBlRi02WEVlYm05YjllMnJ1cFpHUHhlM2UwNkswNktPLUNPV0NNMVBvbXBNdXlzQ0FWWQ?oc=5",
    "source": "서울신문",
@@ -1009,6 +1097,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "대한항공 주가 7.9% 급락…52주 신고가 하루 만에 왜?",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWldlTnBHZU01NWZvUGNIWWRZbXFiZFhOU0Fqd0hFV3pFUGlRQ0NqY0hOX20yMDdJY1FFYWl0VVFuNkYtZjN1LU5BeVlYWTJFUE5kWlZzbUhhMFZmUmZSSWkzRjBZQWhSZ2ZaRDRKNFJ5Zw?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T14:29:44+09:00",
+   "stocks": [
+    {
+     "name": "대한항공",
+     "code": "003490"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "특징주, 다날-전자결제/전자화폐 테마 상승세에 5.56% ↑",
@@ -1359,6 +1461,24 @@
    "dir": "down"
   },
   {
+   "title": "매드업 주가 24% 급등…메타·네이버·카카오 수상, 실적은",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YZU4xRUh1NVdLVHh5LTBiYXd4OUdyVFlrVmVlblZXU1FGMVV6b1lRdkU2dmlZSnZSOHZaMDZQLVJGd3FHZTllbXdsS3YwZ19GaURNaWtYMEdSNTBPZG8xdEZudHFjdTNXQ0VQN0FOdlJEQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T12:59:45+09:00",
+   "stocks": [
+    {
+     "name": "매드업",
+     "code": "0039P0"
+    },
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "삼성전자 장중 2%대로 낙폭 확대…12거래일만 시총 1천조 하회(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261215043151008",
    "source": "연합뉴스",
@@ -1385,6 +1505,52 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "KB금융·하나금융지주 주가 급락…은행주 배당·자본규제 변수",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0bEh6TWRGS051QmpIYWdxYXU1bVFxUzlnNF9lM0o0X1JhSEVndno3UFBMMlQ2MFJEdG84bGxIWE4yUklscmZuVUY0RkNjQTlkU3ZLbHB0NUIwOG0wRHJIdnYwRVJCRHZocUFDYXJaRTh5UQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T12:34:55+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    },
+    {
+     "name": "하나금융지주",
+     "code": "086790"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "국민연금, 롯데쇼핑 주식 434억원어치 팔았다…지분율 10% 아래로",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RdENhT0FqY0dISmJldzB1UV9hTXkzbFl0TzNBekt4RFVNRHU5UE1HeWNVTldZT0NwTDBScGszNmUyRmNWZ2JCaUdqX29ONzBOUXY1NElvYmF0d3RSMnUzajNfTm9nUdIBakFVX3lxTE1BRUIxUHMyYlc5WG9rNzRkLUZSZnR3VkFLYWNzeGNha2lRSTdxVFFkYWFCZ0FFOXJUQXQ2WE4xT3l6OG91cU5VVU81TExmRG1MR2RvU1d4ZzlocldpbzJkLVdOOVZSQzNFNGc?oc=5",
+   "source": "센트럴경제",
+   "time": "2026-12-15T12:32:59+09:00",
+   "stocks": [
+    {
+     "name": "롯데쇼핑",
+     "code": "023530"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "안랩 주가 1%대 하락…보안주 급등 하루 만에 혼조",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zbzVrTUZtNGRueFJ0ZWFlWVFSczhQWUExRUFQR0FKaG9YWmh2OGdyeGN0LVB3RlBPbG9vbkc4by16ZndBdVpkdEt6eTdXemlObFdtM3l5LVN3STRxZkoxWVlrVDI0Y1gzZndhbGNLXzhRQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-15T12:24:09+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "[특징주] 아이오케이이엔엠, 이틀째 상한가…CB 53억원에 매각해 운영자금 확보",
@@ -1505,6 +1671,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "[특징주] 유수홀딩스, 공개매수 효과에 이틀째 상한가…1만3000원 향해 질주",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSVUtiamNZZFB5YTZVV3o2U0IzMmY2RUZtZjh0ejFhTEVLOEhEb2NlQnFTRUJhSmp6TXVxWkpBbG9tNTAxWURxdmFUVFJVU3pZbkxmUnJmTVk3emJuX1RZX2VFTXV1Snl1VVE?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-15T11:07:20+09:00",
+   "stocks": [
+    {
+     "name": "유수홀딩스",
+     "code": "000700"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[특징주] SK하이닉스, 20조 자사주 매입 종료 앞두고 4%대 하락",
