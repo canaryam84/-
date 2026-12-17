@@ -1,6 +1,6 @@
 {
  "label": "12월 16일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-17T18:55:51.155352+09:00",
+ "updatedAt": "2026-12-18T03:45:00.118742+09:00",
  "items": [
   {
    "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
@@ -297,6 +297,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "삼기, 휴머노이드 로봇 프레임 추가 수주에 코스닥 상한가",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QSXpkUHhNSW51NThLVXJ5elhUZlVyUmdYci02ZTdQUi0yYnVJcGlTb1NnbmdyaE1sS1NWemwySGRnakJyTUFvUmdtemVlNjdhdThTbFl3SnRLR0ZXbGNVd3QzQjM?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-16T17:26:00+09:00",
+   "stocks": [
+    {
+     "name": "삼기",
+     "code": "122350"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등",
@@ -3481,6 +3495,24 @@
    "dir": "up"
   },
   {
+   "title": "[리포트 브리핑]SK텔레콤, '높아진 투자 매력' 목표가 122,000원 - 현대차증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44R0pvcVA4MVhHNk94bHAxcUdCd0lWSEp0M2l2dW1LVTMtUXd5LWRCZjZtVlFTUjE4eFNjYy1Bell2VGVxOWlUT3R5ejNJb2s3bktHVEo5eGhXWHYw?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T08:42:00+09:00",
+   "stocks": [
+    {
+     "name": "SK텔레콤",
+     "code": "017670"
+    },
+    {
+     "name": "현대차증권",
+     "code": "001500"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "카카오페이 주가, 거래량 1.9배에 주가 하락",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNZjdwSmdFQTRUaW5QejBnYmNxUVNrYUdibHV3YTlzLThOTnp1cnp6Rmw3MGVkekJyNVltT2dFeXRibXd2MklrMm44bzhnVjZaMnlvMGV6cldoWjBqU0RLQ2E2WlBCc3E3WVJULU5LMHRUMkJ0QWQ4bElKS3J5T2VmMVZEaWRsRTA4Mm0xX1hsRWQxVDMzaTBZVDNqaDBsSzU2c3ZWRzBuRlFnT0RqdHVQS1ljamFXckxMb2lfMjVncmtDQjk4ZFYxNmt4bDBEYUZvVXQxNUpkU3h3UkxsRkFsNkZ6YnRMY1p2UEQwdFB1UU1vMUZWX3NEMlZKUkVteXRVMVJDRVJhREtFUUNsMUFYRV9jdVZlcTA?oc=5",
    "source": "티스토리",
@@ -3547,6 +3579,24 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "[리포트 브리핑]GS건설, '동해 AIDC, 일회성 수주를 넘어 포트폴리오 전환의 계기' 목표가 41,000원 - 삼성증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mbEZJc0VkV0puYlBvWllLVUtrRnBjeloxTWF5YWp2VEc3VnFQT1NuTlVIczNuWlJ5VkR2YjloQS14TTZPc1JPNEptR19LLTRDRmx4bEpCcjllNGM0?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-16T08:31:00+09:00",
+   "stocks": [
+    {
+     "name": "GS건설",
+     "code": "006360"
+    },
+    {
+     "name": "삼성증권",
+     "code": "016360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "“이마트, 할인점 넘어 부동산 개발·운영 확대”…목표가 10만원 유지",
