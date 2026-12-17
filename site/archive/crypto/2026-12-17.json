@@ -1,0 +1,77 @@
+{
+ "label": "12월 17일(목) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -1.14,
+   "text": "-1.14%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJR1VnQlViS0xSU3ZuMmQxUXY4dG9JUWdzUzFmRk9hTjhZUk5OX0hVSWk4M3RiYjVNcWNoVW9QRTFkUDRYQkZrZUVoY0lZWVBJQUFGbTlzZG1VendrSUcwRE8yMkxRR1ph?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "프랙스",
+   "sub": "가상자산",
+   "pct": 74.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[인기 검색 코인 톱15] 비트코인 반등에 알트코인도 강세…프랙스 74% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE45cEh0Y3MyS21QYklNYWNmX1gyWmJhMFhTbWJCT0JJenMxbWVzSFhfRHRveU44ZFdNX0hTWHJFdm03cW41ZW8wU1BZVmE1UDEyd2Rucw?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-16T19:03:00+09:00"
+    },
+    {
+     "title": "[코인브리핑] 비트코인, 6100만원선 숨고르기…프랙스 42% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBuT3hyOTFlWWxQelZ4VlozUGtadXFWd0FhQmFhSmhGM0lFbU51UVlEUHVlejFWYmtpZEo2X2JQTGtWYUMtOWlIaEcxdnphT3JHdURPZnR1ZTNPLVMzdkE?oc=5",
+     "source": "아시아타임즈",
+     "time": "2026-12-16T17:49:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비토르토큰",
+   "sub": "가상자산",
+   "pct": 25.73,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "콘플럭스(CFX) 거래대금 603억원, 이더리움 앞섰다…비토르토큰 25.73% 상승",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1oTXUxeXhBRm9XYkZjcnRicUg0SnYyY3NGZEprYU1CMFEzLVpqRjJ5WjM4YlhvZFBrc09vLXFIWnFVaGNTc0ViMUp3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-16T13:01:16+09:00"
+    }
+   ]
+  },
+  {
+   "name": "롬바드",
+   "sub": "BARD",
+   "pct": 22.0,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "롬바드(BARD) 21.82% 상승…업비트 상승 종목 190개, 중소형 알트에 거래대금 몰려",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zN21VSHlJbXF1d1U4aTN4Y1JRQ3B0R3FFM3VZbWo0b0ZDS2NzdVoyWHZyY0tNbGkxSERqWWFWLXFab0psZ1ZKRXZB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-17T08:02:18+09:00"
+    },
+    {
+     "title": "롬바드 22% 급등·오오원익스체인지 17% 상승… 가상자산 시장에 무슨 일?",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fOE1uekp2c2pieG5ZVWs1Y1dKYl9BbTh1ZkZCdlowWUJhTTdUYXRSYmxHSEtRVHU4MXR2eDl6cDBpNnhCSmw4elFSb3NtWWtBdHgzZmM1VTc2NXdUMi1HNHk0Y2tYVjEzUWRIOHFUOVl2djDSAXdBVV95cUxPZ2NlSWRxdXJ0bW5sWVNyMFpLZmRtNDhYc243eXRhVXJydlBSNXlXMURpcks0QlhTX3hnWjJldVFkN1pnWlZGcGhDcWFGbklTSHlJeEcwdXhEWlA1VUFVRzQ0WGdpdTVmN2x5RU9oYnJwOVpNcWlocw?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-17T07:43:29+09:00"
+    },
+    {
+     "title": "약세장 거스른 팔콘파이낸스(FF)·롬바드(BARD) 20%대 급등…도지코인(DOGE) AI 결제 테스트넷 가동",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9aSzJaU3FGeHJWdUFyeGp1MFN4cGN5MWd3R3lPdWtTTEtyWTNxRFhCRHJnZk56Yi1abl85eFF4bEx1RVRTNW1LRFBwYkVBRU5TOEZRMDhEX1VDMWp5TnVlYXN5NWF0UQ?oc=5",
+     "source": "제민일보",
+     "time": "2026-12-17T04:23:38+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-17T18:28:15.832877+09:00"
+}
