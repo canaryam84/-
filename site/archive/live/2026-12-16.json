@@ -1,7 +1,25 @@
 {
  "label": "12월 16일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-17T02:40:21.167325+09:00",
+ "updatedAt": "2026-12-17T18:55:51.155352+09:00",
  "items": [
+  {
+   "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RM3pWNVFQLXZhTnlxM0lEcmtzQ00wdlFSYWxQRHB1bnEwdmtYZUNjM21DRi1ieEludnI2Ui1xZ0N4YWVuWkpNQVltRWlzemxuMjNoc0hIX3ZtRkd3R1pZUkE4dw?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T23:00:52+09:00",
+   "stocks": [
+    {
+     "name": "HLB",
+     "code": "028300"
+    },
+    {
+     "name": "HLB제약",
+     "code": "047920"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
   {
    "title": "[상한가 종목] 유라클-퓨런티어 이어 스마트레이더시스템 등 마감",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JcnB0czJlNXlONkhkQllyQXRiaXk5TmM1TkxVLVpTX2QycTU3WTFhaGF3ZTNJWUJwQ1V3NEhycTJSYmxfYnBFZl9CWkQzS0wxSUhHd3hDMmdZVUxra3h4OEk3dHlxZ0Y4ZWF6UWVn?oc=5",
@@ -1015,6 +1033,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "\"카카오게임즈 주가급락, 경영진 자본 배분정책 불신\"",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DaGRZTEJVMkU4OWota2JQb0tLeGVfVHpURDhCR0E1TU5GaFZKb1o1QUNzalBaZXA1ckJxSWd4dmEzZWRIY182T0lRUzI3NFlBeTk5eGU4TW03UkZNUEVXMnJsWk9BWW44OGc?oc=5",
+   "source": "중기이코노미",
+   "time": "2026-12-16T14:35:11+09:00",
+   "stocks": [
+    {
+     "name": "카카오게임즈",
+     "code": "293490"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "[ET특징주]스페코, 시총 미달 관리종목 지정에 하락세",
@@ -2356,6 +2388,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[속보] 컨텍 주가, 상한가 도달…코스닥 약세 속 급등",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1d0dGdXRTU2U1UVpfTnVKQzNicExSZXlyelBldzdJSHZqR3dzbGp0X3BQbEpEWnpqRE9oTzFrQWIxaDZad0RGOXowQ05GSVhsSE83eDlkTGZkeDEtNWVzbTM0SQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-16T09:57:11+09:00",
+   "stocks": [
+    {
+     "name": "컨텍",
+     "code": "451760"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
