@@ -1,0 +1,331 @@
+{
+ "label": "12월 18일(금) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": -0.06,
+   "text": "-0.06%",
+   "exact": true,
+   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5saUxNckRXX3g2T3VjX1dqcG1XT0UxaG40VkExWDBGYmVLQkNCc0Z3SzZ2Ynlqdi1Jb044Tzg0VkJEbExsb3ZSNGU3NmVEX1Z2dlVMYWZnam41Uk3SAWBBVV95cUxOdGh3WlQ3aTJmYnlVOXFsZ0lnSXl3SGtab2YtZGdlTWtxNGNWUGt0XzYxZUVpRGozRFJFV19DUG1RS001Z3BfWWRMVjNHQ2FSUms1Sy1nUDRsaXo0clBNc1A?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": 0.47,
+   "text": "+0.47%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54U2lQZlJfM3RGWWhJTm92dlF3cFh5X2hsNEFxQ1l0eHdNTG14YmZwRHItNi1YWmJyRlpQYm0yZlFKY3dmLWk4YUZtSkpwbkxqcmlKSjlQWHFHMkc4YUlJY3hRZnh5M1E?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "아이엠비디엑스",
+   "sub": "코스닥 · 461030",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[특징주] 아이엠비디엑스, CT 폐결절 위험도 가르는 혈액분석 기술로 상한가",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDa3ptdUtyb01UckllLTR2VDhGNVdRQm5NZTJfaGl5RVRsa185ZU1KZ0dsdVh2M1RISGFFRzlwNWRyZHdFdEtXWmJmSFh5TzVROTdyR043N1hyaGdFZ1I3THktVE51Zno5SFRHYQ?oc=5",
+     "source": "바이오타임즈",
+     "time": "2026-12-18T16:29:17+09:00"
+    },
+    {
+     "title": "특징주, 아이엠비디엑스-유전자 치료제/분석 테마 상승세에 29.86% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5TOF9WVnN6S1paeU5ZQXN2QWJUbkxiT3I4eFVFazJvRENUWXo5ZTVyQ1JQVlU2TjBnREVCa1NGMjZiMnFEUTFYOWVjTmtfS0FIYkE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-18T10:23:50+09:00"
+    },
+    {
+     "title": "[특징주] 정밀의료 관련주 동반 급등…아이엠비디엑스 20%↑",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UdG9zc1RRbE1KRm0wZFlJS2k1cV9ad05ZNk1Db21PWlE3dVljQ0VISG5qU2JXT2ZFY1J5X1JJUExTN3ltV0NfTTNGQzdfekcycXZ5dWwxREJmUW5n?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-18T09:53:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엠비디",
+   "sub": "코스닥 · 498150",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "엠비디, 상한가 4745원 마감…22일 임시주총서 이사 선임 논의",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ncVhVejVva0F4Qk5ZZ2RXT3NJUlQ0c3psNTB0LVFJUHJZYXg4MHhWQTEyN0JBX1NXNFRfYVFDclJ6aWMzdWptRDJ2Vmg5N2M4bFdZY3NMVmN0bjhYNUhBN3hweXo5TUdNZGlaUkV30gFyQVVfeXFMT2xkQjYtcGdGbzNYdnJIWklTbFMxd0NUQlFoZkNiX2RGcUpHREdnQjB6S0lvNTBOa0dlUlNKZWt1T2NINlVYa1hNeU1FZGZrUUo1SmlUekFCTXJzNGdmRmd1YjRZT1F2cEtCUjM3WUp6Zl93?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-18T15:38:43+09:00"
+    },
+    {
+     "title": "[상승주] 다비오 상장 첫날 152% 급등…엠비디 등 4종목 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uanotV1NwTXZCV0NlZWhwQWotdUZSeTFmZ01MTHp0X0pHejlycnNReUF4R1ZUNVRhNTZHME5QZ3ZDbGV0STk1d1JGeHhWYVBGVEpYYTU5c1J0T3dTTnA3NV9uZ091LThmVUE?oc=5",
+     "source": "뉴스티앤티",
+     "time": "2026-12-18T11:50:02+09:00"
+    },
+    {
+     "title": "엠비디 상한가·오가노이드사이언스 두자릿수 급등…오가노이드 관련주 강세",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GMlRydm91NHl2dWo0S0I4V3cyaF9zNWlaY2pWX2FTSjh4blZtSGk3YkhYalRJTlZ0YXp3VkFmbnlSa2Q5UTI0b296cUFiVWNwaVhUUDFnZ3Q3TmNZbkJMYllUdmtDekV0?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-18T10:26:39+09:00"
+    }
+   ]
+  },
+  {
+   "name": "대호특수강",
+   "sub": "코스닥 · 021040",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "대호특수강우, 거래 재개 이틀째도 상한가…4390원에 마쳐",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFTm9xUVI1aGdacjZNaE43WnFEMjVienp1V0pYSDlSVENQd28zQW1mY0ZYNEJuNHcxN29tdEVpWlpsTWlhWlA5allXVWJtT21KT2c2eFB5WEFUZ3VnMVVUU0MxNFhUVjg5cVJxUmZR0gFyQVVfeXFMTm1Sd1JyUlkyUjltY3FHX3BoZEVsWENndFppUl9JQURRQWlFYndMU2FWQkR5SFdFR0hvZWZEVk9hMDgwSjFhQWtwSEZpeF84eElzOHhzd1VUekNvVGNhZ2drdU5WRFNVMFBZZGhRM3h3MFZR?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-18T15:39:23+09:00"
+    },
+    {
+     "title": "대호특수강우 주가, 상한가... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ybFhMWlBNY2FObGZKbS1rcWJUSWw0Vy1DOGh3RXk3bnVtLXgxX2ZZNVZxUmRvNXNpNkNhNGIyRTNaazJfdGl6cnFuVXEzR1pMbmRYdTR0LTBLZUlZV3RLLU1DdmlvajVR?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-18T09:11:54+09:00"
+    }
+   ]
+  },
+  {
+   "name": "안랩",
+   "sub": "코스닥 · 053800",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[속보] 안랩 주가 19% 급등…장중 30만원 터치, VI 수차례 발동",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQS1ZYlRDWGU3NFNvTXJfRXhNdzZFdUFhR1E1Y2FjRlpRXzY2YmdwQUxEQmQ3YTZTWHJMRlFGbVBWRGZLcERVRUdtSmNnQ243N3dIemNZOFN2QWJBbXFXOGxwRUhkYmVk?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-18T19:07:27+09:00"
+    },
+    {
+     "title": "사이버보안주 들썩, 은행 해킹 사태에 안랩 상한가",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wY0hHeWlYZzlONFlSNnQ0N1dmRzBWVWxGUlItMWpUaWo0T0dYQUVxZnZQSDRqakE0My0xSWM2ZDFiWmlRUzFsNjYyS284TmhZQkZxUXUyNk5pX1dhMkxXMkRmUlFaMzdpSE84?oc=5",
+     "source": "kmjournal",
+     "time": "2026-12-18T11:15:37+09:00"
+    }
+   ]
+  },
+  {
+   "name": "자화전자",
+   "sub": "코스피 · 033240",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[속보] 자화전자 주가 상한가 도달…장중 2만원선 훌쩍",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nbjAwTDNDWEdtRDEydnJoVjBQcFlCeU9fUkFaNHBkY2Q1T2JBSWZ0VnFMWTlQUGhaODVPM0tPRkZtM2xkWW0xcGdCeUdNb0lkNklfeDhCM25fUWN4NGIwUVJYQnRTR29N?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-18T20:49:04+09:00"
+    }
+   ]
+  },
+  {
+   "name": "스마트레이더시스템",
+   "sub": "코스닥 · 424960",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kSFNLMm44bjZlU01CSC01SEx6MzhFaC0zb1dzc2tfYmxsVGQ3VTB2Q3Z3REh3UmJzVzJ5cnZVc2dQUkRqMFhfM3ZsMm5HUV8yN1M2QzdpTFUwM2JJMEtPaS04Q3U?oc=5",
+     "source": "www.ppss.kr",
+     "time": "2026-12-18T17:37:41+09:00"
+    }
+   ]
+  },
+  {
+   "name": "E8",
+   "sub": "코스닥 · 418620",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "E8 주가, 상한가... 이유는?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12d0x2Nm1SMElzS1dlMzEwLTAzY2szQ2hFd0JWYjV1dlZ2S3hVdDd3N0VsZzdKMW9KVElzOER0LU9lUkN5WXl0aWYwaGQ1WmxOMFZBVFJCb21zZVFkeGg3c2s0ek51M3FJ?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-18T09:12:30+09:00"
+    }
+   ]
+  },
+  {
+   "name": "오르비텍",
+   "sub": "코스닥 · 046120",
+   "pct": 29.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "오르비텍 주가 29% 급등…한미 정상회담 앞두고 원전주 강세, 항공사업 매각 주목",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80c29DNTR5TnUzMGN2UkRtdVdidjB1d2x0cjJGWDJNVFBBbEpiLTlsUnUwRDZnVUh4RnJFWHlvQ29KdkQ1OE1CWFlReGJOcXo5Q2RHVUJiTDhOQ1Iwb3IwbzJMZVB2NDJsSGdhd3BLdVduUQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-18T14:15:09+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한샘",
+   "sub": "코스피 · 009240",
+   "pct": 23.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 6,
+   "articles": [
+    {
+     "title": "[특징주] 한샘, 300억 자사주 취득 소식에 20% 급등…“소각은 검토 중”",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/18/W3WMZWFNZRB4DMADKPA3VJAQZ4/",
+     "source": "조선비즈",
+     "time": "2026-12-18T14:27:52+09:00"
+    },
+    {
+     "title": "[특징주] 한샘, 300억원 자사주 추가 매입에 23% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DdWJhU19lbURyQ3pkQVpaT19tRWVxWGMtWVpfdnRqUlpERkFJWmx2WUt1dUpnVzlLQkZ4S0lOaWtYQi1PbW1fSk52ZGdIaHEzLVQ2SXBEcFAwQdIBWEFVX3lxTE5NZG95VEhzVGN3eFpteTdOSHBuM0pNamNFUWFYOF9FZnJxRVMwekFqSjV0U1ZiVF9jNkdqUHN3eFEyampCdC1LbktjTV82Nm5fS1hVTjc0Ti0?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-18T10:50:51+09:00"
+    },
+    {
+     "title": "한샘, 300억원 규모 자사주 매입 결정에 22%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HSldWMHZlSUdUY3RzZ0RYMm9YRHZnQ3BaVzhZVE5FcExVTmtQLTVHc0FuT2pkTFRYcXZJcnFLNmVHc3ZtY2VNTnFzZi0zRV9MblF4RWd6RzlTMXRoWFdaYjgxbFdxOVIxd0hQM3Y1Zw?oc=5",
+     "source": "이코노뉴스",
+     "time": "2026-12-18T10:40:44+09:00"
+    },
+    {
+     "title": "[특징주] 한샘, 300억원 규모 자사주 매입 결정에 21%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldjFEa0ZjQUNIcHU5cndpc3dVSUpPOEVETEt3cmF2MkhZWGJUQXlNSXZxbGtQQlFVUGRkejZHazNaMUVwa1YzWDJnMEx3dms0dFpZaVItNnBVZw?oc=5",
+     "source": "브릿지경제",
+     "time": "2026-12-18T10:10:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "우리넷",
+   "sub": "코스닥 · 115440",
+   "pct": 21.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "우리넷 주가 21% 급등…양자암호 성장 전망·목표주가 2만5000원, 소송 변수도",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tRjluOVItSktZNXhuMG9IR0dycW0wZ0k1c3ZFTWlCbnQ3eDJzcEpBelJ1ZWNwWmJqdnowb0FfSFBtYlJBNWZNNGtBZnp2ZTBldHh6Z0JfeVVKT2xqMTVBeS16ZkZ6eGJRbHFMbVdaWU1TZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-18T15:21:27+09:00"
+    },
+    {
+     "title": "특징주, 우리넷-양자암호/양자컴퓨팅 테마 상승세에 15.05% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xY2stS0pfRzVsRmcyMUcxa1AzaFd3dzg2TU40U1ctTzVTRmRDbWR3c1lNR2RmT2VfbUltOUZUM0NVZ0dFWW1NWEcyckloclg3VWc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-18T09:13:50+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코위버",
+   "sub": "코스닥 · 056360",
+   "pct": 20.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 코위버 20%대 급등하며 9000원선 안착 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zaHRJQXZlYjJIcDFodUZmYXNGcXFIZHFsdkJfek1LLW9ZYXZsZ01iX0FuaTVlcUM3YlNoZXdVMTM1clR3RF9uckJtaw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-18T15:47:52+09:00"
+    }
+   ]
+  },
+  {
+   "name": "코어라인소프트",
+   "sub": "코스닥 · 384470",
+   "pct": 19.13,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 코어라인소프트-의료AI 테마 상승세에 19.13% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BeUFrWjFJYzM2TVNRYzltQlYtdjctQk1WOVY0VkhGTDB5dkdWYjNLVHZNeElsa0ZGVHRfYUtLMnlXLXRnNkE?oc=5",
+     "source": "매일경제",
+     "time": "2026-12-18T09:43:42+09:00"
+    }
+   ]
+  },
+  {
+   "name": "삼미금속",
+   "sub": "코스닥 · 012210",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 삼미금속 17%대 급등 마감하며 8500원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VZFBPbklaS2NWUjhnR1FXUDdjSzJqYmxtRVB0X1Y5T3Q5R3VMMGs0UmFBdTlwZVUwajY4bUR4dVVQdmhpaGtQdmkwbw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-18T15:48:06+09:00"
+    },
+    {
+     "title": "삼미금속 주가 17% 급등…두산에너빌리티 원전 부품 121억원 계약 주목",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wWVVMcjhWWEVla2JNY01xbEJlTkZSeGw5MlB2YkZ2dnBmYXk2dW9FY3RfTnpLU2wtU0hxanBfZ2pjdHB3bU9EVllxcFQyUHdHX3AtbWZyelA4LUNDdGs2REtEN0UzN3haOEg0ZWpMVEd5UQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-18T15:12:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "넥스아이",
+   "sub": "코스닥 · 493410",
+   "pct": 16.74,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 넥스아이, 16.74% 상승하며 5,580원에 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aZW5fR2xjdTRjTi1KZm5RMG1VRnpQZ2NjTWhVRXlzd3dLTkN6bE96b0wtOENyaFNhWEptc0VLLUNVVWh6Z1cxeURQVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-18T15:48:15+09:00"
+    }
+   ]
+  },
+  {
+   "name": "펩트론",
+   "sub": "코스닥 · 087010",
+   "pct": 16.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[속보] 펩트론 주가 16% 급등…VI 발동, 주말 앞두고 어떤 마침표 찍나",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8waGNsa2ZOdTRVcG1LMklNN2hXdW9TUTJWX0FCZndHRDBmZVg1NEhfR083U09PeDMwaXU1YTI3UDBlZ1JrMTdydzhueHotcDVTVlpmNUQ5ODRNNWtvWTdSbXpRYTVEeGdM?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-18T10:21:33+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-19T01:45:07.192251+09:00"
+}
