@@ -1,0 +1,85 @@
+{
+ "label": "미국 12월 17일(목) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 4.14,
+   "text": "+4.14%",
+   "exact": true,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WVnBUWlo2TnJlaFlIdWR1UldOZ3pQTWRyWUtGMmtwX3o3OWI0a0Y3M1U0UURaLVllamZKV1dmWnJKOWdSMGFtcm9kZDZ5OTU0ZUtBTA?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 4.14,
+   "text": "+4.14%",
+   "exact": true,
+   "source": "https://www.theconnectmoney.com/",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MVdfa2tQeG5RbUEwdHBVajRGOWMtWl9ZdlVtNVhZR2lkVUxLVGdBNTFWcmppQjEzRlhOU1M1RmVldXMxX3pqXzlveFVWdHZOWWYyckFUVFNoSTN2clpDOA?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Moderna",
+   "sub": "MRNA",
+   "pct": 40.0,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "Moderna (MRNA) stock surges 24% on promising bladder cancer vaccine results",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaE5QUzdFc0FzS2prNjc1cGcyWFA3RkxrRDVOcXlOOWNsaXlLdy1NSXMyUV82dE50Q2pxRThkOFc1Ym1JdlRGeUIwZXlBNVBGRGI4ZFhIeEEtNFpxTk1NTTZCWG9UbXoycExsVUFFdlRZazkwVGZ3Z3k5c1piTGNJeUs1OEJNd2ZEYkFyaXRYZU1mMTNoQWc?oc=5",
+     "source": "Beinsure",
+     "time": "2026-12-18T01:53:02+09:00"
+    },
+    {
+     "title": "Moderna stock surges 30%: What the Merck update means",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56bWhuOHhrZU9LX25GblRscmdvR2JLc1FPV25DNUNIMnhfaHNhV2h0M0FIb0RyX1NwdTduU0hiYzFQd2dpWC1rVTB1SDNFakx4Nm53LWJKQ2dUSlUtQmdNeHo0N1BPOWRETE5obVlUMk5fczRkQTh5Uw?oc=5",
+     "source": "Rolling Out",
+     "time": "2026-12-17T22:39:07+09:00"
+    },
+    {
+     "title": "Moderna stock surges 40% as cancer vaccine clears bladder cancer trial hurdle: What is the mRNA breakthrou",
+     "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPamY3a1lWVG9MbC1Lb0xhT1N2clIzZVZqclFOM2p4WjRqenc0XzkxYVBZMmE4cFIxZXF0VWFzUms3OG5MaDBhNmNVWWJnYVZ3eXk3U1lYa1N6VjlyT1RLNXZsUlRfNHg3NFljYUlQN2tfWW41VnhoeGdjak5Ta0cxRllIclNBUG05cmttQ0s4SnBYY0V0bC1LaFZPckxacWVPNThUNmtLN01jT0QtbUl0UzBTY0NwTHB3aXFUV2hiSE9sVkgyekJhS0U2TWYyejN5MHFSbXQzLVdCYzhkN2VnNVdBWnRLLWtMQnVIZmwxdk9wR3o1MGtOeWJrX1BjT0lXbXJLbFR3aDhWelhaalF5UlFHRTJDeXJ0NWhlVWVyLXVrY2RnRUZzVmxVVUVzR0ZnSUdpSG91QXNjOWRUX0VrbHBNMW1semlUQzRLTHhrQmY5aEZWY1lNak1QcHFycU3SAeQCQVVfeXFMTS1MNERlYWtCRDkxMXd1ZTJYUEdPcUJxY1BMVUhyamxYUzJSaVNUcndZWGRrWGhGbzFRWnJxa29yQy1WVE1ZQU1tZXFQVjh3eno4MzlDQ3hqNTB2RGI2YnZmZXMzZXI0UnNDazZabTBmaHAyeDF3MDZFRXZib2w5QTUxUmFad25ITUJWd00zQ2Qtc0tDbWdNVElKLWdTYVdBMDUwLWZrZUVES3dIQ254eHVPMkhCZG5DM2pBVEVxdkFPRUhyTXFKS1J0c2UzSlNtNGVwU1JITUdYMnplelFxTWhzMVMwcVZ5cE5DVElic0JlMUhjSkhVVjVUQ21mb0htclNCN201YWtEaldJSWNHWkZYVFZYc2hWeENyVXJOMWFwQk9iTlN1QWNpblFieEJWRWFuaGtBMUV4YWFaVG95c1I5TWtvOWg1cFo5NEdOVFNBQXNBU2tfZEhrS0N3V0ExaHJEc1o?oc=5",
+     "source": "The Economic Times",
+     "time": "2026-12-17T22:30:22+09:00"
+    },
+    {
+     "title": "Moderna shares jump 40% as personalised cancer vaccine with Merck shows early promise in bladder cancer trial | Hindustan Times",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaGZYSC1RYUV2YlBPZWQ5OUJCX0d4VFVzbVBzY214N0tHVkd6WjZTS0Q5U1BEZkdabW1SWXQ5MTBhbzkwdjhBN1dQUFcyQ2VYUHp3d19IM1hBS1JoNVZXNm5xQlhteWlIdWswTjk1T2p6TXhnY1FkWHZNbnM0SmRLdjJrY0ZxTzZkQU5mcUdSci1VbThBdkJUOFVGNWUza2NMWGFpWDM1VkFDcnNfN3QzcVMxLXU3ckpSdFpDaG83XzlXamVwRG1xYWpwY3oxWUkzRmZ2cEx1blR3YUdyZzJDT0FFOXJ5NmRGZ1RrNzd4THdrdXhZeFpUYVlCRHI1OFhUSG83OXhGdHRmYnfSAZACQVVfeXFMTlRRWE1Tc2ttcTlVR2FKYUJFelRQbVk4bnVPSjUzY0xQN2pKdVhkbmFzZlFDRkwtZDdmOFFrRHNCQjVfWHJtT1JXMXVDNk1VZDJrdWdVY0NIc1FPT3UtNnVJMHFaaHhXaWRXSDlkZXNqR1VCdEtfNjhERjlQUHNzUXo0Um5UaGNPaGZwVkUwenV3S2ZnRDF5RjQtVUZ3Wlk1SHFRbTVkWnBBOHBjQ1Z1NWhJZmhnRlNveGhrcldnc3RoWndibHgteVFseUFnT0U1LU5XMWlESzZQTHh4T09BdlpiblNONDgzaVd2TmZqWDZCUG9kY1dIN0UxZ2FmZnNVem01d1R1UV9aN1pqU2V4d3Q?oc=5",
+     "source": "Hindustan Times",
+     "time": "2026-12-17T22:17:33+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Wolfspeed",
+   "sub": "WOLF",
+   "pct": 37.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Wolfspeed shares jumped 37% after Micron agreed to invest $200 million in a $600 million chip deal.",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdnJMM1lHYmxDZzVWUktySWgyZkxBUENIQjhoU2xpamdYWTRTTjV3bjFrdUV6OUctWmcwcmIwTE5fXzFfYllZT2RXSVo4TU9WNC1lNXR1T2xyUkR4Slg1QVNDZnpTcVJTTWM0b2xBZ2M2Qmo1NG5LMHQyV05odGNuMjZ1VXp0QWVGQ1lIaVREZ1IxamZ2aTBKSnZiMTRVOWJGcWxOcU5PY0FIaFBVdXRV?oc=5",
+     "source": "Pluang",
+     "time": "2026-12-18T03:05:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Jabil",
+   "sub": "JBL",
+   "pct": 20.99,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Jabil shares soar 20.99% as sector valuation reset cuts fair value estimate",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2NmSHQ1REljc3Z0LVVfSldNal8zMHI4ZEtNakx4MzFOcGIycC1FWW9PLVpxN1F2c24xNWRCd3dQTnZrSXN4dWRkb2syT01SQmVwM3dRSzFEbmtrUkFOZkUyZGh6MHRUNlhlVjRHNDBET1pHTGxURTFyYXgtdEVnWjhJSlRCSlNmQmdHdDBkRGhYN1pWcHdJNXFQT1RzNmtKZk5ZQnBWcWlwS004WXJMN1lVbw?oc=5",
+     "source": "JournalArta",
+     "time": "2026-12-18T03:24:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-18T10:17:49.790828+09:00"
+}
