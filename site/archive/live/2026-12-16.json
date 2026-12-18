@@ -1,6 +1,6 @@
 {
  "label": "12월 16일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-18T03:45:00.118742+09:00",
+ "updatedAt": "2026-12-18T22:29:42.516285+09:00",
  "items": [
   {
    "title": "HLB·HLB제약 등 그룹주 상한가 '불기둥'…향후 장 흐름 '이목'",
@@ -307,20 +307,6 @@
     {
      "name": "삼기",
      "code": "122350"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBsSGtRc1J2ZGoxaTJUN3VaWHRHSVJvaVFFcTU0WnBHQ0cybGNvOTVBRXRTVnpZc0VrNWwxRUl5U1JwamppVFh2aUpuRnFUcGZLeGtmZEdBbU5sRVVhZXdPQzItdm0?oc=5",
-   "source": "www.ppss.kr",
-   "time": "2026-12-16T17:25:41+09:00",
-   "stocks": [
-    {
-     "name": "스마트레이더시스템",
-     "code": "424960"
     }
    ],
    "thin": false,
