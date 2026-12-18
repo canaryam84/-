@@ -1,6 +1,6 @@
 {
  "label": "12월 17일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-18T03:45:00.118742+09:00",
+ "updatedAt": "2026-12-19T03:17:15.072544+09:00",
  "items": [
   {
    "title": "[상한가 종목] 자화전자-뉴온 이어 대호특수강 등 마감",
@@ -819,6 +819,20 @@
     {
      "name": "현대해상",
      "code": "001450"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "하나證 “삼성E&A, 3년간 계열사 수주 28조 기대”…-증권플러스",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBob2x2a2tFYzJTR3pIZ0o4Umo4OFJLZGQ5Q3BSX0JTLU1HMkw1SUdmZFNSdTJmLXpORGUzT0lCaF9PdG9MYlYxTGM3Rkhyel9iMHg3eFBFRQ?oc=5",
+   "source": "증권플러스",
+   "time": "2026-12-17T15:56:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성E&A",
+     "code": "028050"
     }
    ],
    "thin": false,
