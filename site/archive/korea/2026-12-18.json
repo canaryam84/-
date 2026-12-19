@@ -92,47 +92,9 @@
     },
     {
      "title": "대호특수강우 주가, 상한가... 무슨 회사길래?",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ybFhMWlBNY2FObGZKbS1rcWJUSWw0Vy1DOGh3RXk3bnVtLXgxX2ZZNVZxUmRvNXNpNkNhNGIyRTNaazJfdGl6cnFuVXEzR1pMbmRYdTR0LTBLZUlZV3RLLU1DdmlvajVR?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yeFhnOWRYVVdlMGlyWTZQbmd0ZEo5cWhCVnpCUGdKRVpZcDFSOUo5V1d1THl3aU9UMGozWnk4bTR2ZzhVLTRkUXJDdHgwbWZWbDFvS0E3bHhhN1hGTWJHSlBuVWN3bWI0ZlE?oc=5",
      "source": "금강일보",
      "time": "2026-12-18T09:11:54+09:00"
-    }
-   ]
-  },
-  {
-   "name": "안랩",
-   "sub": "코스닥 · 053800",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 2,
-   "articles": [
-    {
-     "title": "[속보] 안랩 주가 19% 급등…장중 30만원 터치, VI 수차례 발동",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vQS1ZYlRDWGU3NFNvTXJfRXhNdzZFdUFhR1E1Y2FjRlpRXzY2YmdwQUxEQmQ3YTZTWHJMRlFGbVBWRGZLcERVRUdtSmNnQ243N3dIemNZOFN2QWJBbXFXOGxwRUhkYmVk?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-18T19:07:27+09:00"
-    },
-    {
-     "title": "사이버보안주 들썩, 은행 해킹 사태에 안랩 상한가",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wY0hHeWlYZzlONFlSNnQ0N1dmRzBWVWxGUlItMWpUaWo0T0dYQUVxZnZQSDRqakE0My0xSWM2ZDFiWmlRUzFsNjYyS284TmhZQkZxUXUyNk5pX1dhMkxXMkRmUlFaMzdpSE84?oc=5",
-     "source": "kmjournal",
-     "time": "2026-12-18T11:15:37+09:00"
-    }
-   ]
-  },
-  {
-   "name": "자화전자",
-   "sub": "코스피 · 033240",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "[속보] 자화전자 주가 상한가 도달…장중 2만원선 훌쩍",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nbjAwTDNDWEdtRDEydnJoVjBQcFlCeU9fUkFaNHBkY2Q1T2JBSWZ0VnFMWTlQUGhaODVPM0tPRkZtM2xkWW0xcGdCeUdNb0lkNklfeDhCM25fUWN4NGIwUVJYQnRTR29N?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-18T20:49:04+09:00"
     }
    ]
   },
@@ -147,8 +109,24 @@
     {
      "title": "[오늘의 특징주] 스마트레이더시스템 상한가…테슬라 EU 승인 기대에 자율주행주 급등",
      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kSFNLMm44bjZlU01CSC01SEx6MzhFaC0zb1dzc2tfYmxsVGQ3VTB2Q3Z3REh3UmJzVzJ5cnZVc2dQUkRqMFhfM3ZsMm5HUV8yN1M2QzdpTFUwM2JJMEtPaS04Q3U?oc=5",
-     "source": "www.ppss.kr",
+     "source": "https://www.ppss.kr/",
      "time": "2026-12-18T17:37:41+09:00"
+    }
+   ]
+  },
+  {
+   "name": "나무가",
+   "sub": "코스닥 · 190510",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[속보] 나무가 주가, 상한가 도달…오전부터 급등세 이어",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DYmM2Z29hT2RlNFR4Mk4zSjh4UERxQ3B2VXFyY19tdWNTYTAyWWdFMEFZX2gtZC16UHFManR4QWVGVG1UbG1CU2Rrd1MxUmdHa2ZtQkhMQ1RCYThNVjRhb1ZtMA?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-19T02:24:50+09:00"
     }
    ]
   },
@@ -162,9 +140,25 @@
    "articles": [
     {
      "title": "E8 주가, 상한가... 이유는?",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12d0x2Nm1SMElzS1dlMzEwLTAzY2szQ2hFd0JWYjV1dlZ2S3hVdDd3N0VsZzdKMW9KVElzOER0LU9lUkN5WXl0aWYwaGQ1WmxOMFZBVFJCb21zZVFkeGg3c2s0ek51M3FJ?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VN2taRVVqOG9mTTZHcGp5M2FjQ0R6a2F4WjVPU1VfQlhKSmQtY3l4X0lqZndVSzE0LVhXWkJadnBIT3llUkcwaHRQMnJWTk1JUTU3cWF6bjE2V01zS09Jdm1xSjBxc3IzeUE?oc=5",
      "source": "금강일보",
      "time": "2026-12-18T09:12:30+09:00"
+    }
+   ]
+  },
+  {
+   "name": "안랩",
+   "sub": "코스닥 · 053800",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "사이버보안주 들썩, 은행 해킹 사태에 안랩 상한가",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wY0hHeWlYZzlONFlSNnQ0N1dmRzBWVWxGUlItMWpUaWo0T0dYQUVxZnZQSDRqakE0My0xSWM2ZDFiWmlRUzFsNjYyS284TmhZQkZxUXUyNk5pX1dhMkxXMkRmUlFaMzdpSE84?oc=5",
+     "source": "kmjournal",
+     "time": "2026-12-18T11:15:37+09:00"
     }
    ]
   },
@@ -181,6 +175,22 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80c29DNTR5TnUzMGN2UkRtdVdidjB1d2x0cjJGWDJNVFBBbEpiLTlsUnUwRDZnVUh4RnJFWHlvQ29KdkQ1OE1CWFlReGJOcXo5Q2RHVUJiTDhOQ1Iwb3IwbzJMZVB2NDJsSGdhd3BLdVduUQ?oc=5",
      "source": "톱스타뉴스",
      "time": "2026-12-18T14:15:09+09:00"
+    }
+   ]
+  },
+  {
+   "name": "페스카로",
+   "sub": "코스닥 · 0015S0",
+   "pct": 27.6,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "페스카로(0015S0) 27.6% 급등, 20일 평균 거래량 8.4배 증가",
+     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNeHpldjJjUjZMWk9LVWJmT2JuU0FmUjVzU0Y0REloMXg1YWdBaW9KSGJjOHh3RnNUTzRyUkVockliVmFJNWM3Zl9MVTBPbTFqS1NMVW9NZHVYNjlWMVZEYURkbUV3ellBTkZvRnYyemVXeEU3RGJXaWZpaVVIWTBDaEJiTmNDSWtLdmVld2oyZXQ1Tzh0QnNTZWVsT3YtVmtjTF9hVkxRc2hqSjVqQ3M4RFl6eGp6M0lNRTUzV3gwWmZDYkxjLUtENnJGZWFnczhTUFM2MjhDRUFGRU15NkVwdkF0b3RwOWhFYzNSRkktcWxWUHZCY2RrWDBOV25qR21fZWxBSTBXbTBjWUFnazVsVTBNWG16Q1d2RUREeQ?oc=5",
+     "source": "티스토리",
+     "time": "2026-12-19T08:26:35+09:00"
     }
    ]
   },
@@ -221,10 +231,10 @@
   {
    "name": "우리넷",
    "sub": "코스닥 · 115440",
-   "pct": 21.0,
+   "pct": 22.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 3,
    "articles": [
     {
      "title": "우리넷 주가 21% 급등…양자암호 성장 전망·목표주가 2만5000원, 소송 변수도",
@@ -237,6 +247,12 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xY2stS0pfRzVsRmcyMUcxa1AzaFd3dzg2TU40U1ctTzVTRmRDbWR3c1lNR2RmT2VfbUltOUZUM0NVZ0dFWW1NWEcyckloclg3VWc?oc=5",
      "source": "매일경제 마켓",
      "time": "2026-12-18T09:13:50+09:00"
+    },
+    {
+     "title": "우리넷 22%대 상승…광통신주 희비 갈려, 대한광통신은 1%대 약세",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LaTRTODhsNFhOM2loTDFIdUY5VDZIX3dIdUsyYS1kQnlXVUNxVlhwR0NSVU5jekdjS1RlX0tOZ2RnQTJzZnBaUFdlb3BGVDdlTG9ZZ01NNE9TZk11ejZfMVhIVmtidkpl?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-19T10:55:00+09:00"
     }
    ]
   },
@@ -257,29 +273,19 @@
    ]
   },
   {
-   "name": "코어라인소프트",
-   "sub": "코스닥 · 384470",
-   "pct": 19.13,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "특징주, 코어라인소프트-의료AI 테마 상승세에 19.13% ↑",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BeUFrWjFJYzM2TVNRYzltQlYtdjctQk1WOVY0VkhGTDB5dkdWYjNLVHZNeElsa0ZGVHRfYUtLMnlXLXRnNkE?oc=5",
-     "source": "매일경제",
-     "time": "2026-12-18T09:43:42+09:00"
-    }
-   ]
-  },
-  {
    "name": "삼미금속",
    "sub": "코스닥 · 012210",
    "pct": 17.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 3,
    "articles": [
+    {
+     "title": "삼미금속 주가 17% 급등, 원전 계약에 따른 수급 집중",
+     "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQOUUyb3M1TVVmV2VoVHAyUl85MmZ1dnVweC1qNjNWLWtQUXFDbHY2cm0xNVk1TUYwSUpoNE02MmVMbkJlY0ZYSS1VS2pBczMxb0JrTXZIZm9oeFljSzJfNEpLWTNnYXAyckxnRDBoQ2g2MlRJRkxWbFhZQ1JFa1hkeGZRZVRTT2ZFMHB5TU9JRmJ1NzBiandnMnpFb0w3Vkt5aEgwRkZreW5CVk91R0ExSTR0TERvMnZDbkJSM2NMS2ZxT1N4WVZnZVJWQzhFa25iYzRpNXRtZ2dDZVd5dVFPZ0ZUVUdxTm9JckRfa3VFRUVLRGxSZkpXd3FmaFVPY3pzbVZPNzVUQVBJVi1aWHpkai1MZ1Q0djlTUUNzUk9ZQkhSbHZBUHVMMm1RZzh0VklCUUZzU2xlNGhrNFpyc284?oc=5",
+     "source": "티스토리",
+     "time": "2026-12-19T08:35:17+09:00"
+    },
     {
      "title": "[마감분석] 삼미금속 17%대 급등 마감하며 8500원선 돌파",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9VZFBPbklaS2NWUjhnR1FXUDdjSzJqYmxtRVB0X1Y5T3Q5R3VMMGs0UmFBdTlwZVUwajY4bUR4dVVQdmhpaGtQdmkwbw?oc=5",
@@ -291,6 +297,22 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wWVVMcjhWWEVla2JNY01xbEJlTkZSeGw5MlB2YkZ2dnBmYXk2dW9FY3RfTnpLU2wtU0hxanBfZ2pjdHB3bU9EVllxcFQyUHdHX3AtbWZyelA4LUNDdGs2REtEN0UzN3haOEg0ZWpMVEd5UQ?oc=5",
      "source": "톱스타뉴스",
      "time": "2026-12-18T15:12:34+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지니너스",
+   "sub": "코스닥 · 389030",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 지니너스-유전자 치료제/분석 테마 상승세에 17.0% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YeU5MdGZIeVBWV3U3YmgtbUc2VHdhay0tUlN1TnVsQm9ZallzWHU5LWdRRnRlUU5nUDdBTlNqSjhjMU9Ma1E?oc=5",
+     "source": "매일경제",
+     "time": "2026-12-18T10:23:55+09:00"
     }
    ]
   },
@@ -327,5 +349,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-19T01:45:07.192251+09:00"
+ "updatedAt": "2026-12-19T22:29:29.749262+09:00"
 }
