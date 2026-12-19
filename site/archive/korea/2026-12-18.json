@@ -77,28 +77,6 @@
    ]
   },
   {
-   "name": "대호특수강",
-   "sub": "코스닥 · 021040",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 2,
-   "articles": [
-    {
-     "title": "대호특수강우, 거래 재개 이틀째도 상한가…4390원에 마쳐",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFTm9xUVI1aGdacjZNaE43WnFEMjVienp1V0pYSDlSVENQd28zQW1mY0ZYNEJuNHcxN29tdEVpWlpsTWlhWlA5allXVWJtT21KT2c2eFB5WEFUZ3VnMVVUU0MxNFhUVjg5cVJxUmZR0gFyQVVfeXFMTm1Sd1JyUlkyUjltY3FHX3BoZEVsWENndFppUl9JQURRQWlFYndMU2FWQkR5SFdFR0hvZWZEVk9hMDgwSjFhQWtwSEZpeF84eElzOHhzd1VUekNvVGNhZ2drdU5WRFNVMFBZZGhRM3h3MFZR?oc=5",
-     "source": "잡포스트",
-     "time": "2026-12-18T15:39:23+09:00"
-    },
-    {
-     "title": "대호특수강우 주가, 상한가... 무슨 회사길래?",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yeFhnOWRYVVdlMGlyWTZQbmd0ZEo5cWhCVnpCUGdKRVpZcDFSOUo5V1d1THl3aU9UMGozWnk4bTR2ZzhVLTRkUXJDdHgwbWZWbDFvS0E3bHhhN1hGTWJHSlBuVWN3bWI0ZlE?oc=5",
-     "source": "금강일보",
-     "time": "2026-12-18T09:11:54+09:00"
-    }
-   ]
-  },
-  {
    "name": "스마트레이더시스템",
    "sub": "코스닥 · 424960",
    "pct": 30.0,
@@ -163,18 +141,40 @@
    ]
   },
   {
+   "name": "대호특수강",
+   "sub": "코스닥 · 021040",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "대호특수강우, 거래 재개 이틀째도 상한가…4390원에 마쳐",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFTm9xUVI1aGdacjZNaE43WnFEMjVienp1V0pYSDlSVENQd28zQW1mY0ZYNEJuNHcxN29tdEVpWlpsTWlhWlA5allXVWJtT21KT2c2eFB5WEFUZ3VnMVVUU0MxNFhUVjg5cVJxUmZR0gFyQVVfeXFMTm1Sd1JyUlkyUjltY3FHX3BoZEVsWENndFppUl9JQURRQWlFYndMU2FWQkR5SFdFR0hvZWZEVk9hMDgwSjFhQWtwSEZpeF84eElzOHhzd1VUekNvVGNhZ2drdU5WRFNVMFBZZGhRM3h3MFZR?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-18T15:39:23+09:00"
+    }
+   ]
+  },
+  {
    "name": "오르비텍",
    "sub": "코스닥 · 046120",
    "pct": 29.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 1,
+   "newsCount": 2,
    "articles": [
     {
      "title": "오르비텍 주가 29% 급등…한미 정상회담 앞두고 원전주 강세, 항공사업 매각 주목",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80c29DNTR5TnUzMGN2UkRtdVdidjB1d2x0cjJGWDJNVFBBbEpiLTlsUnUwRDZnVUh4RnJFWHlvQ29KdkQ1OE1CWFlReGJOcXo5Q2RHVUJiTDhOQ1Iwb3IwbzJMZVB2NDJsSGdhd3BLdVduUQ?oc=5",
      "source": "톱스타뉴스",
      "time": "2026-12-18T14:15:09+09:00"
+    },
+    {
+     "title": "오르비텍 28%대 상승…원전주 대체로 강세, 두산에너빌리티 3%대",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52LUhTZXc4cXdZLUZuQThHVy1RdlNIUHdJODA5ZndXWkg1eldnbkY0WmdiblN2LTJNdUhtdEVkUUVPajFfRTFqS1dhQldUSUlaOFdVZU5mSy16aUVGaGJhQXhyQXhxNTdW?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-20T00:05:00+09:00"
     }
    ]
   },
@@ -273,6 +273,22 @@
    ]
   },
   {
+   "name": "코어라인소프트",
+   "sub": "코스닥 · 384470",
+   "pct": 19.13,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 코어라인소프트-의료AI 테마 상승세에 19.13% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1BeUFrWjFJYzM2TVNRYzltQlYtdjctQk1WOVY0VkhGTDB5dkdWYjNLVHZNeElsa0ZGVHRfYUtLMnlXLXRnNkE?oc=5",
+     "source": "매일경제",
+     "time": "2026-12-18T09:43:42+09:00"
+    }
+   ]
+  },
+  {
    "name": "삼미금속",
    "sub": "코스닥 · 012210",
    "pct": 17.0,
@@ -349,5 +365,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-19T22:29:29.749262+09:00"
+ "updatedAt": "2026-12-20T00:52:40.982260+09:00"
 }
