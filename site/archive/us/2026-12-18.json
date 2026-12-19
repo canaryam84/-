@@ -1,0 +1,39 @@
+{
+ "label": "미국 12월 18일(금) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 1.23,
+   "text": "+1.23%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSERfTkFydXpIRl9BV0wzeDZVMnFkeXhmNE9BY0YyLU9DeFdXZ1hEbXdoeWdjY3NjS3hrU0dzX2t3V2pfTExZT1JFZkxpaFk3YlJpamh0TTAzODF5VkJSS09aWnk2UkJZNEN4TXJSVEhBc0lXb190b0EtYnZWaFlKV0VBLXNFRV9oc29Id0pOa1B4dmlhVjRRY2g3S1FiSjdJTHhRMnRDWnFnekRvRjllcnBoWDBOUXFZdUdXRzdfY3ZhZWJWZWc?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 1.92,
+   "text": "+1.92%",
+   "exact": true,
+   "source": "산경투데이",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkb2ZxTU9ObnFmbkU1czRmX2cwNlYtNVZLdlVMdWFMVXRVazFKZDBSa3p6VlJWTGd2N0lpUXc5OS0yaUVjVE1ibnUxZW5nMWIzRzBDZU05emlaSGljZzFSVnIzeDd0SnEtWTM5bnF4YzbSAXRBVV95cUxNNUxpRDlMb0hLWkdQQUs2MkYtWmowVklXN2twY0p5WjdiQlI4cHl4RGhVT2xoVXpnVkUyTHBfbFFtLTd6S1AzMHp3X1dpM1hXbjkyT0M2NkJoeHFWZHR0YWp4OUNNNU54aDV0Q1cyV2ZDWFA5NA?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "AMD",
+   "sub": "AMD",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "AMD stock jumps over 20% in two days after China reports Trump is open to more chip exports",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yQkJicjc0M1p3RzJUWkJ0MXVROWdZbEFTMkplYzJXSDFPNVdnZFFoN2NHNnRxME1wTjlSTUJNMGc2WUUwd3lueGFlNWFZVERuSGFfcVpFRHFGcWtnbW5HLXpnS0tYajRvbS1zVHBKZ0FyNnk0aVdF?oc=5",
+     "source": "Crypto Briefing",
+     "time": "2026-12-18T23:36:52+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-19T10:04:27.906628+09:00"
+}
