@@ -1,0 +1,31 @@
+{
+ "label": "12월 19일(토) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 0.21,
+   "text": "+0.21%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVW9DYVpvZ0NJWEk0dXlHVERiRmdaSXhSN2NzVm0ybDBKLU41WEZFMDlIM3A4cjV1VVo5VE02VFhIdUpOdnpQS3lscHkyWkdZSGtKeUVyR3FFbTNWb3pPYTNkU1VVWjhk?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "헌트",
+   "sub": "HUNT",
+   "pct": 31.92,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "헌트(HUNT) 31.92% 급등…업비트 비트코인 보합권, 알트에 거래대금 쏠려",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11WFBpdnJZQ1FIaGZnS1JFbU1JOHhzYUY4a2tiVnRRckl4dUJ1NVVLUFJFRHlFZGRYOGwyaTJ0X2hnVHNIY3NCZVlB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-18T13:01:06+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-19T17:59:01.304013+09:00"
+}
