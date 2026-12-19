@@ -1,6 +1,6 @@
 {
  "label": "12월 18일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-19T03:17:15.072544+09:00",
+ "updatedAt": "2026-12-19T10:58:10.650829+09:00",
  "items": [
   {
    "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
@@ -71,6 +71,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[분석] 지분율 100% 636억원 처분…카카오 'KDCP' 주식병합 유상감자 구조는",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QUnNfRDlzRTBDaWZLYlQ4eXQ1eW1qT01SZTBNUkk2eWdkdlFJaGJEUWhxQm1tWlgxMXFVMHhLTF9HbTBIeDBfRUFFS0NVczk2OS1YU0l0V3c5S0FwS1NvVjRzcmtEcHkwUXVtbDhWcmdwUVRG?oc=5",
+   "source": "파이낸셜포스트",
+   "time": "2026-12-18T20:52:28+09:00",
+   "stocks": [
+    {
+     "name": "카카오",
+     "code": "035720"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "에이엘로봇, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",

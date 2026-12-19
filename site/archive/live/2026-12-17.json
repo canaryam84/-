@@ -1,6 +1,6 @@
 {
  "label": "12월 17일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-19T03:17:15.072544+09:00",
+ "updatedAt": "2026-12-19T10:58:10.650829+09:00",
  "items": [
   {
    "title": "[상한가 종목] 자화전자-뉴온 이어 대호특수강 등 마감",
@@ -867,6 +867,20 @@
    "dir": "up"
   },
   {
+   "title": "삼전·레인보우로보틱스 임직원 등 기소…인수정보 이용, 주가 최대 23배 상승",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCdWdsdFJ0WU5lc1RGMkJRV3ctS1dsOFdHLXljM192WXlGYThhaDE1R1JjN0dXR1RSUC02UUp2dVFJaXlNblRrMzZWZC13X2ZyZ0dxcmpIS1DSAVhBVV95cUxQQnVnbHRSdFlOZXNURjJCUVd3LUtXbDhXRy15YzNfdll5RmE4YWgxNUdSYzdHV0dUUlAtNlFKdnVRSWl5TW5UazM2VmQtd19mcmdHcXJqSEtQ?oc=5",
+   "source": "SBS Biz",
+   "time": "2026-12-17T15:50:00+09:00",
+   "stocks": [
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주]LG전자, AI 냉각 수주 3조 부각에 7.74% 올라…CES 기대",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03WHJ2ZG9JTkg0b3h1a2FLb0wwTEpxc2lvYU5yaGRRY0YwNFdfakpuM0lwLTN1RmJtTDNsalUxc28tOERyYjhsTGJVeHJ5S3poRmVHbGhrVWNuaDFEcDkydWQ2QVZaaU1wMWNzc9IBcEFVX3lxTFA4U0pCejBYWlpSN1lRSkRZQ3FDRUVhM2RTSVBDLXgydUJMNGVmOFVYS2thZU5zaFNpdzRsNGlrYnRiRFFkTEo2ak0xb0lReWhmQ0hSbU9YQXVKdWJUdWMwMEFlLW5qcVpmcEZYc2VPbEY?oc=5",
    "source": "남도일보",
@@ -962,6 +976,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 삼성전자 17만 9000원 마감, 전 거래일 대비 2.87% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wdFl3Z1hadW1tN3JnODJCdXlRNjNUNWllTFlQN0FILXhKUndTNVBkSEd6OHVTMFZFSjN2UDBYT2NxMUN3RTJ0MlpXNA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-17T15:45:15+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
