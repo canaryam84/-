@@ -1,6 +1,6 @@
 {
  "label": "12월 18일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-19T10:58:10.650829+09:00",
+ "updatedAt": "2026-12-19T16:45:27.886188+09:00",
  "items": [
   {
    "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
@@ -633,6 +633,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "박현우 상무, 라온시큐어 주식 4만5000주 ↓…지분율 0.19%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9rX3oxUjNCaW9pUXRkQ3pvMFZsQkhVOWVFWm8zYm5RcDRmZ3RRdkVJWUhUSXdXd3FCMEp1SGRLTnRzWkRrS0FLNVZua1lKTnBtTm9lRmFEMjl5MG1EUDVkdkhuRVR0b0piWjVWSks1TWNaZkU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-18T16:08:44+09:00",
+   "stocks": [
+    {
+     "name": "라온시큐어",
+     "code": "042510"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[영상] HD현대 잠수함 첫 중남미 진출…\"페루서 2척 공동건조\"",
@@ -2421,6 +2435,24 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[리포트 브리핑]LG전자, '신사업에 대한 윤곽이 보이기 시작' 목표가 260,000원 - 현대차증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE02S3doVTdmdDg5ZzJFcmpVcmVmSnBlREVsZUhvNF9HRmk3Nm1YbDZIdjhBMWdLWktFazBES3h6anExb3hiLWZLbzc5SjFMYXlQVnVvNy1iYkVoajFu?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-18T10:10:00+09:00",
+   "stocks": [
+    {
+     "name": "LG전자",
+     "code": "066570"
+    },
+    {
+     "name": "현대차증권",
+     "code": "001500"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[특징주] 현대모비스, 램프사업 분할·자사주 소각 추진에 6%대 강세",
