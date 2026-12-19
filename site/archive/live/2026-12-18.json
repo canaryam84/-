@@ -1,6 +1,6 @@
 {
  "label": "12월 18일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-19T16:45:27.886188+09:00",
+ "updatedAt": "2026-12-19T21:52:16.377947+09:00",
  "items": [
   {
    "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
@@ -699,6 +699,38 @@
     {
      "name": "에넥스",
      "code": "011090"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "동국씨엠(주), 아주스틸 주식 543만1250주 ↑…지분율 72.31%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA2NXhJRm41TUpJejhKMVFMSnd4S1ZUY3laMGczV3JIamhpQkJCRTNrMWFranJSM1dCZjVDbVhTVm5lei1MU0F3Slk3YmJ0bWhOQlJmS0FCSlJxRUgzNjZER2w3ZVN0V3ltOWlYZklmRW1RQzQ?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-18T16:02:18+09:00",
+   "stocks": [
+    {
+     "name": "동국씨엠",
+     "code": "460850"
+    },
+    {
+     "name": "아주스틸",
+     "code": "139990"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "마민지 이사, 셀트리온 주식 5172주 ↓…지분율 0.00%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pUFkyRVBwLTRIQVJMX2ZWYzZHcG1fRjFacjJXb0NKa0xObFRkdHpCVzZxQ3IwdWV0Q2U1MDUxTjhpRFdUYzUzUUhHcWlpc3dzM0thcTdpRlZ6b0FpMHFGWU93RGFFejRxdVg2emlXMDlxOEk?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-18T16:01:49+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
     }
    ],
    "thin": false,
