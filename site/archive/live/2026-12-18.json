@@ -1,6 +1,6 @@
 {
  "label": "12월 18일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-20T10:46:58.716877+09:00",
+ "updatedAt": "2026-12-20T16:11:28.013989+09:00",
  "items": [
   {
    "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
@@ -311,6 +311,24 @@
    "dir": "down"
   },
   {
+   "title": "(주)폴라리스세원, 폴라리스AI 주식 159만798주 ↑…지분율 26.04%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rYzBBN0RNN0hkQWF0ZTl5MHM3bmtCSUhhSi1vb3RLMERWbzVpcDJlVXk3TFVNWEpVbVpRV21FRmpMc3FLTDNxWjRTalE0NS1EZ2JNMnhRVGxJUzhRR0xjNUZQNzVEV0dKWFl1SmJ2NmM2Tm8?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-18T17:28:55+09:00",
+   "stocks": [
+    {
+     "name": "폴라리스세원",
+     "code": "234100"
+    },
+    {
+     "name": "폴라리스AI",
+     "code": "039980"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "로봇주 된 현대모비스, 기아 시총 턱밑 추격",
    "link": "https://www.hankyung.com/article/2026121894701",
    "source": "한국경제",
@@ -618,6 +636,28 @@
     }
    ],
    "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "코스닥 '상승'...HLB·에이비엘바이오·CJ ENM '활짝'",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IWDhCSG1yWTU3aDlCSll5Skx4Vno4WWJQUGdZQk03V1M1NHFfdWI2cUhwcDBCSHRJQjZzQkJubUZFUXJkcnV4bDFtZWZURkhDVXQ5MEtWXzJmUEVRTFBrM3o5V2k5VGZyR2xkck1tTDbSAXNBVV95cUxOMlNrc0tRWjZYWmd5UDl0a2FpVmJJVzhlM25MTlhtVXVLdzRMV3JTX2dkcF9DS1YySk13YXJ6aDhfb3VfeWdodmQ0OWlscU1WX1dSZk1GR3NvdGFkaXBPSk5ORWVMSUFuR2o5VVBOVGxHRGdV?oc=5",
+   "source": "초이스경제",
+   "time": "2026-12-18T16:26:57+09:00",
+   "stocks": [
+    {
+     "name": "HLB",
+     "code": "028300"
+    },
+    {
+     "name": "에이비엘바이오",
+     "code": "298380"
+    },
+    {
+     "name": "CJ ENM",
+     "code": "035760"
+    }
+   ],
+   "thin": true,
    "dir": "none"
   },
   {
