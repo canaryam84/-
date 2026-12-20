@@ -49,34 +49,6 @@
    ]
   },
   {
-   "name": "엠비디",
-   "sub": "코스닥 · 498150",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 3,
-   "articles": [
-    {
-     "title": "엠비디, 상한가 4745원 마감…22일 임시주총서 이사 선임 논의",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ncVhVejVva0F4Qk5ZZ2RXT3NJUlQ0c3psNTB0LVFJUHJZYXg4MHhWQTEyN0JBX1NXNFRfYVFDclJ6aWMzdWptRDJ2Vmg5N2M4bFdZY3NMVmN0bjhYNUhBN3hweXo5TUdNZGlaUkV30gFyQVVfeXFMT2xkQjYtcGdGbzNYdnJIWklTbFMxd0NUQlFoZkNiX2RGcUpHREdnQjB6S0lvNTBOa0dlUlNKZWt1T2NINlVYa1hNeU1FZGZrUUo1SmlUekFCTXJzNGdmRmd1YjRZT1F2cEtCUjM3WUp6Zl93?oc=5",
-     "source": "잡포스트",
-     "time": "2026-12-18T15:38:43+09:00"
-    },
-    {
-     "title": "[상승주] 다비오 상장 첫날 152% 급등…엠비디 등 4종목 상한가",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uanotV1NwTXZCV0NlZWhwQWotdUZSeTFmZ01MTHp0X0pHejlycnNReUF4R1ZUNVRhNTZHME5QZ3ZDbGV0STk1d1JGeHhWYVBGVEpYYTU5c1J0T3dTTnA3NV9uZ091LThmVUE?oc=5",
-     "source": "뉴스티앤티",
-     "time": "2026-12-18T11:50:02+09:00"
-    },
-    {
-     "title": "엠비디 상한가·오가노이드사이언스 두자릿수 급등…오가노이드 관련주 강세",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GMlRydm91NHl2dWo0S0I4V3cyaF9zNWlaY2pWX2FTSjh4blZtSGk3YkhYalRJTlZ0YXp3VkFmbnlSa2Q5UTI0b296cUFiVWNwaVhUUDFnZ3Q3TmNZbkJMYllUdmtDekV0?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-18T10:26:39+09:00"
-    }
-   ]
-  },
-  {
    "name": "스마트레이더시스템",
    "sub": "코스닥 · 424960",
    "pct": 30.0,
@@ -93,18 +65,18 @@
    ]
   },
   {
-   "name": "나무가",
-   "sub": "코스닥 · 190510",
+   "name": "컨텍",
+   "sub": "코스닥 · 451760",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
    "newsCount": 1,
    "articles": [
     {
-     "title": "[속보] 나무가 주가, 상한가 도달…오전부터 급등세 이어",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DYmM2Z29hT2RlNFR4Mk4zSjh4UERxQ3B2VXFyY19tdWNTYTAyWWdFMEFZX2gtZC16UHFManR4QWVGVG1UbG1CU2Rrd1MxUmdHa2ZtQkhMQ1RCYThNVjRhb1ZtMA?oc=5",
+     "title": "[속보] 컨텍 주가, 상한가 도달…코스닥 약세 속 급등",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1d0dGdXRTU2U1UVpfTnVKQzNicExSZXlyelBldzdJSHZqR3dzbGp0X3BQbEpEWnpqRE9oTzFrQWIxaDZad0RGOXowQ05GSVhsSE83eDlkTGZkeDEtNWVzbTM0SQ?oc=5",
      "source": "CBC뉴스",
-     "time": "2026-12-19T02:24:50+09:00"
+     "time": "2026-12-19T06:55:12+09:00"
     }
    ]
   },
@@ -125,6 +97,22 @@
    ]
   },
   {
+   "name": "한진칼",
+   "sub": "코스피 · 180640",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "한진칼우 29.90% 상한가…호반그룹·조원태 지분 경쟁",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1peTBjcl9yWkhiYTVCSXJEOW5PdmhIV1E3NXF1eUFBOXBoeS1ETy0yYXdMZEIyX0NPVkxlTEcwWlVRdmVSN2hSR1plZDd1UldTTGRxZVpGc3NFVlI1R21veFotVQ?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-19T22:35:00+09:00"
+    }
+   ]
+  },
+  {
    "name": "안랩",
    "sub": "코스닥 · 053800",
    "pct": 30.0,
@@ -137,6 +125,22 @@
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wY0hHeWlYZzlONFlSNnQ0N1dmRzBWVWxGUlItMWpUaWo0T0dYQUVxZnZQSDRqakE0My0xSWM2ZDFiWmlRUzFsNjYyS284TmhZQkZxUXUyNk5pX1dhMkxXMkRmUlFaMzdpSE84?oc=5",
      "source": "kmjournal",
      "time": "2026-12-18T11:15:37+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엠비디",
+   "sub": "코스닥 · 498150",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "엠비디, 상한가 4745원 마감…22일 임시주총서 이사 선임 논의",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ncVhVejVva0F4Qk5ZZ2RXT3NJUlQ0c3psNTB0LVFJUHJZYXg4MHhWQTEyN0JBX1NXNFRfYVFDclJ6aWMzdWptRDJ2Vmg5N2M4bFdZY3NMVmN0bjhYNUhBN3hweXo5TUdNZGlaUkV30gFyQVVfeXFMT2xkQjYtcGdGbzNYdnJIWklTbFMxd0NUQlFoZkNiX2RGcUpHREdnQjB6S0lvNTBOa0dlUlNKZWt1T2NINlVYa1hNeU1FZGZrUUo1SmlUekFCTXJzNGdmRmd1YjRZT1F2cEtCUjM3WUp6Zl93?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-18T15:38:43+09:00"
     }
    ]
   },
@@ -179,34 +183,24 @@
    ]
   },
   {
-   "name": "페스카로",
-   "sub": "코스닥 · 0015S0",
-   "pct": 27.6,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "페스카로(0015S0) 27.6% 급등, 20일 평균 거래량 8.4배 증가",
-     "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNeHpldjJjUjZMWk9LVWJmT2JuU0FmUjVzU0Y0REloMXg1YWdBaW9KSGJjOHh3RnNUTzRyUkVockliVmFJNWM3Zl9MVTBPbTFqS1NMVW9NZHVYNjlWMVZEYURkbUV3ellBTkZvRnYyemVXeEU3RGJXaWZpaVVIWTBDaEJiTmNDSWtLdmVld2oyZXQ1Tzh0QnNTZWVsT3YtVmtjTF9hVkxRc2hqSjVqQ3M4RFl6eGp6M0lNRTUzV3gwWmZDYkxjLUtENnJGZWFnczhTUFM2MjhDRUFGRU15NkVwdkF0b3RwOWhFYzNSRkktcWxWUHZCY2RrWDBOV25qR21fZWxBSTBXbTBjWUFnazVsVTBNWG16Q1d2RUREeQ?oc=5",
-     "source": "티스토리",
-     "time": "2026-12-19T08:26:35+09:00"
-    }
-   ]
-  },
-  {
    "name": "한샘",
    "sub": "코스피 · 009240",
    "pct": 23.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 6,
+   "newsCount": 7,
    "articles": [
     {
+     "title": "'품절주' 한샘 자사주 매입에 20%대 급등…이번엔 다를까",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzVGFtQWtnMWljWWg1UzVWeFZOWUZWRGtFUTQ5SkxBd0V0TlNPNE1aOWJkVmVscHlFcVRWMHl3WWRrNC1EdWF1VTRJZ2RTRXBmSEVZWklrU2RNcGNDSmhoLUNQaVZiMWRE0gFuQVVfeXFMT2lIOE9VcmZSRjV3eUZlTnJtbUkzTVJBa3Iwb0I3eXptellFMXJmVmx5UVVPVmpoZVdVbkJUd1ZyLTdmb056WkRzU1FNNFdlbE8yb2hkSDVldU9jMnhfUmZlWkl4Zzh5cWo0cUVINnc?oc=5",
+     "source": "머니투데이",
+     "time": "2026-12-20T10:55:51+09:00"
+    },
+    {
      "title": "[특징주] 한샘, 300억 자사주 취득 소식에 20% 급등…“소각은 검토 중”",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/18/W3WMZWFNZRB4DMADKPA3VJAQZ4/",
-     "source": "조선비즈",
-     "time": "2026-12-18T14:27:52+09:00"
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1pUQ1NYOXMwV2pvcUx2ZlIweVlZM0hCZ0ctV0pJMDJVVlp5a2RjeGZTRXNpVGIwR2h0LWZzckVDejJUWXExLU1IejB6NUQ5WXBfOWFxbTh3STZOU0FaVXNVLTNINU9ISzlvdmZlWGdxZUtybmxXRFB6UHZYOU5sdnFfd3MzZklJ0gGcAUFVX3lxTE12QU1rNzhWZFFGTUF1QnVma1pJUW5sVEV5OWNDQnV1WF9rSTMxV3BZRFU5WVA3RHRQZmhhbjViWjBCZzUxb2R0SUtoYlR0dGYtRkt3dnVRS1otN1VzTDd0a3E2MVNwZ0NqYzJXdU9QZlFjbEI5QzhmU1BPRlVwNG5VWkQ2RkNqQjNXOUJPQjNBV0JrTWxDWmJoTVpkNw?oc=5",
+     "source": "Chosunbiz",
+     "time": "2026-12-18T14:27:00+09:00"
     },
     {
      "title": "[특징주] 한샘, 300억원 자사주 추가 매입에 23% 급등",
@@ -219,12 +213,22 @@
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HSldWMHZlSUdUY3RzZ0RYMm9YRHZnQ3BaVzhZVE5FcExVTmtQLTVHc0FuT2pkTFRYcXZJcnFLNmVHc3ZtY2VNTnFzZi0zRV9MblF4RWd6RzlTMXRoWFdaYjgxbFdxOVIxd0hQM3Y1Zw?oc=5",
      "source": "이코노뉴스",
      "time": "2026-12-18T10:40:44+09:00"
-    },
+    }
+   ]
+  },
+  {
+   "name": "LS마린솔루션",
+   "sub": "코스닥 · 060370",
+   "pct": 22.8,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
     {
-     "title": "[특징주] 한샘, 300억원 규모 자사주 매입 결정에 21%대 급등",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldjFEa0ZjQUNIcHU5cndpc3dVSUpPOEVETEt3cmF2MkhZWGJUQXlNSXZxbGtQQlFVUGRkejZHazNaMUVwa1YzWDJnMEx3dms0dFpZaVItNnBVZw?oc=5",
-     "source": "브릿지경제",
-     "time": "2026-12-18T10:10:00+09:00"
+     "title": "\"해저케이블 성장 기대\"…LS마린솔루션, 영업이익 전망치 22.8% ↑",
+     "link": "https://www.hankyung.com/article/202612201112i",
+     "source": "한국경제",
+     "time": "2026-12-20T15:53:49+09:00"
     }
    ]
   },
@@ -317,38 +321,6 @@
    ]
   },
   {
-   "name": "지니너스",
-   "sub": "코스닥 · 389030",
-   "pct": 17.0,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "특징주, 지니너스-유전자 치료제/분석 테마 상승세에 17.0% ↑",
-     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5YeU5MdGZIeVBWV3U3YmgtbUc2VHdhay0tUlN1TnVsQm9ZallzWHU5LWdRRnRlUU5nUDdBTlNqSjhjMU9Ma1E?oc=5",
-     "source": "매일경제",
-     "time": "2026-12-18T10:23:55+09:00"
-    }
-   ]
-  },
-  {
-   "name": "넥스아이",
-   "sub": "코스닥 · 493410",
-   "pct": 16.74,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "[마감분석] 넥스아이, 16.74% 상승하며 5,580원에 마감",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1aZW5fR2xjdTRjTi1KZm5RMG1VRnpQZ2NjTWhVRXlzd3dLTkN6bE96b0wtOENyaFNhWEptc0VLLUNVVWh6Z1cxeURQVQ?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-18T15:48:15+09:00"
-    }
-   ]
-  },
-  {
    "name": "펩트론",
    "sub": "코스닥 · 087010",
    "pct": 16.0,
@@ -365,5 +337,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-20T00:52:40.982260+09:00"
+ "updatedAt": "2026-12-20T22:39:54.492082+09:00"
 }
