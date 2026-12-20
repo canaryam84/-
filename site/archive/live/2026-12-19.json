@@ -1,7 +1,21 @@
 {
  "label": "12월 19일(토) 국내 종목 뉴스",
- "updatedAt": "2026-12-20T21:57:19.741133+09:00",
+ "updatedAt": "2026-12-21T05:54:37.937278+09:00",
  "items": [
+  {
+   "title": "한진칼우, 급등으로 10일 하루 거래 정지",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5hUk82Y0g2Tm9iODgtaTZUSXFkLWZ6MXZobGxQSnNpMkJxNklHLWhMVmdWeVZtSEtSODdnMjZfdDNkWHoweFFEejFiUjZXcmoteGRndnM0X2VWX3E2SFV6UzM0RQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-19T23:36:00+09:00",
+   "stocks": [
+    {
+     "name": "한진칼",
+     "code": "180640"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
   {
    "title": "1천원 대신 1천주…삼성증권, 112조 배당 사고 ‘후폭풍’",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkOWk1elVCajAxLWlubWVDN2VPYWRrQmh1cDRqMzFfU1BGSGx6a0YxdUtxbHVheVo5bDFraWpXZk9XcVpncFdJOUpqblc4c2RSVU1TTw?oc=5",
@@ -59,6 +73,24 @@
    "dir": "none"
   },
   {
+   "title": "[12월 셋째주 자사주매입] 키움증권·멀티캠퍼스 등 자사주 취득",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0wYnk5ZEVWdU16M3lDQVBqNU1xbkpKS19sUGZYd3czQUhLTkJHTmJlclhXWlUzbngzMWlOV1pxME1LQ1JVNDYwNVJSR1BaRWVLaFFtVkFDQnJTYWpwRnEtUlBNLU9HQUxDamNPRQ?oc=5",
+   "source": "데이터포커스",
+   "time": "2026-12-19T15:06:08+09:00",
+   "stocks": [
+    {
+     "name": "키움증권",
+     "code": "039490"
+    },
+    {
+     "name": "멀티캠퍼스",
+     "code": "067280"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "호실적에도 주가 하락…삼성전자·엔비디아도 엇박자",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9sTW1GcHlhMlYxMzUwTE5zbzNkZm9KVWdpbkYzYzFMSFR5RGZXLVZ4cWI1VmF0dk1BUVRET2J1Zy1IWThYMzdGVHFhSGxiMUlrVERGWGJVYndDdG44RnRZX3VBbkRONFJzMjQ4ekdvTEpHN3dmQzZZ?oc=5",
    "source": "AMEET MEDIA",
@@ -67,6 +99,24 @@
     {
      "name": "삼성전자",
      "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[특징주] 삼성전자·SK하이닉스 6%↓⋯하루 만에 반락",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XODlDYzNwTWt2UnhXZ3dJVkRtZnYtYkx1WmhVRGM1eUljUTdXS0pWa2s0UGJUUUp3eGZ0a2V1VFNzRWhjYnY5ZDVZeGk?oc=5",
+   "source": "아이뉴스24",
+   "time": "2026-12-19T14:29:55+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
     }
    ],
    "thin": false,
@@ -143,6 +193,20 @@
    "dir": "up"
   },
   {
+   "title": "전인장 삼양식품 前회장, 벌금 납부 위해 주식 428억 매각",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM0o3NDBTcU15RGRuNllJeW5rRUFkSGQwcHl5aU9WS2lHOGNpY1BhRTZFTEJWaXpfTGVoV2tjbkJIVHgzQ242aHpXQTdTZlBOcEVpMzFDcEM5elFLWHdtbWdPTlFkMkduRVUtVlBTUS1ib2llNFlHU3U0a3pfMlhxdkFVc00?oc=5",
+   "source": "글로벌이코노믹",
+   "time": "2026-12-19T11:30:19+09:00",
+   "stocks": [
+    {
+     "name": "삼양식품",
+     "code": "003230"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YaC12aHFkUXgtZVlqSm40MmoxNkttb0JrSTVqX0wtRTRzcURPSTc5X0ZFdDdCVGppcG51b0ZWNUhaRVBVSDdzM3dQTktiZUVYZmdVT0ZhZ2syZw?oc=5",
    "source": "한국경제",
@@ -168,6 +232,24 @@
     }
    ],
    "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "삼성증권, 12월 셋째주 GS건설 등 7종목 매수 추천",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNVNWSEx0cjdsRU5pTkpuTWkyWmlCWmtxN2NDZktlSi03VGUyR0ZUU21nb0hWWEN3ZlBQaVVmNFVYODgteXJoVUhSdENMSno5MXMzWTFtekxLYWpCRjJVU1BIMWNMcWM?oc=5",
+   "source": "빅터뉴스",
+   "time": "2026-12-19T09:00:09+09:00",
+   "stocks": [
+    {
+     "name": "삼성증권",
+     "code": "016360"
+    },
+    {
+     "name": "GS건설",
+     "code": "006360"
+    }
+   ],
+   "thin": true,
    "dir": "none"
   },
   {
