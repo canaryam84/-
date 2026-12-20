@@ -1,0 +1,43 @@
+{
+ "label": "12월 20일(일) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -0.46,
+   "text": "-0.46%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96TGhScXdIZmNUbVViTHZ0dEk1VjVOUUFJc3NqaVFNZ19iTlNGV1MxVElfOG52ZTlyZmV0aDZ5WFIxaXA5OVR6UVdnNXRpT0R1bkdWR2VVcUxqek5nNUtHMUVUdlhtWXRr?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "아이큐",
+   "sub": "IQ",
+   "pct": 29.32,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "모멘텀(MMT) 33.50%·아이큐(IQ) 26% 급등…업비트 240개 종목 상승",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4clpYZmZYdG9uQTdqS2gzeV9FSW9ncGtidldLckw2Y0lrQmFEX1habHVjYjhvQ01xbmx6bkRoN2d0b1NuMFBJUml3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-19T20:01:10+09:00"
+    },
+    {
+     "title": "아이큐(IQ) 24.48% 급등…비트코인(BTC) 6,367만원 업비트 동반 상승",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CQTlXN3hTRHAwZ2VaV2hFWWlBcnVVUEljejZvS08wWlI4a1hSX2NDdzk3RkxGU096WHFnLWh1NWhNZHA0RGFKZDZn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-19T13:01:11+09:00"
+    },
+    {
+     "title": "[업비트 TOP10] 아이큐(IQ) 29.32% 상승 1위…10% 넘게 오른 종목 3개",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuRHZmdUhyVm1ITy1lVmx2cEZWR1hKWDBzYVViNDVzMkR1X2p1Mnl2MlozWHdVOGl4SkFGc2doSXVPSVoxOVZvSTlR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-19T12:01:03+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-20T18:09:28.335113+09:00"
+}
