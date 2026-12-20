@@ -1,6 +1,6 @@
 {
  "label": "12월 19일(토) 국내 종목 뉴스",
- "updatedAt": "2026-12-20T02:24:07.069848+09:00",
+ "updatedAt": "2026-12-20T10:46:58.716877+09:00",
  "items": [
   {
    "title": "[ET특징주] 코스닥 입성 첫날 '32% 급락' 충격… 엘리스, 하루만에 반등해 '상한가'",
@@ -15,6 +15,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "바로팜 상장 사흘째 주가 하락세…공모가 대비 47.5%↓",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WOHl4UVY0UGx2eWF1dXRTNnNkanl2eWpoU3o4Q3E2U1RFcWl3R256cTZZSVhsaWRJcWV1MndvTWhkelZYbllzMlBtaDFBenRkT1M0?oc=5",
+   "source": "데일리팜",
+   "time": "2026-12-19T22:53:14+09:00",
+   "stocks": [
+    {
+     "name": "바로팜",
+     "code": "0153R0"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "[주末머니]\"손보사 배당 재개 기대 커진다...'톱픽'은 현대해상\"",

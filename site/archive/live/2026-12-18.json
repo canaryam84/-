@@ -1,6 +1,6 @@
 {
  "label": "12월 18일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-20T05:24:05.596339+09:00",
+ "updatedAt": "2026-12-20T10:46:58.716877+09:00",
  "items": [
   {
    "title": "포스코퓨처엠, 글로벌 업체와 4천200억원 규모 계약",
@@ -879,6 +879,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "김철수 전무, 삼양컴텍 주식 1000주 ↓…지분율 0.02%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WQ1BqankwcFhNdFR5ejRGbzlQQ3pGVUlvRF9nODk2MW9ORy1hTmUtd0M0WXNkX1JNb0pSMnllYlNxNl9vU2hqREZhZWFTRFZPNGpCeDVtNW84UlI4ZXBwZldEREhOY1BSTXNVUjVYU1U4U28?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-18T15:51:12+09:00",
+   "stocks": [
+    {
+     "name": "삼양컴텍",
+     "code": "484590"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[마감분석] 삼현, 뚜렷한 공시 없이 소폭 내려 8만1100원 마감",
