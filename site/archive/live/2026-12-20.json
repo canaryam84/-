@@ -1,6 +1,6 @@
 {
  "label": "12월 20일(일) 국내 종목 뉴스",
- "updatedAt": "2026-12-21T05:54:37.937278+09:00",
+ "updatedAt": "2026-12-21T09:01:30.542583+09:00",
  "items": [
   {
    "title": "HS화성, 안산장상 공공분양 아파트 수주…지분 계약액 약 760억원",
@@ -221,6 +221,20 @@
    "dir": "up"
   },
   {
+   "title": "'품절주' 한샘 자사주 매입에 20%대 급등…이번엔 다를까",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAzVGFtQWtnMWljWWg1UzVWeFZOWUZWRGtFUTQ5SkxBd0V0TlNPNE1aOWJkVmVscHlFcVRWMHl3WWRrNC1EdWF1VTRJZ2RTRXBmSEVZWklrU2RNcGNDSmhoLUNQaVZiMWRE0gFuQVVfeXFMT2lIOE9VcmZSRjV3eUZlTnJtbUkzTVJBa3Iwb0I3eXptellFMXJmVmx5UVVPVmpoZVdVbkJUd1ZyLTdmb056WkRzU1FNNFdlbE8yb2hkSDVldU9jMnhfUmZlWkl4Zzh5cWo0cUVINnc?oc=5",
+   "source": "머니투데이",
+   "time": "2026-12-20T10:55:51+09:00",
+   "stocks": [
+    {
+     "name": "한샘",
+     "code": "009240"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "현대건설, 파푸아뉴기니서 2.1조 LNG 플랜트 수주",
    "link": "https://www.edaily.co.kr/News/Read?newsId=01374326645680488",
    "source": "이데일리",
@@ -361,6 +375,20 @@
    "dir": "up"
   },
   {
+   "title": "인터엑스·데스틴파워·엠디에스코리아 등 4곳 코스닥 입성[증시캘린더]",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01207046645680488",
+   "source": "이데일리",
+   "time": "2026-12-20T09:00:03+09:00",
+   "stocks": [
+    {
+     "name": "인터엑스",
+     "code": "480200"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
    "title": "스피어 “글로벌 우주발사업체 ‘공급망 전략 허브’ 역할 수행”",
    "link": "https://www.etoday.co.kr/news/view/2569289",
    "source": "이투데이",
@@ -387,6 +415,28 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "펩트론, 아이티켐 수주에 11%↑…알지노믹스, 상장 1년 만에 CB 발행하나[바이오 맥짚기]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcTBzbndiR1VjTXFzeFdLZFFCanI0TEVySG1wSERSaGNoc00zSHBRTW8wYWF6WXZNWmdSLVpaV1NLNmV2alNIUDkwNGxVcktOOWxIM1EtOHMtUUhqaTJPZFBZTm9VZFlRd182Q0dLWG9YTFkzTzVOcWlTa1R0ajdPag?oc=5",
+   "source": "이데일리",
+   "time": "2026-12-20T08:26:02+09:00",
+   "stocks": [
+    {
+     "name": "펩트론",
+     "code": "087010"
+    },
+    {
+     "name": "아이티켐",
+     "code": "309710"
+    },
+    {
+     "name": "알지노믹스",
+     "code": "476830"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "맥쿼리 “삼성전자·SK하이닉스 PER 2배…실적 하향 폭이 관건”",
