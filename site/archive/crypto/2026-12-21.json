@@ -1,0 +1,71 @@
+{
+ "label": "12월 21일(월) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -1.41,
+   "text": "-1.41%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrV3hxX3lHekQwQjZMU3FNalJxUUllcVVxV3UzM1hJdUxUakltdWJGRnFQek04YktURjZOMUdKcTliWTJpZEZ0SEw3dzF0WlI1b2lXWkVmeVNwSVNaRUgxa0dMTDZZMjBQ?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "유에스디에스",
+   "sub": "가상자산",
+   "pct": 69.75,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "유에스디에스(USDS) 63.14% 급등…업비트 87% 종목 하락 속 859억원 몰려",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5rdHB5Sk4zQjRfajBKdWRvbDNFYmM2RXFTdFJwUTREWGZydHBHN1hubW1CZS1IUThkeE55SHhZSXZqOUZSVGZ3d2lR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-21T08:01:40+09:00"
+    },
+    {
+     "title": "[아침 시황] 비트코인 6,286만원…업비트 유에스디에스 66% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LUjJ5dzhpanhXbXJKckU3UFFpRmNDTTgxMHFWSkp6Z0JxVks4LTJYSlU0T0xnTjRGaUJOWno1VWM3SFVTR2xHa0J0UHNueU8xbS1yOW5jMUNwNVhEX3ZSQdIBZkFVX3lxTE1tS1llNU5JUkNDX2hyNldzLUdoRkQwLUNPQ3ZiUXkwbEhvaW9KQnRmSDNIWHRzNTZSdG1veTk0clVkQ2xSWUNaS1pMWEh0Y2ZsYTltdEdVaXZpUnJtbU0tWnotb3oyZw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-21T07:30:38+09:00"
+    },
+    {
+     "title": "유에스디에스(USDS) 69.75% 급등에 거래대금 652억원…업비트 83% 종목 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11N3g5TVhrUDBtVWJYdXEzSThzOTlGQWlHdjdmQzRTQXNFNmhMTmJxNndNSzcyVTBtWkZGSnB3dWoxdFhSZVZoOGFn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-20T20:01:24+09:00"
+    }
+   ]
+  },
+  {
+   "name": "얼어붙었는데",
+   "sub": "가상자산",
+   "pct": 64.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "코인 시장 얼어붙었는데 64% 급등…유에스디에스에 돈 몰렸다",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oRzh6N08yQUtxVkNaY0l3S1JxMGZ3d2VvSGVwcHZscGt2ckZfM3h2cXNBM1JiazV5NWVYYkh6OVVnY1gtY2h1aHNmUi1tbXZ5YXpENkVFaHZhRDA2ejVRZmJySFgxVkYyaFpLZmpUSndVcmPSAXdBVV95cUxNNjNhODVVQ3dZRlpuNDd3YTJBc1JYS2pteWRYc0VnN2JkelRfV2JDZm1hRmh5cHhCVXlXY2Zpa2VHaHFsRFdxQThwc1lWU0ltMWRnSGlRUHU5QU5CTko4NEkwUlpiWExBMXR5NTJXNzJIMTRKVllZVQ?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-21T07:48:36+09:00"
+    }
+   ]
+  },
+  {
+   "name": "스타크넷",
+   "sub": "가상자산",
+   "pct": 22.56,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[12월 21일 코인 가격] 비트코인 1.41%↓, 스타크넷 22.56% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrV3hxX3lHekQwQjZMU3FNalJxUUllcVVxV3UzM1hJdUxUakltdWJGRnFQek04YktURjZOMUdKcTliWTJpZEZ0SEw3dzF0WlI1b2lXWkVmeVNwSVNaRUgxa0dMTDZZMjBQ?oc=5",
+     "source": "IT타임스",
+     "time": "2026-12-21T11:27:03+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-21T19:16:51.697975+09:00"
+}
