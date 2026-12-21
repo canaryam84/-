@@ -15,22 +15,36 @@
    "pct": 1.92,
    "text": "+1.92%",
    "exact": true,
-   "source": "산경투데이",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkb2ZxTU9ObnFmbkU1czRmX2cwNlYtNVZLdlVMdWFMVXRVazFKZDBSa3p6VlJWTGd2N0lpUXc5OS0yaUVjVE1ibnUxZW5nMWIzRzBDZU05emlaSGljZzFSVnIzeDd0SnEtWTM5bnF4YzbSAXRBVV95cUxNNUxpRDlMb0hLWkdQQUs2MkYtWmowVklXN2twY0p5WjdiQlI4cHl4RGhVT2xoVXpnVkUyTHBfbFFtLTd6S1AzMHp3X1dpM1hXbjkyT0M2NkJoeHFWZHR0YWp4OUNNNU54aDV0Q1cyV2ZDWFA5NA?oc=5"
+   "source": "뉴시안",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMTWdDakF0Y3o0c1Y2bEJGZm1FVlpoSTJLa0pDVmhManhObDZHTFgwRjRvLVNqQTJNMEdDZVhrcW1GMFk5UTlLU3M1dlVfd3l2amc1UWpOMlJrd1J2VXhFUUZRSjJyLXJhSm5Meg?oc=5"
   }
  ],
  "items": [
   {
-   "name": "DAAQ",
-   "sub": "DAAQ",
-   "pct": 43.0,
+   "name": "Nvidia",
+   "sub": "NVDA",
+   "pct": 35.0,
    "newsCount": 1,
    "articles": [
     {
-     "title": "DAAQ stock jumps 43% after terminating Old Glory merger deal",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUktoVXc4UUdGazRLQUJkeXRLV29keVZUSXJOUjhyaGFNdmdNTHV1ZXk4YzN3NmlkRjE0LUNzNVhQZTZrZ0xJdXA5WjVWRnhrTGVfVGUwR3hLcWZON2w2Wl9JZEwzZUpTZUFOS0tmZWctQ0ktdUI1RXBOelBpeTJ1MVk0XzhONjBLZ1lWa2xsNV83N2RUcm92NVNEd1VNY2VxOHB0clhRMlNBX2Z5SHNZYzlST3l3dWpUeEY0?oc=5",
-     "source": "scanx.trade",
-     "time": "2026-12-19T16:37:46+09:00"
+     "title": "Nvidia shares jump 35% after Huang reinstated as CEO following Trump defense",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM01WZzcyaUNsb2d4Rk53T1hoOTVIODBjZE5ZY1R4amdaXzZBQkktdVkxTTcyLTYtOERIdi0tR2RjajgtRjU2NzlENjVKNC1uYVRGUE5oMnBRalNhWnhvcDRIVzNsS0dyazBBZG9ONm5kR2YwTWtGUEZ6MHBUZnQyek5VLWI1MWNkVzQ1d0tMZkdKcDAtMGJqNmFEOVp3bnNoazVUM3pvWWt5bXFnY2NTRmJ4NjQxMEdoSXJvOTVPRG1VVXRaM2pWOC1jWHhpN3lodGln?oc=5",
+     "source": "The National News Desk",
+     "time": "2026-12-20T00:58:09+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Fluence Energy",
+   "sub": "FLNC",
+   "pct": 31.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Fluence Energy shares jump 31% over five days as AI optimism spreads",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcTlsRDBkc0JuMHF3WlZUT1hZTVU0cy0zV3EzMWxMelI3WFFMdEpSN3JHeU43cGZXb3VFRzJuNFJ2NlFUSjNOc3ktbVhTRlZYdDQ3SWctOEU1bFlGMS15RVVUNmM1Y0xEcmdBTmNFRjdROXdzLWZXa2ZZNV9iVFZGSXlTbUJ3dElSbjdhMFh0NXI4cm1xa2Jab1d6WlJiN21sODBSR0otand6QQ?oc=5",
+     "source": "JournalArta",
+     "time": "2026-12-20T09:57:00+09:00"
     }
    ]
   },
@@ -49,5 +63,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-20T09:35:36.218866+09:00"
+ "updatedAt": "2026-12-21T09:58:52.772585+09:00"
 }
