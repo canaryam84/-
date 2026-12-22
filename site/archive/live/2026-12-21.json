@@ -1,6 +1,6 @@
 {
  "label": "12월 21일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-22T01:27:26.759010+09:00",
+ "updatedAt": "2026-12-22T12:46:47.745912+09:00",
  "items": [
   {
    "title": "‘놀텍’이 뭐길래?…일양약품·우선주 나란히 상한가 [종목Pick]",
@@ -131,6 +131,20 @@
    "dir": "down"
   },
   {
+   "title": "우리기술 주가 8.04% 급락…9000원선 이탈, 반등 여부 주목",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yN3RnWndWZUpFSXRDRnF6VlRzVENmbnRkYVRha0ZjdDkxRlBiTWoxZzJTelhYdldoSzZDTjRhZ0hBckpHWnduclM3bmFaT3ZCVkhsWjFuVnVZN0FsdlcwZkUzVQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-21T20:13:52+09:00",
+   "stocks": [
+    {
+     "name": "우리기술",
+     "code": "032820"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "아이씨티케이, 투자경고종목 주가 추가 상승 시 매매거래정지 예고",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uZ3VsckVaRy1FQXl6SjFzZERFelhIN1lfdVRmeEp6RlFuZm1ZZnVwZXVjMWJKN1B5UExGOThibXd5ai0xZ19FQVJWZzFTX2F6aVRScDB5Rkp6bTN1MUc0YmUteXBjbjhSSmVtNE9hQmxKUQ?oc=5",
    "source": "톱스타뉴스",
@@ -171,6 +185,38 @@
    "dir": "up"
   },
   {
+   "title": "STX, 종속회사 STX리조트 주식 전량 처분… 실제 매매대금 2억원",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83cFNiLWU4LUtUN1BDZWVKYXl1MUtydWs0dXplMHZwc3huWTdGbUtNRE5hSWFDZlFQa0p0WVJuY3dZREZwM09YYncwWHc1ZHp5aWhGaDFHSXVQQkY1?oc=5",
+   "source": "CEO Economy",
+   "time": "2026-12-21T19:17:18+09:00",
+   "stocks": [
+    {
+     "name": "STX",
+     "code": "011810"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[주가로 읽는 K-뷰티] 에이피알·달바글로벌, 외국인 비중 축소...주가 20% 이상 상승",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiaXc4bjJuckNXcUpVa01DalFDRjEya2w5eUNqNTRfX2N1SThMY0VYY2JjdVRndkJhVlhlWlN5OER3NUcxZWNpZ2pvcmpUWDJ1RWR4ajZhTnNqWTZhV3Rtc1lNQTBKdGFYdkE?oc=5",
+   "source": "뷰티경제",
+   "time": "2026-12-21T19:06:36+09:00",
+   "stocks": [
+    {
+     "name": "에이피알",
+     "code": "278470"
+    },
+    {
+     "name": "달바글로벌",
+     "code": "483650"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "대동기어 주가 하락 속 회사채 280억 미지급",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TZ1RPQUdPdk9DVllIS0N0RWtUUk5XSlB5bzkwMjFPMHBFMERJVllPODRtZmtHdmhiMzh2V3JBN1hqQ0JTMlNiMml1Yw?oc=5",
    "source": "재경일보",
@@ -197,6 +243,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "에이피알 주가 24만원대로 밀려…1만8000원 하락, 해외 성장에도 수익성 부담",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5saVFsQTMzbWxIanpzQVVGNlR1MVcwVThnMEJQWUtNNjBKYVlyTlFPUS1NRUtndlNydHFRQzk0WFRIcWJBV3YyX2hUV3FTZ3J6WlVtNnNvMDBaeGNFb0NSZTlrRQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-21T18:30:44+09:00",
+   "stocks": [
+    {
+     "name": "에이피알",
+     "code": "278470"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "알지노믹스, 500억 CB 발행 결정…상장 1년 만에 추가 자금조달",
@@ -449,6 +509,34 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[속보] 알테오젠 VI 발동, 주가 주초장 장초반부터 털썩",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TSlRZR3RSSXZnVlJST0pXbk52NlE4QUxIaXJfaHZTVUtiMTVUcUdMa19NNFpXZ1BIRnVfWHVXV1JwV1JzNW9hNHRXRE9ZY05aRnd3bW5rQXVHRjNjUS0zNmVLVQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-21T16:56:35+09:00",
+   "stocks": [
+    {
+     "name": "알테오젠",
+     "code": "196170"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "위세아이텍 김다산 대표, 보유주식 1,875,729주로 증가… 지분율 25.40%",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SUlRNcEFON2d0eE1Cak5fb0dHVHNLbWFMeU02QkNpaGZPb1VTZ0E1TGhLeWxoUGxWZV9VZDdWYWF2aWNUU3FTZjB6TnpQMUduOHVLdTJOLXQ0MHJMY0Z0RkNobzdKZE84S0U1QQ?oc=5",
+   "source": "파이낸스투데이",
+   "time": "2026-12-21T16:56:31+09:00",
+   "stocks": [
+    {
+     "name": "위세아이텍",
+     "code": "065370"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[급등락주 짚어보기] 임상·비대면 진료 호재에 바이오株↑⋯큐리오시스 上",
@@ -723,6 +811,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "한화투자증권, LIG D&A 목표가 72만원으로 상향…천궁-II 수출 기대",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MYllsSDRxLVVQMlZrNGlIbEg0dUQxSzc4dUxyTk1wem1fWHlrd3RsZnpNYlZaNHRsRzJxRDlteXh3TzRJNUhsQTQ5RkMtNE9Wc3lTWjNLNWpEenN3MVdzNGw1TDRIeXRUdjdWN0ZUcVpfSE0?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-21T16:24:00+09:00",
+   "stocks": [
+    {
+     "name": "한화투자증권",
+     "code": "003530"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "원전 수주 지연에도 목표가 선방한 삼성물산...‘반도체 하이테크’가 실적 뒷받침",
@@ -1219,6 +1321,20 @@
    "dir": "up"
   },
   {
+   "title": "신풍 29.01% 올라 1263원…최대주주 변경 제안은 검토 단계",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hVGhKaUpPVzhOMGxVLUh3UGtpY2hESTgxVGU2ZHRIb3loekNyaHVBU2ZDUkxKU3V0YlozRzZuWFM4WEhoeEhhR0d2S2lfU1NCR0hyNWVfck1KejYtQ3RNa2V1TUtEd0JRRjdsYk5n0gFyQVVfeXFMT3lUNm9Td0QxT3I5eFZVTWlYZHhGQ3ZWcV9rM2ZWOEhIWFRKdEZueTZYTC1rSGs5S3dLVWk5NkFJUVdPdkNHb0VZRkJjd1loVHp1ZmFDbXlvRmh5UWFFXzVYc1pzbnZrX2xaWDQtRTd6d2RB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:44:37+09:00",
+   "stocks": [
+    {
+     "name": "신풍",
+     "code": "002870"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "소마젠 3415원 상한가…정기주총 권리주주 기준일 공고",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DZUs5cEtuX1g0OENxNWZPdE9wUWQzcWtIcTVwc0hSckdnU2tnako2aHFkRjBrVjRjRHNyRkl1V01pZHlsQWUxTE1HT3pvLUNqdDdKRzNSeGlheGxOMWRycGFWNW1fZWxtbnR4dW530gFyQVVfeXFMTjFaMHpuUGJsRTZUVE5wVzRlNlZETldQOWgwOEVwOTRxbmNBeG5GUzBmd2Niak1JeFppNVh5aHlUdWtfNXFteENuUmh6ZWw1NlpFbFloaXdTcDlfYTJ0eTZHSWI5VFk1Q3E3QnpPWEdIREJB?oc=5",
    "source": "잡포스트",
@@ -1227,6 +1343,52 @@
     {
      "name": "소마젠",
      "code": "950200"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "지니너스, 2805원 상한가…9월 누적 매출 83억원",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VenhsUVhCM1hYc0RKdFQ5ck03ZkRDUmhVRDd4cFA1RVprYkNMVDlMdVJvOGJ6ZHYtcGZpR00tTUF1SWFFd0xuOGk3X2V3cUlIN3ptbHZBQlQ4VHdkME1PaWdnSWFhVEtXWU54cTl30gFyQVVfeXFMTmFtak1uS3VMbVdwNHVJNmFLTUxqcjNNdkQ4QnpYakx4bXBMSEpLNzRuVk5aXzBjUnJhcXFIS29SeG84bG42ZXA3RU5zWFVjS09vWnZNeXU0aURMLVdaci0xSUtnWnlDbndIU2lGWGFkYlB3?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:43:35+09:00",
+   "stocks": [
+    {
+     "name": "지니너스",
+     "code": "389030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "온코크로스 4795원 상한가…에이프릴바이오 등과 후보물질 공동개발",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNHZzNWFkeW4tbS1vRnNtTFNnOGxEb1lCczZTQzRMN3hLcVlUNlphZXYwT0s1QTFINHRxZTBHYTBGdVFNRVhaVm1UNG54VzYxdGc5MXNqazBkaVREREJZbmwtYkJSQ1AtOVFRV3FB0gFyQVVfeXFMT3g4VE82WXdYcTY2YmtQeE5NSWNjREdJZWZ3TFpfSFZxNjhrQUxlRDBZT0xaVEdXdkU1UEFnZEdwc3k3MkxpYWRCTm5HaDY2QXJkUkhnR3J4LUt1WVY3NUN4TWlYc2hfc1o3RnEwOHhOY2hn?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:42:33+09:00",
+   "stocks": [
+    {
+     "name": "온코크로스",
+     "code": "382150"
+    },
+    {
+     "name": "에이프릴바이오",
+     "code": "397030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "일양약품우 8110원 상한가…하반기 거래량 요건에 거래소 예고",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14dWhNeXZRVVZnSzE2MUtZZndNYWpnVG5iRWtzbWVpQnY5OWVyanQzY2pKMUxRenI4YnM0SFdJaXhXMU9ZQ2E4S3J5S3ZadnNaRE51bDhxbFVxQTljdVQ3dDJDd2p6dE41Y2sxanh30gFyQVVfeXFMTnAzb0t1cm9TcXNka2hJMllvX3BOYTMyZ3dZaHRyUEMtQVBRMkFXZThvSGM0NEhXdUJCVnM3bjNxaTFqQnpsRHZJQW1hTDBlX2FwRjY3aEFhUGVRdGpBUFhlNjNTMWh5bDlIUmhOUWZNT2RB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:41:51+09:00",
+   "stocks": [
+    {
+     "name": "일양약품",
+     "code": "007570"
     }
    ],
    "thin": false,
@@ -1255,6 +1417,20 @@
     {
      "name": "대상",
      "code": "001680"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "윈팩 2340원 상한가…분기 영업이익 흑자 전환",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nVl85UlBlNTJiLURqY0pUWHUwN3BxVWxNZHFlNGRjSjNTaXZkU0dpM3NXX19nSXR5QzlCb2pFMUtseUY2T242bkNiajM5N3VWcUFYUmVnNklkcDNZQ3ladU44bWkzaE9PZDdLODhn0gFyQVVfeXFMT1Y0VVFXZUVGdzRvRmhnNW1RUW9QY1FnNFhfUC1qOTJ1SWFEUDFianhnV1AyNUdwd3hsVDd3MmdmS2lzajVMVjdPWTZDd0phSldmaE1RbkFvUXFSbkFndEMwN3E4bjA3N2EtaGZhSUROcDFB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:40:49+09:00",
+   "stocks": [
+    {
+     "name": "윈팩",
+     "code": "097800"
     }
    ],
    "thin": false,
