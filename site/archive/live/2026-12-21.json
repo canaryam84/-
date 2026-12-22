@@ -1,6 +1,6 @@
 {
  "label": "12월 21일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-22T19:52:09.601713+09:00",
+ "updatedAt": "2026-12-22T23:42:38.623057+09:00",
  "items": [
   {
    "title": "‘놀텍’이 뭐길래?…일양약품·우선주 나란히 상한가 [종목Pick]",
@@ -78,6 +78,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "네오사피엔스(0161M0)｜챗GPT 음성 플러그인 상한가, 순현금 300억원과 4분기 흑자 조건",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjBRbW9sOXNWYkhoQ0tHYWhMR0NEMFNpaHVSRjZINjB0QWZHSkwtTXltZkhKZGs4ZVlNaFYwS3hfYndyamRWYnpQdGVoWFIxNVdwQ3ZnSkhJRkNhNW5IOWZWWVlqVlZ5ekI2Zi1xdy11bUphNC12Um1GcWxFWDhPVEVEYUx5ZEliVHlB?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "time": "2026-12-21T20:46:00+09:00",
+   "stocks": [
+    {
+     "name": "네오사피엔스",
+     "code": "0161M0"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
