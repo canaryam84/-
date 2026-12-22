@@ -1,0 +1,299 @@
+{
+ "label": "12월 22일(화) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": -2.21,
+   "text": "-2.21%",
+   "exact": true,
+   "source": "YTN",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PU3VYTEV3NENjbHI0ZXZRQkQyaUcyem5wajU3Ny13SFBVMUgzM2l3TUFDUnoyOVRUdWJlbXBaS09lOTdjR0ZsVENPc0VTX0V4RGtQZXZyLU42OXgxQjNvcE1icEV2OGFlTmJoTUUtaDZ4V3VyQWc?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": -1.97,
+   "text": "-1.97%",
+   "exact": true,
+   "source": "뉴스1",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RSXZFV19TUWctWFZ2M1JYVkJhNlRyb2Q1T3JPMEdhZnhhNXI5M2xOeG55X1UtM2g2eUVZT0ZZVF90SVZDbjhaMWNlN28ySnFSX09YbWdqTUpCeHc?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "비트맥스",
+   "sub": "코스닥 · 377030",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 11,
+   "articles": [
+    {
+     "title": "[급등락주 짚어보기] 비트맥스·AP위성 ‘상한가’⋯유상증자 앞둔 디티앤씨알오 下",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qWmdXM3AzMWhjZTBxanlncDl4ZHdSYmxtYXQ2WXpVUTIwUlJEdHVGY1V0aWNHejZ1VFZTS2hqNjhORWlGejNLa0tmdlowRVhxdHFrdQ?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-22T17:57:00+09:00"
+    },
+    {
+     "title": "코인 손절하니 비트맥스 상한가…무너지는 ‘코인 트레저리’",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbHZhZzdkQ1k0aVB5LXdUNExPTmFzeW9BdHkyb1JEYTFzbVlqOHYzUjJiMVhXRXZ0bnRRVVNfdXlXQnI3WnlxUlZqMkEyeWV4TUHSAVNBVV95cUxPUjg0Zl9idkJoZWR3NFpLejBUM25BSUxDWm5pQzdfLTlsS0dFVmhMaEl2RUE5MTZUem9YSlJna2pNWUp5Z2RpSDVsX2lRVkh4d0Ixbw?oc=5",
+     "source": "서울경제",
+     "time": "2026-12-22T17:55:59+09:00"
+    },
+    {
+     "title": "[오전시황] 퀀텀레일, 디에스케이, 비트맥스 상한가...데스틴파워 115% 상승",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DNDJYcVBzb0wzbmU3ZkxNOWdydFlQYjVNOE82c2VQc3YySWhFeEhlVVgwd1FaVmhhNkNvbjFuT2M3Z19samdzV3dqeC1Gc2FfdVlHczMyZWc4b1YzVmV3SENmZlZJZVVGOWc?oc=5",
+     "source": "중기이코노미",
+     "time": "2026-12-22T12:05:42+09:00"
+    },
+    {
+     "title": "비트맥스, 비트코인 전량 매도 결정...주가 상한가 기록 (BTC, Bitmax, 매도, 주가)",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1LR0JSNV9ZRkJoMm91RG5JbXlUelQ0ay00MHZpNzFFR25ZcjNqUjY4anBPeTIxYnE0NktjcFNZdUp6ejVDYXlfbElsb1JwRFBpcmk5Yjl6Z0xmMWlnNFA5ekFwX0VwVVJUSG9HRUVR?oc=5",
+     "source": "민심뉴스",
+     "time": "2026-12-22T12:04:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "AP위성",
+   "sub": "코스닥 · 211270",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[급등락주 짚어보기] 비트맥스·AP위성 ‘상한가’⋯유상증자 앞둔 디티앤씨알오 下",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qWmdXM3AzMWhjZTBxanlncDl4ZHdSYmxtYXQ2WXpVUTIwUlJEdHVGY1V0aWNHejZ1VFZTS2hqNjhORWlGejNLa0tmdlowRVhxdHFrdQ?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-22T17:57:00+09:00"
+    },
+    {
+     "title": "[특징주] AP위성, 초고해상도 위성 데이터 처리장치 개발 계약에 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1FZ0wtV1l3elVaR0hwUWw3eUZxNmJlM1F2X09aZEd4RFF3b0JUM3NOSU1pcGhRbkEtMXFnem5jU29FM0hGQUEwdzdFemdvMm5oSDVNaWhGTm90X1VsWFQyc01Md1M0TV9fcVE?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-22T17:03:38+09:00"
+    },
+    {
+     "title": "AP위성 주가 16% 급등…두 달간 510억원 수주·증액, 지난해 매출 넘어",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51TU9VYnlQTUNkT1VINFp3c1ZCRktvbVdBSE1ZRGcwdWV1RmpaVXh0WXlBZEFNN0NiX2ZWTlloYlBEVHJ5d2J2VE9aY1VmREREQXJ3b25CUXA0ZVFmcXQzY1RXZTVhOXFBNEVpcW9vU1A3QQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-22T14:18:54+09:00"
+    },
+    {
+     "title": "[특징주] AP위성, 장중 17%대 급등하며 강세 지속",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GRkhfSm1MMnZBSEVSamJWZE9RbFZoX3h3d0lBWS1tV2VkOXlOMElNXzkzeFBFNUsyVGwtWHFyQTBUQ01xdTN5SUxjNA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-22T10:23:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "퀀텀레일",
+   "sub": "코스닥 · 070300",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[오전시황] 퀀텀레일, 디에스케이, 비트맥스 상한가...데스틴파워 115% 상승",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DNDJYcVBzb0wzbmU3ZkxNOWdydFlQYjVNOE82c2VQc3YySWhFeEhlVVgwd1FaVmhhNkNvbjFuT2M3Z19samdzV3dqeC1Gc2FfdVlHczMyZWc4b1YzVmV3SENmZlZJZVVGOWc?oc=5",
+     "source": "중기이코노미",
+     "time": "2026-12-22T12:05:42+09:00"
+    },
+    {
+     "title": "특징주, 퀀텀레일-유심(USIM) 테마 상승세에 17.16% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YVGJiMFNWbVRWMU8ySHZjTEJaYWp6UEo1WHNyOVR4dnZHT0ZzREpoNzFUa0JLYklpVmRyYnZzWEJRUW0xUEtKalN1R05ON0dnX0E?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-22T10:23:43+09:00"
+    }
+   ]
+  },
+  {
+   "name": "디에스케이",
+   "sub": "코스닥 · 109740",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[오전시황] 퀀텀레일, 디에스케이, 비트맥스 상한가...데스틴파워 115% 상승",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DNDJYcVBzb0wzbmU3ZkxNOWdydFlQYjVNOE82c2VQc3YySWhFeEhlVVgwd1FaVmhhNkNvbjFuT2M3Z19samdzV3dqeC1Gc2FfdVlHczMyZWc4b1YzVmV3SENmZlZJZVVGOWc?oc=5",
+     "source": "중기이코노미",
+     "time": "2026-12-22T12:05:42+09:00"
+    },
+    {
+     "title": "디에스케이 주가, 상한가... 무슨 일이길래?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUdlFFT2hETk9WTzNnaXBkOTl4bWlGU2gwVlh4NjZua3pDQWNtc2lRRHJNQ3loajExMjhMYnRFc013NmNzM2plQW03QXg1WTEwRW1Ednd4MjRlNmllNzkxbFNfMFFZZm4xdXc?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-22T09:50:08+09:00"
+    }
+   ]
+  },
+  {
+   "name": "마크로젠",
+   "sub": "코스닥 · 038290",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "마크로젠 주가 상한가 이어 9% 상승…비대면진료 시행·875억원 주주환원 재원 주목",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE80N29RT1lTRHZQR2NWUDVheUxNbG5hX280dHV0cFNuOUU1TU5tV2J4aUM5LVpjTHI0aVRBSmZwQ3JsTTZ2QjZ0YTNoWEFyaVJTRV8tcXZLLUI3TmpaQXJPOTVMQlJwMnVXZTd1OE5RYkxQZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-22T15:04:38+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한진칼",
+   "sub": "코스피 · 180640",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "한진칼우 29.90% 상한가…호반그룹·조원태 지분 경쟁",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1peTBjcl9yWkhiYTVCSXJEOW5PdmhIV1E3NXF1eUFBOXBoeS1ETy0yYXdMZEIyX0NPVkxlTEcwWlVRdmVSN2hSR1plZDd1UldTTGRxZVpGc3NFVlI1R21veFotVQ?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-22T10:36:01+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한컴위드",
+   "sub": "코스닥 · 054920",
+   "pct": 25.86,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[특징주] 한컴위드, 양자내성암호 웹 보안 특허에 25.86% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KZklqZk9nYzJ1LXc3Y3YxaXJDaWc3alZUMTFEU1dvQjFwYy04eXNQVXpVTl9aZUY3UmRaSWJkTEhXQ2JrOTNMUEZReDJCT1JQSXZHYk5fTkloQzJEUjVNTi1FbGVFclViVlE?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-22T17:15:25+09:00"
+    },
+    {
+     "title": "[마감분석] 한컴위드, 25.86% 상승하며 8,080원에 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1hR1ZvR3FhaUJfOHM0VjJ0RW9mMXFpaWU4cF81V3VpN2w1Wk9tYWJXRnExT0RGYVlpQklkRm5RX0M2YTFtUXU4anEyQQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-22T15:48:05+09:00"
+    },
+    {
+     "title": "한컴위드 주가 23% 급등…양자내성암호 특허 주목, 보안 매출 비중은 2%",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4T3V0azNMY09Mbm5hRWVSUHZzT2tCZllpaVZmTWFicnlaY0l5U214VXdQS2lWVmswNmtuRmhQb3RtT0NSXzktQUlfS0VYdEQ2bng2SWtnSnY4a21nUU5LdTlDQkczcnF1TmxfV0ZDakhQQQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-22T13:15:24+09:00"
+    }
+   ]
+  },
+  {
+   "name": "삼미금속",
+   "sub": "코스닥 · 012210",
+   "pct": 24.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[속보] 삼미금속 주가 24% 급등…주초장 VI 두 차례 발동",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OWW1WRVNjS3dteVRMXy00TXdWb3plVXVBLVhKcGhwY0tQNHA3WXdfWjdBN1htQURtdFdUY0dEZFVYa1JhTnlsMFFmamFDQXV3ZF9mVXFNV296aG03Y1hWeFhmVXRJM21u?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-22T18:53:52+09:00"
+    }
+   ]
+  },
+  {
+   "name": "하나에어로",
+   "sub": "코스닥 · 271160",
+   "pct": 23.58,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 하나에어로 23.58% 급등 마감 8700원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HYjBQUG8yUGphWDlFcE9VU2NXbFRSREtvTy1MZHdsZ1V6WVdrdjBDWUxNZUNERXkyZjNfd2MyUzNHZGF6NW0wdVJzdw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-22T15:48:19+09:00"
+    }
+   ]
+  },
+  {
+   "name": "루미르",
+   "sub": "코스닥 · 474170",
+   "pct": 18.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 루미르, 특별한 공시 없이 17%대 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBXT2U2emNnT1NnQjJUWFVUWmhKZ0tuajhmU0N1QVAyc0F2bXQ3R2ltYzA0RDhfeDBVNUF6U0NLTGhVSW1GMkp5SF9xNA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-22T15:48:35+09:00"
+    },
+    {
+     "title": "루미르 주가 18% 급등…스페이스X 내년 2월 위성 발사 추진·330억원 조달로 군집위성 구축",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JeTRIYzJNd3BKSTgzc0NjcGxtbzNaZndld1J2RXdNM25MZFJiTDlIa3hmUVMzd0trVDJTcjhKZ1dscWZMY3hfdzNNN09XemlYODhYc2RBWHJrd3JzWGpKZkhJWHltb2JQYVVsR0FES2JuUQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-22T15:39:18+09:00"
+    }
+   ]
+  },
+  {
+   "name": "소마젠",
+   "sub": "코스닥 · 950200",
+   "pct": 17.42,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 소마젠, 17.42% 급등하며 4,010원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5DRk1JdTg3ZjZOaHJWZHVPR2oxZlAzdlpvclNDN1FjbE8wcE15VEZ3VFRMbnN3WnpWbktWZWV0bDU0bmFWRFBKSHc5OA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-22T15:48:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "넥스아이",
+   "sub": "코스닥 · 493410",
+   "pct": 16.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[마감분석] 넥스아이 16%대 급등 6180원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8wdm54REMzMWlEcXpYcVVzMHpjT05PQVJHd1FsTHFMUnp3c3liQm56Tjhxdmw0WUtJQ1JvQWtvMUEwSWF5cHl4aFNzZw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-22T15:48:57+09:00"
+    }
+   ]
+  },
+  {
+   "name": "DB",
+   "sub": "코스피 · 012030",
+   "pct": 15.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "DB證 “현대차 15% 급등에도 아직 매수 구간…로봇 수혜는 부품주가 더 크다”",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56cDJ5WXk4RlVwemNFaWo1aDQ2Z2FFcXVYWVAtSTBvY0t4QlpPcXpiVS11VUdYQkxKZTJqcFNlc25wYUc3c3EyOTV6eDc0eV9hM3BRdw?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-22T08:41:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-23T00:14:28.935732+09:00"
+}
