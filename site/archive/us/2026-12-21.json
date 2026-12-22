@@ -1,0 +1,85 @@
+{
+ "label": "미국 12월 21일(월) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 0.45,
+   "text": "+0.45%",
+   "exact": true,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5aTlBwdF80bVc0Y2VvamxVSnluUExMSWw3YlRScnZWVXU3NnVGbnNtS0NCdnRUZnhDa2RGaml3ZE10a21JeVAycTQ2YUhETTBlVEJrMg?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 0.52,
+   "text": "+0.52%",
+   "exact": true,
+   "source": "자본시장뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44UlZKR0Z3TnVudTB2NHNqQkNlNjBRY09mNjRjaUtQR2NVY253V2pZTHBlMl82eFI4T3BXVkVselFWMVMtZXlLWlVDY2NiU004MFg3WHh0XzNwVngyVEV5MnBHSVNLTzJ2?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Cars.com",
+   "sub": "CARS",
+   "pct": 33.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "Cars.com shares jump 33% on $993 million Capital One takeover deal",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVlNFUFM0RGVWLVgzbjJzQzB0SG5vdDVRV3FocXFjMHY3UDQ2SUVob09oVm85dnpVX1paX053ekE5Zi12NHlONDBHLXBXR2ptS0I0X0ZsRkRiX3NZNHBOZ0RyLVl5TXVmN1dyN0hRMW5faE5RN05yQTAxdXdvaGxvcE9tSkJUTWF2MzdRZWNtSDZjcWQzcGpyUFNqa2ZLUEdRQjUzcFFRNTIwTVc1OXpkcHViYVNiVmUyRm9YOHlybEFZaVdhSHJ6YVVBdHpYS3Jw?oc=5",
+     "source": "Proactive financial news",
+     "time": "2026-12-22T01:29:00+09:00"
+    },
+    {
+     "title": "Cars.com shares soar over 30% as Capital One agrees to buy it for $993 million",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQLTBqQ25uY284dVlGR2VWSzVlRWpoWUdIeU1HTjdVekNrZERUa0d4Z0NJd1BfMlFYT3NfTG93SmN3M214WFVxVlVidTlCNkhzd0dSZm1SWmhPM2pZckk4VThmTlBjNlNwUk9DV05OTi0wa2ZRY3lubHRGRWNNeC1WRE1HOVFDRWgtQzNZOHZSZmx1djdtOG1Ld2p5TldtRXdDM1d1dmxFUUszakpfYlRIa0lNQkdfTWFWTGZ0djhBS2FpREZlRUdLVzJqZw?oc=5",
+     "source": "Investing.com Australia",
+     "time": "2026-12-21T23:27:23+09:00"
+    }
+   ]
+  },
+  {
+   "name": "AST SpaceMobile",
+   "sub": "ASTS",
+   "pct": 25.0,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "AST SpaceMobile stock surges 24% after AT&T, Verizon and T-Mobile deal",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONjZJTlpIRlhrUUpueWZLMTIxanZSNFNha0lCdWZTNkliX0lwNmNPMUNHV0t0RzRudzZOYVZwRGRfSVVpVlpjOGlDRkJxVDQycHA4STRXQTNUNlNVTkUwcTY3c0ItMmdXSnBSMFNNODJXYUtyZ1lkUHI5cjBOd3dGNEk4NklCQTFrUjhDTUVMWGZsUWZhNmdLQ01kWUZ1SW9LbEd6LVRB?oc=5",
+     "source": "Invezz",
+     "time": "2026-12-22T01:10:07+09:00"
+    },
+    {
+     "title": "AST SpaceMobile shares surge 21% after deal with three major American mobile operators",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXlQeDVucDU0NjRIVS1XNnl3WUtyaGNVRVdOaVZ4bVZ3UWNxQ1BXMUpWYmtULV9mSTh6azlUdldPcTZZVlJ3WXlLNmkxRXpvbDkyRnVBb0NpZnNRR0N6LVQ2eVJWMnpicVFtR0xDOTdYbHpUTTF2MmJVY05rRTNxM1E5cFhfd0k?oc=5",
+     "source": "Yahoo! Finance Canada",
+     "time": "2026-12-22T00:58:00+09:00"
+    },
+    {
+     "title": "ASTS stock jumps 25% today after AT&T, Verizon and T-Mobile pick AST SpaceMobile: How the satellite stock",
+     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNc0JmSnB5ZUt3TDJGajRQZEliay10WnNfWXJ5c3RVUUhhcXdDeDktaW1qRC1fT3phOUhtMzlIQlV2LVFtbFE2bzNkSVU0OUVXSnlOenlGNnB4RVJXcFAyanV1ZmZqcjF4ZDU3RFY0QWYwc2xkcnBwQ19MMHByVk9Kei1Ob1VDcUlmbzVTaVhoZjVOOXJCci03Wm5lYVFaejhjTEx5Z2NzenVrYmJ1Q29YSmRCd0NWaFNlZERsX3c5c2hqUjcxWnd6c0M2S1dTaG1nVURNMTdoQVdiM2xrTkt0aTBKRGJYNGtMUE9NWFBtZWxqMEVXVTZpazhCOWFDMWVZbk92X3ZVRkNBMlNYeUN1VU5Xa0IyTmM1VVJpQmJqTTRIYnVlWGxaLXdRb9IBsAJBVV95cUxQVlpaTnF6ZTRDdGY0dFVUYlNUU0pWa0hXbGdqR3RMYWFwY1VQLU9PeXBBN2VZYVNTeWJmcG50YThOU0E1Y0ZLR1dyb25hOXI2T004bWZqVFNvbXNBYTZiOVlYLTNIblh4LWZDTnN1MFFPSWJfa2c2YzZPeFdHOFF2eDZ2ZFBCMkt5blB3WnJ1NVFVcnoyZm5LU2g0a3I2c2h1cXMxMFVvQkktUWpxUERVcHJpcGt3VjloVTI1V0V1bjh3UlA2MjN3bDZnWkFvaEF1SE56T19RNHRfSE9EcWMzbFFabkVRa0xsazZMOFdUUTZEbVhiazJBZmJBTzU3aFV0LXFWNXBFMjJBUzZqQ254UF9JYUpQRmxZWVBkd04zUFBJd2VuUVh2VzN3b1YxMFBB?oc=5",
+     "source": "The Economic Times",
+     "time": "2026-12-22T00:54:11+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Sana Biotechnology",
+   "sub": "SANA",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Sana Biotechnology soars 20% after FDA clears type 1 diabetes therapy trial",
+     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOalBYYjJHQ3F2VHY2b0Z0bDJHMm1RYkhXTlZWaGhGQTFHU2Vibm42ZXFLNFB5V0xEa0NQUnUxY0xLd2o5NXAzTV9xdWFDNElJQmJaVkFZOENaMl8yakEwejZadGdkSDNxUTNvMmtneFQwNGJMZWNtOVVEWlBsUFREZ1hBOUxUM2kwMW1sckxtNk15RlltUzNGRDVUSTM1NXREQWJ1UkJCdldFZEVnVW9kVmlLVUMyOGhudE5OOW1pa0FINWJrdFhKejlYNA?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-22T00:03:24+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-22T12:08:34.507849+09:00"
+}
