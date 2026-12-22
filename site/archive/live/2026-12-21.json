@@ -1,6 +1,6 @@
 {
  "label": "12월 21일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-22T12:46:47.745912+09:00",
+ "updatedAt": "2026-12-22T19:52:09.601713+09:00",
  "items": [
   {
    "title": "‘놀텍’이 뭐길래?…일양약품·우선주 나란히 상한가 [종목Pick]",
@@ -1363,6 +1363,34 @@
    "dir": "up"
   },
   {
+   "title": "아이엠비디엑스 연속 상한가…3560원에 장 마감",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wR283dllod0RaUkdDQmlyYUJBQndBNjNiNGJna3UwbHB6cnU4V2k2Sm9PWTRraHNOOVVfVlNZT2pUX3JNSnFvZmpGbTFyZjRQZzZFUExtWnBRY0t4Wkx3UWdPWjJTSmlHakJ2VHRR0gFyQVVfeXFMTk1udHl4MjRnMTZ2LWZNU21rdThhTGpTd2ZVeGpYLUNGSXVMdU4yRDFuc3FUeWw4R3lPakFsNnozMUVTVlIweTBuUFNhTTMtMFI0cUVSVmo3WnhNa2duUXAyOVh5bG92aWdGV0VHS2xBVE9n?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:43:13+09:00",
+   "stocks": [
+    {
+     "name": "아이엠비디엑스",
+     "code": "461030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "큐리오시스 2만6250원 상한가…3분기 누적 매출 29% 증가",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44blBTNG84VXhqWkJsV2FVZVFUUk1RNW1JajllWG8yMkRlMmdvMVQ3RkNnUjluaHNvYk9rVmthU0JaMktzMmtUdjVIaGVOaktRQWFSbG1nUnVqV3luSUhUbnVnYXFrQy1pSUw3bl9R0gFyQVVfeXFMTkJaZ0pZTzRoNlBIU3ViN2RtaTlGRzg5NktUWW1NQnJPY19NSTZzbnp4QzdaR2tjREFqdk5BT2x0UGZNMWdQOUhRc0c2ZzM2TTBZVm1YaGdyN1l6RmRFaGpETDJnbGdDYnVhR0JqYXM1d25n?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:42:53+09:00",
+   "stocks": [
+    {
+     "name": "큐리오시스",
+     "code": "494120"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "온코크로스 4795원 상한가…에이프릴바이오 등과 후보물질 공동개발",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yNHZzNWFkeW4tbS1vRnNtTFNnOGxEb1lCczZTQzRMN3hLcVlUNlphZXYwT0s1QTFINHRxZTBHYTBGdVFNRVhaVm1UNG54VzYxdGc5MXNqazBkaVREREJZbmwtYkJSQ1AtOVFRV3FB0gFyQVVfeXFMT3g4VE82WXdYcTY2YmtQeE5NSWNjREdJZWZ3TFpfSFZxNjhrQUxlRDBZT0xaVEdXdkU1UEFnZEdwc3k3MkxpYWRCTm5HaDY2QXJkUkhnR3J4LUt1WVY3NUN4TWlYc2hfc1o3RnEwOHhOY2hn?oc=5",
    "source": "잡포스트",
@@ -1392,6 +1420,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "마크로젠 상한가…주총서 875억6000만원 자본준비금 전입 가결",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DaHBCZTB1QUwyVzV1ek45YlJmWUJyWkVjUkFwY1h3azRJODFZbjdLeXlrOWdzU1dVT01zb253NTA0cWdUWlpPS21vNzV3YXhWZDhTNFYyem50d3MxX0RyTTZiM2RNVVhzc0p5Z3J30gFyQVVfeXFMTjJHUE44ME1IT24yNkh0NnNxUWFlWkp0TVFhZTBreE1pX0lGTGRyTWtBS0hjNl94R1p4eC1ad0FUaV9kNXc1Rml6YWRvSzdYRTdNYS0yLWZXMmVTTXBzdW03dDNjNmpiRVJBbE1wMjFtUHZn?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-21T15:41:31+09:00",
+   "stocks": [
+    {
+     "name": "마크로젠",
+     "code": "038290"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
