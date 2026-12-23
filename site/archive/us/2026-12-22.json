@@ -1,0 +1,53 @@
+{
+ "label": "미국 12월 22일(화) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.04,
+   "text": "-0.04%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1pRb3JTcEEyeW5sMVptMHlONmZIQkU5b0U4dzlZQmV4RWlHT3RPWUgxSmNMY3hFUE5FLU93bVR3b2h4RHB6c3lGSWxYQTBzMnFGV3d5aTV1SUcySHhSRGdwM0h4WGVaajU5NzdpeWNwVzhDZnAxeEFvSWRCQUNUeFlEQnZtRWZlVzI0eU9IS3VNOV9sSGJ4b2t6WE9fWVVMc1QtRWs1bHU3TmVXVUJCbmNKVlBKakxONVE0MlFuZnlSMWRfRWpR?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -1.08,
+   "text": "-1.08%",
+   "exact": true,
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE44d1AtRTdaR1BoTHJIU2JQNzYxZC1iWlhuS1cxeEx0dWllNlNtcHRVVjI0QXBJNGdURXZjT0VpMlYydzdvN2VpVkZXaEtZTDU3a19aMTdUaTROSHVaYWV4ZXVYazk?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "SIFCO Industries",
+   "sub": "SIF",
+   "pct": 47.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "SIFCO Industries stock jumps 47% on $230M Arcline buyout deal",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTkJGdUhScGZ6RTJYWDJuWXZweHp0a0pPaU1QazI0bDY5bUpVaEVpQnJUdVMyNkFxdWVKcDFqa1pRemdtM0NaU0EzdW9NVTBoXzlFZDBwS2hZVnFyVzg1alJzX3cxcUFoak9Xa2d3bjlKYjNaN2NlakZuNnhqTm5jZkpWWGVCUld1YzB2Y2tJOXVwT2hxQXAyNVp1OGhYU1NuUjA1eHkyVmx0VkwwazAxejVjVUVkOWM?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-23T01:12:48+09:00"
+    }
+   ]
+  },
+  {
+   "name": "WidePoint",
+   "sub": "WYY",
+   "pct": 22.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "WidePoint shares surge 22% after renewed selection for $3.1 billion homeland security contract",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWHd0bUdGZzJxRjgtWVdQTjI1bkpGNVJmQVRtTzc4UFNnSXJDRXNIX2hyRmNJbTFxbDRUWTJsSjZhWlFTN1RDRk1GTkM4NmdLZmx3MG85Z21zUENMS1gxdkRsSjRVbGhycXVqUVR5dmpMVTNDakFyeEJvNi1vcnRSSVk0Wk51SDhpWUdOSjZud19ueVZISmR4QXo4TGNRNDVFaFE4dENPRVBhVDJyTWtvRTdxYXdOUU9NU094Z1RoSUJjckM2R0U0dzlJbUxaTUZVX2pmUzU1dUc1NzRhYWRNd3NfN1VUWlBRSjBkZFlZWDBhekNaYlE?oc=5",
+     "source": "Proactive financial news",
+     "time": "2026-12-23T02:04:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-23T10:59:46.657809+09:00"
+}
