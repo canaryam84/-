@@ -1,0 +1,125 @@
+{
+ "label": "12월 23일(수) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 6.71,
+   "text": "+6.71%",
+   "exact": true,
+   "source": "코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBfTXVSZks2SDA0QUsxbHg2NDNTbFF4Q0Vxb2E2aGR6RGhCaTNzakdTVWhFcXJ4WEZjbUc1MXFIOU1MN1h0d0NvUl9R?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "인터폴드",
+   "sub": "FOLD",
+   "pct": 46.06,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "버블맵스(BMT) 48.65%·인터폴드(FOLD) 24.92% 급등…업비트 54% 종목 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBkdFpfS2djVV9hb2tmZG1nQ19EeGczb0I3ZjdjLWg3X1BneDF0NXFkTGRScjBmYmJESTVaZ1JISDI1dGlrOFBIRXhR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-22T20:01:32+09:00"
+    },
+    {
+     "title": "비트코인(BTC) 1.59% 오른 6,204만4,000원…인터폴드(FOLD) 46.06% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDdzFWX2drVjlTRHZwTjBUVGVWeVh3Nm9oQnBIUk9mTGVSaGJ5NS1oWHM4ekpCaEFHNkNJM3RLZ25FRi02dnItSlF3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-22T13:01:10+09:00"
+    },
+    {
+     "title": "[업비트 TOP10] 인터폴드(FOLD) 27% 급등 1위…10% 넘게 오른 종목은 1개뿐",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFAzMzJkU0lWOGhtT0I5cVpZN2Q3aE0xdFkxQmNFeEJLbTFHNE5tcF9HUk9MVU5UalNwazJhN0s0T3B2OXpoZ25OSmpR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-22T12:00:51+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이틀간",
+   "sub": "가상자산",
+   "pct": 40.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "상장 직후 반토막 난 젠레이어…이틀간 40% 급등[특징코인]",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41TUdsbFk4Q3R5NWhjSFUwQXlkTW1aWWtlTEU4ZW16Nk5hc1pEcVEzSEJRMGIyNlh6cF9lMW1mLUxvQnplYmJOWk9KR0szWXJwSHliTEpIRUdnU2xmcEVjV1RnRVhSUQ?oc=5",
+     "source": "뉴스1",
+     "time": "2026-12-22T15:13:37+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지캐시도",
+   "sub": "가상자산",
+   "pct": 32.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인, 4만9000달러선 회복…지캐시도 32% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9uWUFUcl90YVd3VWt6djhvenRva2ZQb2RGTDZNOEx2NWEzeGhpTXN2d05LcjBfYXZhRVo4bkNWVzg3MXg0ZFlCczI1UkVCbS1O?oc=5",
+     "source": "블루밍비트",
+     "time": "2026-12-23T07:25:21+09:00"
+    }
+   ]
+  },
+  {
+   "name": "종가",
+   "sub": "가상자산",
+   "pct": 31.9,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "라이트코인, 12월 5~22일 종가 31.9% 상승",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBTai1seUZxOXlQQzBYTldUMnBnelNKSy05bkVVbWItSFg3VFVaaXRLWHR0eDJ5a0NJWEYxeEtxM2txV2VJY1lBdUVtVWFMX3JYNTFWZGlxSnNBRDh3MW1LZdIBZkFVX3lxTE43XzVCUHFxWUhPSnozSWlXT2VXUHFQdXFneFhPLURJRS16Q3p6RDM2UTdfRWxrdVVUTms2cGpzUDdMYjJqR3NpVXVOMWI4RWJwTjdTZnRObEtmTk1OXzdvZlhOZ3RNdw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-23T09:53:49+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지캐시",
+   "sub": "가상자산",
+   "pct": 31.0,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "[코인시황] 지캐시 28.36% 상승, 모포 3.49% 하락",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1faVJEenVCaU53cVpucVRwMEhuS0FGS0lsYmNSOWtLd1cwNnJUWHY5VHluNE9DTUg3Wlk4QnhKMVpMeFV2RHdsdlM0dklMZS1sNDBjWA?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-23T09:58:00+09:00"
+    },
+    {
+     "title": "앤트로픽, 양자내성암호 연구 공개...비트코인 8%·지캐시 31%↑",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MOU1XSnY2YkdRTnFiTWo1bFJXTDVWUW90cGtESWFuUDhRN29qbl9HMFBURUlIV1FQTG1SOU9lXzRYMXh0cXdsb0dZT2ttWFByOExUWEZiakZzcWV0VWZNbncwaWltbi12cXk1Z204bm5zdw?oc=5",
+     "source": "디지털애셋",
+     "time": "2026-12-23T08:34:10+09:00"
+    },
+    {
+     "title": "지캐시 25% 폭등! 앤트로픽 양자 보안 연구에 비트코인도 반등",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8zRGNWRGdkcGU0S1FYV1UzaXdUTWlTVDZSWWNpQ1haOFNaRmw4R0pycUU4SmVFSlNnYmNCVUo4a2VCLXZmVDlvM1NR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-23T06:59:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "버블맵스",
+   "sub": "가상자산",
+   "pct": 26.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "버블맵스 26% 급등·오원익스체인지 17% 급락…코인시장 양극화",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE91MHJWZE9DNGlMM2pLMnNjaEVxeFFJSTFhSlAyNGdyQlY0VF9LTHBCWUMyMklHNU9KOXN1bmdLUnF5YnkxVU5PdzRuLWdHeUEwQ0dLbC1xc24yLXpYVllrdjVzalBKLWxpOTZDcFdieTZSQ2vSAXdBVV95cUxNY1NqRDctVXc3OGo0MmlTWWJ2QVNJc1EzclE3NVJZVGp5SlktYkZmTmwzeGRaejloc1VVVUpGdmJYbmRQYmE4S2c4aEZ2V3FjeEVIc1FjQkNGaG5vcHJTOTVuR002MHpKSWp1SkwwUDhqQmc5R1Ridw?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-22T17:03:33+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-23T18:43:12.265462+09:00"
+}
