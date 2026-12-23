@@ -1,6 +1,6 @@
 {
  "label": "12월 22일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-23T09:52:40.632462+09:00",
+ "updatedAt": "2026-12-23T19:29:19.567110+09:00",
  "items": [
   {
    "title": "[특징주] 한컴위드 낙폭 딛고 급반등…양자내성암호 특허",
@@ -581,6 +581,24 @@
    "dir": "none"
   },
   {
+   "title": "유안타증권, LG 목표가 12만6천원으로 상향…주주환원 확대 주목",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TcW4wUkJqV24zN08wTGJEemNqXzA2MUFHU2Z5TEJudGF1Y3p1cFJ0WTVIN1U5amJtNHNsaEJRVzM2dFk0bEF0RDFHSEdTam0wT0EzZWdJMVRxVFJ5dlJHLUptWHR2UnliMHc?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-22T16:48:00+09:00",
+   "stocks": [
+    {
+     "name": "유안타증권",
+     "code": "003470"
+    },
+    {
+     "name": "LG",
+     "code": "003550"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "AK홀딩스 \"자회사 에이케이아이에스 주식 303억원에 추가취득\"",
    "link": "https://www.yna.co.kr/view/AKR20261222156100008",
    "source": "연합뉴스",
@@ -858,6 +876,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "비트맥스 1214원 상한가…비트코인 551.5개 양도 결정",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KcXNCM0pBQkRmYXhKM0dfcEZya2pLNEhISHZwbW1sVjlsaW04WlQ3bDhDYzJYTzRDcXNfc0pfVjlMc0E4VEN3XzBUamJMVlZiaURMTUd6ZGtVc3ItT2J2aEdyRnJFQkp1dDRtLXB30gFyQVVfeXFMT2tjdlh0TnFfU1pwaGRsek4wdm1RS0FXYUcwdnBINk5MbjV2Z2NMNGFPekYwcV8yWjFGMDdaeGpGUUZCaHNoZjZyVlFBNW5HcnNhaTNnVWttZXhMZ25SQU0yektxb3ZhVllTdV9vRXRCTnB3?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-22T16:00:05+09:00",
+   "stocks": [
+    {
+     "name": "비트맥스",
+     "code": "377030"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
