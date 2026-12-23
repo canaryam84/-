@@ -1,6 +1,6 @@
 {
  "label": "12월 22일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-23T05:37:51.650470+09:00",
+ "updatedAt": "2026-12-23T09:52:40.632462+09:00",
  "items": [
   {
    "title": "[특징주] 한컴위드 낙폭 딛고 급반등…양자내성암호 특허",
@@ -539,6 +539,20 @@
    "dir": "down"
   },
   {
+   "title": "비트코인 매입 열풍 탔던 국내 비트맥스…보유 BTC 전량 매각 계획에 주가 30% 급등",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYkgya2pnZV9OUktNR1I1U2toWUVuOXFobzVIOE1LVmdXSzAxb0xEdUZKaXBRYW5DS1pPQVdmcWtTLV9VbHdDdjJHenFrZFRuOHhrSUp4UjZFenZiaGVxLW9hMVNyVHFfTG5sRHpLdzMxYVd2SVBoNWtCZ3JGRTMwQWYtVmFmc2tzbjRGRm13Q056MVk1d0JSZXhpNWc1SnZoVzRwSGhTNVQtZDc2WWRVbl80Q1E1bkdhZTU1Y201OE9EdTAwcG9ZY3BLVnoyX1lacWd3QU82YnU?oc=5",
+   "source": "CoinDesk",
+   "time": "2026-12-22T16:55:26+09:00",
+   "stocks": [
+    {
+     "name": "비트맥스",
+     "code": "377030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "펄어비스, 1천억원 규모 자사주 소각…\"기업가치 제고\"",
    "link": "https://www.yna.co.kr/view/AKR20261222154400017",
    "source": "연합뉴스",
@@ -816,6 +830,34 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "디에스케이 3500원 상한가…지난달 823억원 경영권 거래 해제",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WakpkQlZtQmRHV3BqQ1hqTnZTNW0zeDRXVkdtWVczQVB2TnFEMzZiYTZxaDE1TDJoZ2tLVU8zUy0wQVQyZGJCUzFqRXhuWTJ3cGFxMHh2cUhKNkVTb2xIVFZ3UGJWSkg3dDBRYXBn0gFyQVVfeXFMTVpWUDd2RnhyTGVTTVRTaF9MY1llVnV4by1tZGZjbnRrMFZob2dWaVRKWXotT0JWMDlJdVF0c08yWnhKRDhrVnZLUDI3V0JKa3dIVVpqYVFXZnJRRzFOQ1M5X2hUU2tzanlXNlBUeEw5LTBB?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-22T16:00:50+09:00",
+   "stocks": [
+    {
+     "name": "디에스케이",
+     "code": "109740"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "크레오에스지 2590원 상한가…누적 매출 85억원, 영업손실 16억원",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2dVVRaU96cTdWMGlmSjdLb1lWbkpLaVhnSkU3cjBTN0NrU2F4ZEZFX2JiS2VDZDU1bUFGTEF1cG55Um9VSEQ3RWk0VTlVTzFIU2g4czB3VDB4VHQxZmI1UFdfbTF6OVRQZmFSOXJB0gFyQVVfeXFMTjlPakpQM0s5V25mQ0ZMVmd2NHBqN2ZBbUwxYm5jWGZaLTd1VEFGTTllRjdnS2NFNVc1cmNUTUJLSjA4Rk56WHh3Sk9LTWdheG1qMnhWMnFpN2Y4MkNsajNhbXpFLTRiQkVhNzEzbHBKclRn?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-22T16:00:31+09:00",
+   "stocks": [
+    {
+     "name": "크레오에스지",
+     "code": "040350"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
@@ -4177,24 +4219,6 @@
    ],
    "thin": false,
    "dir": "down"
-  },
-  {
-   "title": "엠비디, 오버행 우려 잠재운 상한가 행진…큐리오시스·아이엠바이오도 급등 [바이오 맥짚기]",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAtWmhKUUowN3d6QnpFUmM4Tk5ENDBoUDl1OGtTS0dRTmxhSlAzMXZHTDdnYWFvV0RCWlBNZ2gzS2ZvWDNzekFPUVNXV0FhYXlrZC1PMjBpWDN6dnU1ZUJnMV9USlVsNXlNejFIbE1B?oc=5",
-   "source": "팜이데일리",
-   "time": "2026-12-22T07:40:04+09:00",
-   "stocks": [
-    {
-     "name": "엠비디",
-     "code": "498150"
-    },
-    {
-     "name": "큐리오시스",
-     "code": "494120"
-    }
-   ],
-   "thin": false,
-   "dir": "up"
   },
   {
    "title": "\"NC, 대형 기대작은 내후년 출시 전망…목표가↓\"-IBK",
