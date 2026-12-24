@@ -1,0 +1,125 @@
+{
+ "label": "12월 24일(목) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -2.02,
+   "text": "-2.02%",
+   "exact": true,
+   "source": "코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yODAyTG5WdVBjTzdBMmp1U1BNV0ZiV2VKanZWQUhGeGdJc210V0hpYUxxanE3MFE5MHR2ZzJDUEN4aWhUU3NQR0V3?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "디아",
+   "sub": "DIA",
+   "pct": 210.0,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "디아(DIA) 99% 급등에 거래대금 696억원 쏠렸다…비트코인은 2.02% 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yODAyTG5WdVBjTzdBMmp1U1BNV0ZiV2VKanZWQUhGeGdJc210V0hpYUxxanE3MFE5MHR2ZzJDUEN4aWhUU3NQR0V3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-24T08:02:04+09:00"
+    },
+    {
+     "title": "디아(DIA) 120% 급등, 업비트 원화마켓 69% 하락…거래대금 374억원",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xNGRmX2xoVUllY1puVEpKMG5IMVJEWDFPZ2pmT0VsQ1VCbnBERHpiUjVLZVA1U0c5WkdLOC1aX0d4YTNyN0F0SE13?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-23T20:01:50+09:00"
+    },
+    {
+     "title": "업비트 상장 소식에…디아 210%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1paHFJc2JzREJNZ0E3ZVkwejhPR0I2eEl3RjZuTlhRYWNoejAxSEYySlNmVnRoc3FUcVhLcTZrSW1kMEhqLWY3SHhUSGFFM1B2?oc=5",
+     "source": "블루밍비트",
+     "time": "2026-12-23T16:10:54+09:00"
+    }
+   ]
+  },
+  {
+   "name": "칠리즈",
+   "sub": "CHZ",
+   "pct": 31.24,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "칠리즈(CHZ) 31.24% 급등…업비트 원화마켓 종목 84% 하락",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPQ05leXhSd0w3VWZHdWo1TE5oTGlHMXpoNW51XzBHcWdtdzJuNm9WM1NUcWxqMURnTDdVRnA2QUhaRmZLTFhWN3hB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-23T13:01:19+09:00"
+    },
+    {
+     "title": "[업비트 TOP10] 칠리즈(CHZ) 31.24% 급등 1위…상위 10개 중 2개 유의종목",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54Wk9Ma0JzRGc4Z3JxLS15VGtWUFpkaXFmV3E3OFBMSERJcUZGUzZ5VTRjU1RyZWlQN1JJanZhczJZekhaN1Y5TWZn?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-23T12:00:52+09:00"
+    }
+   ]
+  },
+  {
+   "name": "업비트서",
+   "sub": "가상자산",
+   "pct": 29.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "해외 거래소 해킹에 입출금 막히자…칠리즈, 업비트서 27% 급등[특징코인]",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLbnNuQVNGSGZqVDdBUUQyemk0OERuNTFIRHhrZ0NPdERQNER6YmpNWHpOS3h5bWhiVW4wNHh5YVMyUlhCNFotX0RVbHRLWnpyVTZYN1VjSllfMG05ZDIyQUJlWndUdw?oc=5",
+     "source": "뉴스1",
+     "time": "2026-12-23T16:13:53+09:00"
+    },
+    {
+     "title": "칠리즈(CHZ) 업비트서 29% 급등…입출금 막혀 해외가와 25% 격차",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fSVMwSVVsMjNkeTRheWk4S2tibTdHV01oZXc2SDFfMWVhbkI5RnJneEZWckxmdU1oeVJ5Qy1NVkZ4WFJhN2hxVXMxZE1DUDRWNXkwSDFSUkpnZGpMd2NJOEhaTW1TWUk?oc=5",
+     "source": "제민일보",
+     "time": "2026-12-23T15:14:08+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비트맥스",
+   "sub": "가상자산",
+   "pct": 23.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "비트코인 전량 처분 결정에 주가 '두 배'…비트맥스 23%↑[핫종목]",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aMmpITWVyQ1Z5cWt4a01tZ1hNYUJZWFNaWEIyaXZLVU9fM0tsMUlSaFAyQkVxOG5Xa29zbmhOV0lra2hKcUNIMHo5VnBEQkhtYmM3VTVaLVdkcWc?oc=5",
+     "source": "뉴스1",
+     "time": "2026-12-24T10:39:26+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지캐시",
+   "sub": "가상자산",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[코인 시황] 앤스로픽發 양자 보안 기대에 비트코인 일시 4만9000달러 돌파…지캐시 20% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE96cmRsdmZjNFJfc0ZiNEJKRldfX3hqSThCUERpN3p2aGt3UVMwRzhlcXZvY1ROMTJZVjBWSzhxLS1JeUE3cEljTFFEWlE3YjZ6d2QwYVZtYTJoMUxJ?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-23T20:11:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "Zcash",
+   "sub": "가상자산",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Anthropic, 암호화폐 리서치 발표…비트코인 5%, Zcash 20% 상승",
+     "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPMWpOSnQ3WmNsN0tnUGpmSXlINjNDZzlRb2pfRGg1VVkxYzYxR1RNamNac3ppTG9XM0xlTWVhWlVwNTlHTmNfZXBkLXdOajNabUdnVUxuSFhEZU1VdUJqcnVvbS1nTFJPWlp3aDUyVE41akdBVjRyOUxLUVM0cXBNY29IX19xZmJpMGY5Z2VsZ2Z3ejR4OURJM1ZxQmd1akdSQmExNmdtcWxGZDVIS2lrdWRjY2JGWjFINzZ6WXBXRGJVSzAzVHVHSXpNZ3RFbHhWX01TVXlTZ2FvVlZoQUphVnJJcC0yNm1kMGF3VVl3VWxJUE9FWmc5OFYyTEV5cjZHUG1kcGJnd0FreFdOQXNKNE8zc3liUzRtNF9JVEgwNkxXb2hDME1nZmd4OHBHanhTUDhLY1lORQ?oc=5",
+     "source": "IDNFinancials",
+     "time": "2026-12-23T15:10:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-24T18:58:53.228945+09:00"
+}
