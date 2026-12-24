@@ -1,6 +1,6 @@
 {
  "label": "12월 23일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-24T09:33:50.738872+09:00",
+ "updatedAt": "2026-12-24T19:21:34.446679+09:00",
  "items": [
   {
    "title": "엠아이큐브솔루션, 중기부 '스마트제조기술 전문기업' 선정",
@@ -251,6 +251,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "루닛 경영진 312억원 규모 주식 매도 예고에 주가 급락",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFd1RhVEc2VVhYbjNkNkptXzUteFQ1clNweVVyV3ZxdklyR0o0dF9FbV8yek1wOG5IRi14NlVneFhvYTZwandMQWU4MkR4VTlyUVY5MmhZbkdlTS1wV3kwUzBkaTI?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-23T17:52:00+09:00",
+   "stocks": [
+    {
+     "name": "루닛",
+     "code": "328130"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "루닛 백승욱 의장·서범석 대표, 주식 일부매도 \"사전공시\"",
@@ -1213,6 +1227,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[IPO 현장] 엠디에스코리아 코스닥 신규 상장 #주가 급등 출발",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1Qczg1bTFiS083NGNHVEJiQmdnT0lLN2RlX1hFZWxadktiUmtoWS1qc0ZEakw4NWtLRzBhNjBta2Nadw?oc=5",
+   "source": "YouTube",
+   "time": "2026-12-23T13:34:06+09:00",
+   "stocks": [
+    {
+     "name": "엠디에스코리아",
+     "code": "0159M0"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "[특징주] 디티에스, 글로벌 EPC사 잇단 수주에 강세",
