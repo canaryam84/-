@@ -1,0 +1,81 @@
+{
+ "label": "미국 12월 23일(수) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 0.65,
+   "text": "+0.65%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ2lLZ1N2R2xuNFE5UEp2aVg0MmJFUzlkNktQR0xSNVVlRVE4SklFd2NlR2tKdjc0WThiWVZXdVFXSnBIRXJGMkJZdjh4bElPREpyb0FpdVhKZGhZVnVjcFBEYmFzTW1uWU9KcWVpVU5odW5yOEg5djNyVWJ4RG5ZWmtNeXMwMmdmWU0yamF3VWctNEhWTmN1MGdndUgyWkc5QVN1UllfeF8xOFM5TW5LcFBtYTJxTmw0UVNfSUlXeWI2T19hMHc?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 1.14,
+   "text": "+1.14%",
+   "exact": true,
+   "source": "이투데이",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkLUx2TEFRVGVlN091OFBmcUh6bVIzclRkNU93d2VDTGhteWtUMVp3Q0ZMRnVSZ3lzbVpZcTdTeDNGMXBiSDE4WWdmbDdpc2RZUGkteg?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Liberty Global",
+   "sub": "LBTYA",
+   "pct": 63.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Liberty Global surges 63% after InvestingPro Fair Value call By Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmdWUG53YVVfcl9hSVV6MFRtaXNQRlJyWXBXVTE1QUMwNXh2Z3RQZ1BWUm8zWHFJRlpLVjZPNE5KZERHQ0JwSk5VTlhwMEh2RGdLSFY3Xzg3UEFHYUVEcGZ5UlhXTkZXNFh2OTFqYXBHRUlRdm1paFpjVnM0RDJMbGpfeW53NmhLQjJIOTY3Rmw0c2tfc1I5bWFiTDloeXhadFJtRUdyeFNYdTBxc3FHWEh4YXZtUVFiTk1QSQ?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-23T20:20:06+09:00"
+    }
+   ]
+  },
+  {
+   "name": "WidePoint",
+   "sub": "WYY",
+   "pct": 24.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "WidePoint stock jumps 24% as DHS re-awards its $3.1 billion contract",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaXBxSEZ6QVFrSUdwM2J1eUdIWWkzdmJxdklwQmJubDJ0LUxiNE9SOTlDcllWVEFRUEV1QUtzSU96QjM5UFpWa1BXcll0MnEwSTJGTTNMbFlHTWJjai1FRWhNOW1Iai13T2hKczNtU0EzbXp4X0RvblhJLUk2VEN6REtHMVdLMmE5RDJXTGlpd2h0RURzdUIxbA?oc=5",
+     "source": "Startup Fortune",
+     "time": "2026-12-24T01:19:01+09:00"
+    }
+   ]
+  },
+  {
+   "name": "BH",
+   "sub": "BH",
+   "pct": 22.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "BH shares surge 22% on robot parts revenue outlook",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc2RtQklXaWpIS1J2OGR5dTZqNFNJZUU4YlBMT1BmZ1BCSHB6TEFkeXYxZXZGdXdZSm5kS3VycjVPRWltR3MxcVphVHlsaVo1RXpra3VLaEJBX3Bhdk9UUWg3dXJhV0drN0VzX0FGY3FFeDdoY0VKVDJuNVp6cW9WX9IBlAFBVV95cUxQLU9UVF9YWl95Q0FBQ21lSUQyMXVpeXFMQWVYc2R2ZjNGdnhMajIycm04VHpJUGYtcU1iRldnRW9DWlNrMmptVWlRV0Z6M2NRYTdoMnNualcyRDREMHlTVmUyYnBiLUk2QnZOVzJ6MVpJM2RDRnJRbE80cXl1Y196aTFPbUF5UE04a3o2bGljN0djZDU0?oc=5",
+     "source": "Chosunbiz",
+     "time": "2026-12-24T09:30:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "New Era Energy & Digital",
+   "sub": "NUAI",
+   "pct": 20.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "New Era Energy & Digital shares jump 20% after $5.2 billion Texas data center lease",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85WTNvcXQ0THdmRHNQNlRlU1hpbDJoTno4VDlJZW5CNGY1enJMejRRWWc2Zjk5SFZpSllSQTh0cFktZlNIdlBRSUFacXRiOTAtblBIOE9RcGdyZ1hBSU45ekw3dmt0SVgwamp2N3ZwVmtYVlFKbGNFRDd6Nk1aQQ?oc=5",
+     "source": "Crypto Briefing",
+     "time": "2026-12-23T22:18:15+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-24T11:18:32.795769+09:00"
+}
