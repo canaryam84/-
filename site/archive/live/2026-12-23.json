@@ -1,6 +1,6 @@
 {
  "label": "12월 23일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-24T05:18:38.671282+09:00",
+ "updatedAt": "2026-12-24T09:33:50.738872+09:00",
  "items": [
   {
    "title": "엠아이큐브솔루션, 중기부 '스마트제조기술 전문기업' 선정",
@@ -125,6 +125,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "중국 희토류 수출 제한 우려에 전기장비주 강세…LS에코에너지 상한가 기염",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43OGM0WXlSVTc1VGtCS0I0RmREaVVaOE42dmJpdktyLURlTkZ0dXhQMElfV05McnVvRmNSeW9RdDFGTEp1RE53MGRvRlJ5d04xbFpqSW9SV1d3Q2xudUhWcURHaTlQbV9leDdsWkNIblVvZ2_SAXdBVV95cUxOdWFpT1lfZXIwODVMWkFXRnE4Vm8tQkRnRTllQTdGeWtLcTViU1hXLXR6bFNlN3lWaDc1el9nd0QwOWV5azVIM0xPem9RNGJHb2NGV0lpSG11eXlIXzdab2tHQTB0Ul9GUlhObkYybkdhdDg1dmREOA?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-23T19:01:13+09:00",
+   "stocks": [
+    {
+     "name": "LS에코에너지",
+     "code": "229640"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "\"하나마이크론, 삼성 외주 확대 수혜…구조적 성장 기회\"[클릭 e종목]",
@@ -636,6 +650,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 강원에너지 두 자릿수 급등하며 8010원에 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PSlRXWnV4ekNUYzhOeFRaWUpyVmhFanlqaEhzY1NjQS13YUM1c2FtNTB3d1AzM1E4QUFsd0taY0hLYXRpUWstX3YyYw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-23T15:50:08+09:00",
+   "stocks": [
+    {
+     "name": "강원에너지",
+     "code": "114190"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
@@ -1521,6 +1549,20 @@
    "dir": "up"
   },
   {
+   "title": "계룡건설, 첫 삼성전자 수주 3958억…주가 10%대 급등",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16WlVJQkZfXzgyOG1RUHNUN2taeDJhNVdKdDJoZ0RuUU1hZ2lFWUVNR1NWQXpnV3NRTGVJOGxDV3NzWVlEcGMzbGpoak1ybVVHR1JyLWs3VDJCQnBVYUlfalBkaEhqUdIBakFVX3lxTE1mal9QenFaZXdsVExnaXd2UWRUSlRJT0wtbkYycWJkVnctMzE5ZmVSbHU1cjBtcTV0RWtyMzhyczJOWUJ4TzFTR1RKZDQtMVlQb2VyWWQ1WW9NNFR3MHJUdGNibUp4S1hWUnc?oc=5",
+   "source": "센트럴경제",
+   "time": "2026-12-23T10:47:55+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 제이에스링크, 북미 휴머노이드 로봇용 영구자석 수주·희토류주 강세에 13%대 급등",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81cFh6WGNWQXJGV09KcWVPRTNwUTdOVkhMNkxHNjZndU9DcFVteFhOQnhYNE1yUWpaak5ha19KZ1RSRWZ5MDNkM2duZkNydXMxZzB6dDdfMEhOWDQwYTgwbzl4WkFHWG9MOFpnQg?oc=5",
    "source": "와이드경제",
@@ -2390,6 +2432,20 @@
     }
    ],
    "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "블랙아웃 공포가 키운 차세대 발전…두산에너빌리티 주가 '덩실덩실'",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NbTE4R3hsLUNNTTRfenhEdWFINkozWHBqZnNSWHY5NkJwOHpJUzZrY2FCTUtfWUhDa0V1WElpVjNlZHZSODd2ZElNWWZlMDJsRi1nbm54b2NkRW1BRHRNcXdTLWp4cTB0QXpsUmxYTDdHTDDSAXdBVV95cUxQT0R4bFYtaE55QmJVWGtZYjJVb3l5eUlkazBnRllCU1hEXzBYcHdiemYxTVhJelYzd1k4NVRjY0FYTjg3bEVDRnJBeE5YQjdHVmNPdEpCUmNMSktJbUxISFA1QmZmeHY5MFRvSWFuQTR0blNYbEc4QQ?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-23T09:32:46+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": true,
    "dir": "none"
   },
   {
