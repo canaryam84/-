@@ -1,0 +1,201 @@
+{
+ "label": "12월 24일(목) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": 0.44,
+   "text": "+0.44%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": -0.45,
+   "text": "-0.45%",
+   "exact": true,
+   "source": "연합뉴스TV",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "뱅크웨어글로벌",
+   "sub": "코스닥 · 199480",
+   "pct": 30.3,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "뱅크웨어글로벌 주가 30.3% 급등, 거래량 12.3배 폭증",
+     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQaEUyLXdseUw5UEtfdDVjTTA1YWVsQld6bkZDTzB3SmJVV3ZqdmJ5UUx1RmEyOHp3bDBhT1dvcnFZTlY5RFZLOGFfOWM1bGc2VlRjR2daUXVMM1k1VDNpWmFIR1BQWjVvR05JRlluajZZUGhGU0JTM3k3b3FWY0pyMGFqNTFuTERPUXBWVUZJMkdYMk9aZ1ZDeGVFUHZ3eVlpRW85N0FPU3VVNHAyclY1MmxuWWdkenJ1RE95ODlQczhrUjN3NVAyc2dwS0llUzdsTm9zaHM3Z0hiM1RWMml6Vm82eXRBR0JJY0lBa1BTZG00T3lkWHZEaWIxTVB1bW1qWEZTRVctSV9SR0FBRDVUOE00dml2dGI2YWtCZC04b0hJTUszVEMyTC1n?oc=5",
+     "source": "티스토리",
+     "time": "2026-12-24T08:00:05+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비트맥스",
+   "sub": "코스닥 · 377030",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "비트맥스, 보유 비트코인 전량 테더로 바꿨다…사흘째 상한가 찍고 5% 하락 마감",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WYm1yY3pURFJOSmMyWWlabmpwNTEwVU9RV205SFpRQUM4WER1c1Bpblp5aFRYcGl0Z1NscmRneXlFOGpFU3BrazRmdzlWOVVXTDRxRlJvWkRnN05meUV0Y09LZlFUT1U?oc=5",
+     "source": "제민일보",
+     "time": "2026-12-24T18:14:33+09:00"
+    },
+    {
+     "title": "[특징주] 비트맥스, 비트코인 전량 처분·신사업 기대…17%대↑",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ODluaHhYS29zS3NnR0dmekkyc2VRQVJHQ1VnOHcxY1dYMnh3a0dJU1MtVi11dEhfVElYd3ZGMlpkYThQbi1VeWwzN1BlN2FuMXhtZFluVHJ2Zw?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-24T13:49:02+09:00"
+    },
+    {
+     "title": "비트코인 전량 처분 결정에 주가 '두 배'…비트맥스 23%↑[핫종목]",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aMmpITWVyQ1Z5cWt4a01tZ1hNYUJZWFNaWEIyaXZLVU9fM0tsMUlSaFAyQkVxOG5Xa29zbmhOV0lra2hKcUNIMHo5VnBEQkhtYmM3VTVaLVdkcWc?oc=5",
+     "source": "뉴스1",
+     "time": "2026-12-24T10:39:26+09:00"
+    },
+    {
+     "title": "[특징주] 비트맥스, 비트코인 전량 매도 소식에 22%대 강세",
+     "link": "https://biz.chosun.com/stock/stock_general/2026/12/24/EUNN7SR67FD4LIU76LHBHO7F5Q/",
+     "source": "조선비즈",
+     "time": "2026-12-24T09:53:15+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파이온엑스",
+   "sub": "코스닥 · 900100",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[오전시황] 코스피 산타랠리 이어가나...코스닥 뉴온, 파이온엑스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrc0w5cGs5N0IxTkU1WENJc1ZxNkp5aldRanU5WDNmS0FrTEt1aGk0UDl2UzBWWktXVVNTTFU2VnExbHRJUjJ3T2RSVDZwcXJxQUdLaHd4VDl0U2tqSTIza1NVZ2EycXNGbGc?oc=5",
+     "source": "중기이코노미",
+     "time": "2026-12-24T12:12:11+09:00"
+    },
+    {
+     "title": "파이온엑스 주가, 상한가... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BSW5ITkFIeXRMbExFaTkxZlllV1ZxQ1lUdFJfUl9HSEpqQlBJRGtlSTRBbmlKZWxuYTZFQWlkLTlxaHR6SEVpOVp1X1MzQmVhQzRRU2NxbjlnV3ZBblA1WEp0d00yZWRq?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-24T09:25:58+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이글루",
+   "sub": "코스닥 · 067920",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "이글루, 16%대 급등하며 13,830원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYNldwczRLQjdmaGk2RVB2QkNtdV81OHVNamdxZE1tNkE4N1dqeUFaa0hkblRkRV9hbWJDUTR2SFc2cTFKdWU1X29DRQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-24T10:22:44+09:00"
+    },
+    {
+     "title": "이글루 주가, 상한가... 무슨 회사길래?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ySFBXcmpGZ3F2Ri00aHVvVTZLR3FCNDNmcnJtVDFwXzRsNHI1SGVYUTVfSl9lT3JEa09fNVBDTUJNMmo3dDNrdVhiMEwxZlZmZkdfeWhOMUdxMFp3YTJ6YjVMb0s3NHJWb3c?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-24T09:54:01+09:00"
+    }
+   ]
+  },
+  {
+   "name": "뉴온",
+   "sub": "코스닥 · 123840",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[오전시황] 코스피 산타랠리 이어가나...코스닥 뉴온, 파이온엑스 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrc0w5cGs5N0IxTkU1WENJc1ZxNkp5aldRanU5WDNmS0FrTEt1aGk0UDl2UzBWWktXVVNTTFU2VnExbHRJUjJ3T2RSVDZwcXJxQUdLaHd4VDl0U2tqSTIza1NVZ2EycXNGbGc?oc=5",
+     "source": "중기이코노미",
+     "time": "2026-12-24T12:12:11+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비에이치",
+   "sub": "코스피 · 090460",
+   "pct": 23.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 8,
+   "articles": [
+    {
+     "title": "[특징주] 비에이치 22.76% 급등…로봇 부품 공급 기대",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVF9rSVp6dTlkbHY0QzVJZFoycFFDQU5NdGJnRmpuNHo3YVozVWpqZENJcThrWlZvcEhGT2I5RGtpRVdXWGM1RVplbFhPa1VMYVYyQjV4U05Xelp2Mk5KSHliZHZBdUo3?oc=5",
+     "source": "자본시장뉴스",
+     "time": "2026-12-24T17:20:00+09:00"
+    },
+    {
+     "title": "[특징주] 비에이치, 로봇 부품 공급 확대 기대에 22% 급등…사업 다각화 ‘재평가’",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DaFBKaG9WRllUT3o3V0hXRlJpMlJKcXBuNWRWYjcyZ1JRd3Z2OUl5S1N0bk9DMTl0QlQ3cy1MMG02Vld0bkF3aDY1TFB0VzJsZ09aenFFR1lrazdSTUtHS3ZrOHdZWEJuQUx3?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-24T16:44:39+09:00"
+    },
+    {
+     "title": "[마감분석] 비에이치, 22.76% 급등하며 1만9900원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBMbG9GdS1FTmJENEF4S0VDXzJTemxRSTI5WUQzM21kWF9OaHRTMGxQcVVoSTZxbFJjM2YxTHIzWFVBQ0FuNzZuUGZUVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-24T15:47:51+09:00"
+    },
+    {
+     "title": "[핫타임] 비에이치, 로봇 부품 사업 본격화 기대에 23% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ZkxyRkJVdTc2eGwyNm9nYVIzWGdrSFltcHhtTUF5Zkp4bGxETGg1Tkh4SnNKYXF5NTNobWJtcEFOTUh2THBseFNDNHVNMWplWDYxLUlDMzdyUQ?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-24T14:32:13+09:00"
+    }
+   ]
+  },
+  {
+   "name": "아주IB투자",
+   "sub": "코스닥 · 027360",
+   "pct": 19.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "아주IB투자 주가 19% 급등…스페이스X 스타십 성공, 투자수익으로 이어질까",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DV3RDYmdBbm5fR01XNHVwQm1ib18xX2Q3YXJqUjBQNkFGdjNMbV9wRXVBOVFzOFc0S3B3a0Z6aVBpQzBkMjVBVkdOQmEzYnVzZEd5MHFuX1ZNdTFYWWxGV0xHcm5FUDlla2dwNC0zU2p4UQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-24T13:47:37+09:00"
+    }
+   ]
+  },
+  {
+   "name": "오가노이드사이언스",
+   "sub": "코스닥 · 476040",
+   "pct": 16.59,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 오가노이드사이언스, 베체트 장염 재생치료 성과 부각…16.59% 강세",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JWXRkbXpGQVc5N1ZmczZ4U0RpWnk2ZVNoR0xvc0lKQW5fcFZIVTBOVWxBVUlLNjRRYVpTcF9oU1UxR0IxZkZNRzNWRjNwcGczUDRqTDBFR0VGU05iaE4zb044ODJPdjdYdHNZTw?oc=5",
+     "source": "바이오타임즈",
+     "time": "2026-12-24T16:56:06+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-25T00:00:17.062911+09:00"
+}
