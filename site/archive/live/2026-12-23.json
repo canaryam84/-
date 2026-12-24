@@ -1,6 +1,6 @@
 {
  "label": "12월 23일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-24T19:21:34.446679+09:00",
+ "updatedAt": "2026-12-25T05:22:36.497392+09:00",
  "items": [
   {
    "title": "엠아이큐브솔루션, 중기부 '스마트제조기술 전문기업' 선정",
@@ -1649,6 +1649,24 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "[리포트 브리핑]삼성SDI, '기대를 충족한 이후' 목표가 700,000원 - DB증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FbVBjdTNXWUtCLTVXN3FPNnYtcUdJUnl3NWFSWXYtbVJLSEhpVWZiQ1NFRzR2bXdZWVVkVEpOaHVlcWpLR005YkFUM2FvNE4tVUxiX3BTVlhHTjc3?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-23T10:31:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성SDI",
+     "code": "006400"
+    },
+    {
+     "name": "DB증권",
+     "code": "016610"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[특징주] 엠디에스코리아, 코스닥 데뷔 첫날 106%대 강세",
@@ -3381,6 +3399,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[리포트 브리핑]롯데웰푸드, '4Q26 Pre: 국내 제과 선방, 해외는 부정적 환율 부담' 목표가 200,000원 - 하나증권",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zMURVNFFVYXMySHVjX01UMEQ5RTU4cWNFZkxvZUlLNzhBbkUtS0dBek5uSjJTaDRBR09xRFR3YXAtRW1UZjJpbmxpR1pCbkdKeV9weUdFZFNQNFhR?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-23T08:30:00+09:00",
+   "stocks": [
+    {
+     "name": "롯데웰푸드",
+     "code": "280360"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "'식품 제조' 엠디에스코리아, 23일 코스닥 데뷔[오늘상장]",
