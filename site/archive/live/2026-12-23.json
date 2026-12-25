@@ -1,6 +1,6 @@
 {
  "label": "12월 23일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T05:22:36.497392+09:00",
+ "updatedAt": "2026-12-25T09:27:44.747915+09:00",
  "items": [
   {
    "title": "엠아이큐브솔루션, 중기부 '스마트제조기술 전문기업' 선정",
@@ -437,6 +437,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "현대차·기아 ‘불기둥’...CES 앞두고 로봇 랠리? [오늘, 이 종목]",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1nYlZlV3J2TlBvcWZpWkRtNmFjRFQ3bGZvSldqTkZ4cDhiMEJrZUY5Y2I3VnJRcnYzazBsZkxQM1VHVnZTSHc?oc=5",
+   "source": "매일경제",
+   "time": "2026-12-23T16:34:16+09:00",
+   "stocks": [
+    {
+     "name": "기아",
+     "code": "000270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "법원, 대구백화점 '주식처분금지 가처분' 두 달여 만에 취소",
@@ -1649,6 +1663,34 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "[단독] 크레오에스지, 뚜렷한 공시 없이 상한가 … 2,590원 마감…CB 전환가 2,500원 웃돌아",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hT2F4Znd5NDhKUUdxY0ZZUV9KVGRqS2hnZDU3ODNEM0dvdHo5MGh2MUVlYUhjUzRfMGJEeGlxT01SbFpfdmEtcndYVzhDQ2ZzVjlONk5IX3hGNVhjQnBteHgxQVBveEtwSk5rWFVOYktCZ9IBdkFVX3lxTE95RnM4TElLbkJURUx5cmFaclBsUVV4RFNvcDR3UG5weThHT25pWkhQVEtnWjRyQzRNN3dWT28wbEt1LWNnTGJ5eFl6RHFRdVFJbTUtUE1ZZTNONjI2Rl9mTVZMOUs4RVdSTmEzMk94alNnT3VDSGc?oc=5",
+   "source": "데일리머니",
+   "time": "2026-12-23T10:34:20+09:00",
+   "stocks": [
+    {
+     "name": "크레오에스지",
+     "code": "040350"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[단독] AP위성, 우주항공 매수세에 상한가 마감 … 두 달 새 510억 수주·증액, 작년 매출 넘었다",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kMncwWExtZHJLM1Z0eTVzNFhlaFpObXl5M2xzenV0VVR0eTNtZmJLWTYzTkUxa0I4V3FjZlZxdTg1elh0VUktTG9GYVpqWHlTYW1UVDNWdzF0M0lLRUhvU0JmX19XVDdLZDl3U04yR19UUdIBdkFVX3lxTE9CM1pjRk5HcmFibGt4WW55YVB5LUszVmVKVERLclVzNjR0bWphTjRGQ190ZllrMjZNaUFNZUs1OFlnWl9rcy1meFZ4MFdWSEVFNU9qZWNyUWdnNjdzbEZpckdJakdnNWxXYU1xdl9MU3RpZTBfR0E?oc=5",
+   "source": "데일리머니",
+   "time": "2026-12-23T10:33:58+09:00",
+   "stocks": [
+    {
+     "name": "AP위성",
+     "code": "211270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[리포트 브리핑]삼성SDI, '기대를 충족한 이후' 목표가 700,000원 - DB증권",

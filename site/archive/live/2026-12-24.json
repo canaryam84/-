@@ -1,6 +1,6 @@
 {
  "label": "12월 24일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T05:22:36.497392+09:00",
+ "updatedAt": "2026-12-25T09:27:44.747915+09:00",
  "items": [
   {
    "title": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회",
@@ -257,6 +257,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "[특징주] LG씨엔에스, CES 앞두고 로봇·피지컬 AI 기대에 7% 급등",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJT1h4VW9STGthZmZSNnNMbTNrT3hFcy1nN2JHc3dGTTI2S2NxeFF0VUhLaVFfSnAyRmUwV0JjanNxeVJXRVd5bmd0b2tuUkJQenRFZFQtaUtYYVB6QzlxaUU2VnZIbi0wTXNJ?oc=5",
+   "source": "https://www.moneystorm.kr/",
+   "time": "2026-12-24T17:12:27+09:00",
+   "stocks": [
+    {
+     "name": "LG씨엔에스",
+     "code": "064400"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "몸값 높일 카드라더니 주가만 하락…정신아의 카카오 인적분할 난항",
@@ -3143,6 +3157,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "이엠앤아이, 운영자금 30억원 규모 제3자배정 유상증자 결정",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1BR2xmc3dNQmhZd1BEd1luemhYeTh0a29LRjNtYUdWMEFxU3lYbEtfWGxkN1FrVHBXQ1Bta3pOLXlVWEhxMVhrLVVQX2hqTUFVdnRDdG15UXFUMExIVTZTaWdGbWVjSkhuMk03MUxkLUpxZlpSTVRWNjdxWQ?oc=5",
+   "source": "디지털투데이",
+   "time": "2026-12-24T07:02:01+09:00",
+   "stocks": [
+    {
+     "name": "이엠앤아이",
+     "code": "083470"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "이자도 풋옵션도 없는 현대건설 CB 투자자 '난감'…원전 기대 식고 주가 급락",
