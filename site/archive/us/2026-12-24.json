@@ -1,0 +1,53 @@
+{
+ "label": "미국 12월 24일(목) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": 0.86,
+   "text": "+0.86%",
+   "exact": true,
+   "source": "공감신문",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9uZVVCaVVtSDVWWkdhZkZXRjBLN0RjQ3NoekY3ZEhqMnFIVWFGaVhqVnRFZHl5bnFRMW1zSF9ueWxzWXRMZm4tc0xJdlRwR21zaVdwQTA5dXF1RWpJN1E5RE1nd3pQSVFh?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": 0.63,
+   "text": "+0.63%",
+   "exact": true,
+   "source": "글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLU85clRtWkRlM3BFVVJrZHcxOEp3cFo1UHUwaXB6VFVTQlNSNC1SRHBUNTgycWNFdUlGaTZDSG8zV1RxQ05OcHZSYVI2bW5kVXN3VHJLMXVnckhrSXhZblM0TW9wZkd4SU9XMVVPMzRLQzZLYU1PeHFRVlhZci1YdE5B?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Xerox",
+   "sub": "XRX",
+   "pct": 127.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Xerox stock jumps 127% in four days as traders bet AI hacks revive paper",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3RWRHlSZHVQdnVzanhWcnlxaFVPMG5DcTlOaFlNNGc5dUhSVk9ic210ZF9BWnJsRk1Lci1TYTc1UkhGRmE2UHc3UV9rQ2NySEZvenRLLXh3cXpseGRrQWdGSEk4MUJodk42cUxOMzdrTU1GOV9NdUNRN3RwR3MyMVJ3OF82MDdkdlMzdTRtNlExcWhQN2dn?oc=5",
+     "source": "MLQ.ai",
+     "time": "2026-12-24T20:54:45+09:00"
+    }
+   ]
+  },
+  {
+   "name": "고프로",
+   "sub": "미국 주식",
+   "pct": 56.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[美 특징주] 고프로 56% 폭등·앤트로픽 11% 급등…AI·희토류株 강세",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81MURVSTdiZ0FUSVFLbkVhZmprakUxZFRyd3lNYjZ3YXhDVnVOWGplb2FiaHA2SHdRc0Q1Y0tsRUItMC1Xd0hKc1JWM0g4dVJMcFc2dmhSdEFXYjRCa3VPLWlpWjljSnZGb2RvZmdBZGjSAXRBVV95cUxQWlhnejVOMXJIT0hFd28wUGlFY0F6amJfem1wM1lZX2xyY1N1NlQ1cXY2ejRzWWNwVDZ2TVJjZERaYVlxdXB0VjJoVms5QlNBNjVyYS03WHBURG5lQ25rRmZtZ3RoV1RLdEJxU1oxQUZSTEtZQg?oc=5",
+     "source": "더페어",
+     "time": "2026-12-24T18:30:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-25T11:15:58.447624+09:00"
+}
