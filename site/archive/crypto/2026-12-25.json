@@ -1,0 +1,79 @@
+{
+ "label": "12월 25일(금) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 7.31,
+   "text": "+7.31%",
+   "exact": true,
+   "source": "재경일보",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WTTBGSG5aTE9Za2FfOTlHYkwzXzZtUEJtN2gyUjZLWnlSV0JRazFFOGEyZURrdDBKU2NFTkRXNmxGQUxEb1BOQTFlRQ?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "디아",
+   "sub": "DIA",
+   "pct": 194.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "디아(DIA) 194% 폭등의 이면…업비트 거래 시작 전부터 고점 이탈",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnR1lWUE9iV2ZvdzAxUllqYmJmdHZPZHBEZFdGZ1d2QzdkaWxrSkNJcXhWcmR4Y21jM1RYQTFxMWxlSVEtUF9JWUVB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-24T18:03:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "오닉스코인",
+   "sub": "가상자산",
+   "pct": 87.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "오닉스코인(XCN) 84.66% 급등…업비트 원화마켓 251개 종목 올랐다",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9EQlVmVktrdUZjZVhjLU5rR3pUVlZsUVcyUmtCNDNTX1U4UGh4NloxT3c5VC1Ja2ZXWWNUbDM1U3BHeDRXTGt6VU53?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-25T08:01:18+09:00"
+    },
+    {
+     "title": "[아침 시황] 비트코인 6,649만원…업비트 오닉스코인 87% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBOXhERFFubkhuWGVDNmt6WllKRnBPQjdJSWU0bkswaklFTVJYSzRMVE9JQktlTV9razNoY3lkS1p2VUZ2S09EblA4eWlFd2NreDMwdnFuLVM2b3lJcVpzeNIBZkFVX3lxTE5rVE53RWpsNU9mejFHbnB2aTctdFM4VndsdEFOemFmMnJlRnhpY0EyUDFIVkRfVm5ueE5XRTIzRjdMZVZJM05yRGIzc3N4YW9FLVE3cG9jeGhJMkN3REF4OGpVaVFrQQ?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-25T07:30:52+09:00"
+    }
+   ]
+  },
+  {
+   "name": "국내선",
+   "sub": "가상자산",
+   "pct": 70.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "오닉스코인(XCN) 해킹 의심에 업비트·빗썸 입출금 중단…국내선 70% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBMNDhXbG1TYXhHRmVCRjhseGdibE9VQzJnT3luWjBwRmkxZDBXckZQMldad013cHN0eHVBYWVwSjNoUVEyZTBHdDZQVC12WWV4a0NEYU9TQ2F6RUxqQlMxejg4dVZybzA?oc=5",
+     "source": "제민일보",
+     "time": "2026-12-24T23:14:13+09:00"
+    }
+   ]
+  },
+  {
+   "name": "토시",
+   "sub": "TOSHI",
+   "pct": 27.78,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[업비트 TOP10] 토시(TOSHI) 27.78% 급등 1위…10% 넘게 오른 종목 4개",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5LZDV1dEo3dTJ0Uk5qeTNTOENOWDNqc0M3cE1SalFfSF83Wi1lYm1YUGRQV3JWempIYk1RSjlKa2EyOGhZcHVYdUVB?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-24T12:00:48+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-25T19:02:57.445814+09:00"
+}
