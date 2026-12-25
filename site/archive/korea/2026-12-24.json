@@ -7,16 +7,16 @@
    "pct": 0.44,
    "text": "+0.44%",
    "exact": true,
-   "source": "연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5"
+   "source": "한양경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5"
   },
   {
    "name": "코스닥",
    "pct": -0.45,
    "text": "-0.45%",
    "exact": true,
-   "source": "연합뉴스TV",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PRTFYNWJ0em5YeXB1SHlEQWVCVDVDRUlOVkUzNjdsS3pwNy0yOC1PQ09vLVFCM1dDMzZER09tV2JpeFZVZE1UVE5ZNlRrMEdHcFZzcVhGZUtTOElEZEtybm1DVjFWdms?oc=5"
+   "source": "한양경제",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5"
   }
  ],
  "items": [
@@ -86,7 +86,7 @@
     },
     {
      "title": "파이온엑스 주가, 상한가... 무슨 회사길래?",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BSW5ITkFIeXRMbExFaTkxZlllV1ZxQ1lUdFJfUl9HSEpqQlBJRGtlSTRBbmlKZWxuYTZFQWlkLTlxaHR6SEVpOVp1X1MzQmVhQzRRU2NxbjlnV3ZBblA1WEp0d00yZWRq?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRzVvQ3VfZTNSMGR6bERZT0ZCOTk2LUplLVozdzJ5clVuSGVicklTbkhWN2lGV1hjWV8xNjJ3bWpfcWlRY0IzSDJQSkhJTVJVYlBVTlRfQkN4akNRcDFmME9KZjhnejJvaWc?oc=5",
      "source": "금강일보",
      "time": "2026-12-24T09:25:58+09:00"
     }
@@ -136,7 +136,7 @@
    "pct": 23.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 8,
+   "newsCount": 7,
    "articles": [
     {
      "title": "[특징주] 비에이치 22.76% 급등…로봇 부품 공급 기대",
@@ -197,5 +197,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-25T02:42:00.133914+09:00"
+ "updatedAt": "2026-12-26T00:01:49.335707+09:00"
 }
