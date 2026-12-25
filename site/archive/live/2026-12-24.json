@@ -1,6 +1,6 @@
 {
  "label": "12월 24일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T11:58:07.759684+09:00",
+ "updatedAt": "2026-12-25T19:15:47.130377+09:00",
  "items": [
   {
    "title": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회",
@@ -493,6 +493,20 @@
    ],
    "thin": true,
    "dir": "none"
+  },
+  {
+   "title": "애플·삼성과 손잡았다...비에이치 주가 ‘불기둥’ [오늘, 이 종목]",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FVHVLOUxXV3pMM0N5TzFwRnFwZnNQSFAycWlfYWNCck9PLVZTX2RhckdHUUNPSk9kT0NJdmM2M2NYVk5SUkt3d3hra0tvbnR3U0lGV1Fn?oc=5",
+   "source": "매일경제",
+   "time": "2026-12-24T16:11:51+09:00",
+   "stocks": [
+    {
+     "name": "비에이치",
+     "code": "090460"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "제이티, SK하이닉스와 47억 규모 반도체 장비 공급계약",
