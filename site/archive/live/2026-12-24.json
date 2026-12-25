@@ -1,6 +1,6 @@
 {
  "label": "12월 24일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T23:24:56.284688+09:00",
+ "updatedAt": "2026-12-26T08:41:46.093577+09:00",
  "items": [
   {
    "title": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회",
@@ -569,6 +569,34 @@
    "dir": "down"
   },
   {
+   "title": "셀트리온, 21만 2000원에 마감…전 거래일 대비 1.85% 하락",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mMy1ocmVCeXB5aGUxUXpBNGI1SFJtbkxHcVMwVGVwYmxUaTBQWUdheFdfMXZxZVJ4Y2xLMjJWTW9oSXhKX0hTeWdtOA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T15:56:18+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "[마감분석] NHN 5%대 상승 7만6900원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAtb2ZlTWJHblpzRDY1TFV3VFV5aWFZQjliQlBDbGJyNU52VW9zTXlhVlpxNDlYMTVidmx4Z0daUHhlZ0JYbnlGUHZpSQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T15:55:46+09:00",
+   "stocks": [
+    {
+     "name": "NHN",
+     "code": "181710"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 현대로템 장중 급등 반납…방산 4종목은 하락",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTN2tqeGpJZ3NCbXJ0SU1jSV9rd2ZVckJja0ljNS0tUkZXN2V1M2oxZ2tiMHdjcnFNX3RjVzhEUkxFY2RyS1NmZUtRVG0tcnM5REFWaXZQVnFFRmpzakRKMENyVmc2QWhr?oc=5",
    "source": "자본시장뉴스",
@@ -609,6 +637,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "[마감분석] 고려아연 8.32% 하락 마감…98만 1,000원에 거래 종료",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fY3g1RUp4ckwzQmxWNF9EUXM4T0NPUzZFWTlXM2ZuMlNnN0ZOREdhSTRNZHZTdDZYYzc0TVp4Yl95RlhpT1lTNkNMOA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T15:51:37+09:00",
+   "stocks": [
+    {
+     "name": "고려아연",
+     "code": "010130"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "[마감분석] 현대오토에버 9%대 급등 50만원선 안착 마감",
@@ -737,6 +779,20 @@
    "dir": "up"
   },
   {
+   "title": "삼성전자 1.60% 상승한 183,700원에 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GWHR0MXluU3RmMnVxWFRRNXBzZFg3X0E2dE4ySHREbnI5TGtkZFdSclQ5aTlEWmVPUklCRDc3MnVVTHdHVUhubGJBbw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T15:45:16+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] AI솔루션 기업 제논, 코스닥 입성 첫날 185% 상승(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261224038651008",
    "source": "연합뉴스",
@@ -783,6 +839,20 @@
    "dir": "up"
   },
   {
+   "title": "삼표시멘트 2.04% 하락…최대주주 담보대출 50억원 상환",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9DeUFvMjFNazRRSWdwSzFudy1tTkVFbGFFVkhrOFlaYk85NGZDSUgxNlRmWTBFME5wQnpzclloUTEwVGx0eV9qdnhEVnBsNkxOMmVoUTRrbWk3T2pEYU1fUzFUdzB6X3UwV1lrMFRn0gFyQVVfeXFMTnhUSlpKTmg3LVFYcEQ2bTd0VXZhaGdZdWlRcXUtNlpJMmc0R3pjN293UWNtNWF6Tk04Rmt2cjBwQkFyalE2SEtXNzktYTAtMEJ1ZUtKT2gyZndKRlZfbXVlUnUtVFZPUFI0NDNGcVhiNFdn?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-24T15:10:39+09:00",
+   "stocks": [
+    {
+     "name": "삼표시멘트",
+     "code": "038500"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
    "title": "그린광학 주가 이틀간 32% 급등…미국 방산 확대 기대, 광학소재 수출 주목",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5paWlNOFhVRTVGTnhUTF9rWlppZVBrX0NvWU5PSWZzWmNqdVJrWUVia3R0WFFfRG5NQndmRzdIaEx1SzY3ajNnczdFOHJfNE1xblhSSHc0azdJTXFYeW5sQklSZTVVTzlzeUNoRG1Da25Gdw?oc=5",
    "source": "톱스타뉴스",
@@ -822,6 +892,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "현대차증권 '주주가치' 내걸고 산 자사주 4분의3은 직원 몫으로, 만성 저평가 해소 요원",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JTVJQekNCTUczV0xXZ2pVS1JBWEVySXoxWHJfSGZSQW9PZ1BfV0MzVWltWjBvVG5OcDM1Qk1wTEVITmZmbWRhOHQyOVhSZlhQWU9TaFRkY3JOTHRKNVAyWGEzbEktMmUxenNCTU1XUUlRSTQ?oc=5",
+   "source": "비즈니스포스트",
+   "time": "2026-12-24T14:53:30+09:00",
+   "stocks": [
+    {
+     "name": "현대차증권",
+     "code": "001500"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
@@ -896,6 +980,24 @@
     }
    ],
    "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "메가엠디, 메가스터디 잔여 995,198주 매수계획 철회…주가 30% 초과 변동",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyLUNPNUYxSkhOR0M3bHdOX3BIaGpZcldTSmZWX2RYeDZxNUJiandSbTNHRWVua01hUTUyMVNtN1ZmOHpOWXVCQlpoZWFKRWZ4dE5JYTMtREswZ04yVWloOHpxTTdpUVo0SFh6TQ?oc=5",
+   "source": "파이낸스투데이",
+   "time": "2026-12-24T14:41:00+09:00",
+   "stocks": [
+    {
+     "name": "메가엠디",
+     "code": "133750"
+    },
+    {
+     "name": "메가스터디",
+     "code": "072870"
+    }
+   ],
+   "thin": false,
    "dir": "down"
   },
   {
@@ -1305,6 +1407,20 @@
    "dir": "none"
   },
   {
+   "title": "동운아나텍, 주식배당 총수 1,980,401주로 정정…자사주 410,430주 제외",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tUzBIN3hfQ3liWEY2ZUxCU2hzVDA5d1V3UE03bUJ5Vk9jUERfV3h0WlU2bEw4YS04dTI0eV9jWTI5cDJ5VGtlellzZHB2RXJUZk01U3BtY2lodmhBS3htRUhrMjRUZk04WVZNWQ?oc=5",
+   "source": "파이낸스투데이",
+   "time": "2026-12-24T13:27:23+09:00",
+   "stocks": [
+    {
+     "name": "동운아나텍",
+     "code": "094170"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "비에이치 주가 22% 급등…삼성전자·북미 로봇 고객사 확대 기대",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ibld4MlZVMEU3dEpxUEM2c1NwWm0yTm5oRzA2ekNWU3VUQ0JzQ1hrODNUVHppRl9ubUtRQXFWT0dsRzM0eTl2WGpKTjJTXzhfODlTLVVUcEVSMUJsUkwtbmJaVkpXV01IOG5veVRlUE1RZw?oc=5",
    "source": "톱스타뉴스",
@@ -1635,6 +1751,28 @@
    "dir": "up"
   },
   {
+   "title": "[상승주10] 제논 140.9%↑…E8·이글루 사이버보안株 급등",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xRlRxTlRDTnVteHJ5cUtBcUdpOUFSeHZ3dWZmVE1Cai1BREJidkZOVGxEMkYwMjk4UHdXd3JPNHlXRWE1amlFbEQ4OTIxbEp1ZGkxbkhvZGpaZE1JOUdMeVRyb0N5SmZDbUE?oc=5",
+   "source": "뉴스티앤티",
+   "time": "2026-12-24T10:53:22+09:00",
+   "stocks": [
+    {
+     "name": "제논",
+     "code": "0158J0"
+    },
+    {
+     "name": "E8",
+     "code": "418620"
+    },
+    {
+     "name": "이글루",
+     "code": "067920"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "특징주, 한화투자증권-야놀자(Yanolja) 테마 상승세에 0.8% ↑",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44U2NxWEdIXzd0eVZhQXh1TGNtVlUyVzdBOWdjN1V5MjZwT3JYdER3TDR4SkU4TllwVkp4X2xySlRybWlIaEtDSjViV3lZQk9VUmc?oc=5",
    "source": "매일경제 마켓",
@@ -1643,6 +1781,20 @@
     {
      "name": "한화투자증권",
      "code": "003530"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "비트코인 전량 처분 결정에 주가 '두 배'…비트맥스 23%↑[핫종목]",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aMmpITWVyQ1Z5cWt4a01tZ1hNYUJZWFNaWEIyaXZLVU9fM0tsMUlSaFAyQkVxOG5Xa29zbmhOV0lra2hKcUNIMHo5VnBEQkhtYmM3VTVaLVdkcWc?oc=5",
+   "source": "뉴스1",
+   "time": "2026-12-24T10:39:26+09:00",
+   "stocks": [
+    {
+     "name": "비트맥스",
+     "code": "377030"
     }
    ],
    "thin": false,
@@ -1765,6 +1917,20 @@
    "dir": "up"
   },
   {
+   "title": "지씨지놈 6%대 하락세… 장중 1만 3300원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ZV1Jnd3RORGNkZXRSRTYzR0p3MWtFUkFUOXBWWlBmM0otYmlNeU1ua1BCbkJvU19rLVVMTS03Zkk4V1ktZXpvNVZnUQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T10:26:48+09:00",
+   "stocks": [
+    {
+     "name": "지씨지놈",
+     "code": "340450"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
    "title": "[특징주] 인터엑스, 뚜렷한 공시 없이 장중 보합권 등락",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45NUR4NXppWlc2bjZJQW9NZWx3YTRhWTFicXVCOVBhamlaSTVFcDFDZ29mTnlCU2JyUW5uQVpaOVdJUWZrZlM2eHloWQ?oc=5",
    "source": "재경일보",
@@ -1777,6 +1943,34 @@
    ],
    "thin": true,
    "dir": "none"
+  },
+  {
+   "title": "[특징주] 두산에너빌리티, 장중 2.33% 하락한 5만 4600원",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tQlVtOVUtX25aaE9zYXJRQThwNV9sb21CcUpoaTJydVhyNUJyVUNZTk9GZFlORUlVUGxWU1hYckxzVVdEYkc4S3ZoVQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T10:24:20+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "달바글로벌, 장중 8%대 하락세 보이며 약세 지속",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Jblk2WWJSYWotSU1WbmttSExpMTY4UGJoX1ZsQ2VXNTdYRkl0QW5SSzNHLWxVY191UXFVbzVtaXU1Szc2cGlCdTRZZw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T10:23:45+09:00",
+   "stocks": [
+    {
+     "name": "달바글로벌",
+     "code": "483650"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "[특징주] 혜인, 장중 11%대 급등하며 7600원선 돌파",
@@ -1857,6 +2051,20 @@
     {
      "name": "SK스퀘어",
      "code": "402340"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자, 18만 2800원 기록하며 1.11% 상승세",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0ycWJ5bE4xckRjU09uNmx4eTZQcG1yNXBtZjYxaVExWGN4eU9qLWVfUWxnSDBVYlJOX096RjBGQUlaeHBQRUlpNzBqSQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T10:20:17+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
     }
    ],
    "thin": true,
@@ -1945,6 +2153,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "삼성E&A, 연간 수주 가이던스 달성...내년 수주 20조 전망",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Hejhfa1A3RFA1QWJ0ckZ2WThZUFV6amxuZGlSNFhGVjNmUDByNzREcEQ1SDAyMk1oeTdzRGtKUU9EOFJSMUJaaVR0TUEzRld0MHRrYko1blMtSWxzQ2wxNHVyVFZQZV9pdEpzbDNn?oc=5",
+   "source": "알파경제",
+   "time": "2026-12-24T10:04:41+09:00",
+   "stocks": [
+    {
+     "name": "삼성E&A",
+     "code": "028050"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[특징주] LG전자, CES 휴머노이드 기대.. 전자제품주 '강세'",
@@ -2553,6 +2775,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[특징주] 제논, 코스닥 입성 첫날 공모가 대비 173% 급등",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0ZlpEdFRnM2tXLUoxQ3l2N1RPZ3NuVlMtemJJbWlCZGQwV3hTUVRpdV9qWFpQRmxCS2pIUmJFd2oxbzhEYkFzWGRWeVBaZHJZQ3RwaWRmSmp0UQ?oc=5",
+   "source": "브릿지경제",
+   "time": "2026-12-24T09:14:00+09:00",
+   "stocks": [
+    {
+     "name": "제논",
+     "code": "0158J0"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[특징주] 제논, 코스닥 상장 첫날 장 초반 170%대 상승",
