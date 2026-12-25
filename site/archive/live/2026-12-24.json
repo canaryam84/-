@@ -1,6 +1,6 @@
 {
  "label": "12월 24일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T09:27:44.747915+09:00",
+ "updatedAt": "2026-12-25T11:58:07.759684+09:00",
  "items": [
   {
    "title": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회",
@@ -1453,6 +1453,20 @@
    "dir": "up"
   },
   {
+   "title": "새 주인 100억 납입 반년 연기…아인스팩씨엔에스 주가 반토막",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5RWVpT0xVOXlEaVQwQjB0QkdHZkxXZTUzajdkZjF4dHk4QkZRM2R3ZFNzYWE1VFdNSzlFWW51NlFtWXpZLTY4RWxCakNNU0o4RXdYUXRyaVp5WVdobFhEQ21ZU2k4djN3QmNR?oc=5",
+   "source": "한국신용신문",
+   "time": "2026-12-24T11:37:00+09:00",
+   "stocks": [
+    {
+     "name": "아인스팩씨엔에스",
+     "code": "206400"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
    "title": "[특징주] 제논, 코스닥 입성 첫날 공모가 2배 훌쩍… AI 신사업 주목",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE00NXM2ZFVzcEZsYXZxS05HRElKYXlNczU2QVU5V0dwRk8tRzhCbWNobVhMQXAtaXpoVUdSWmFDNG5CaFJ6VGFGdmp0Y2t6SGtPZzMzQlZqTzJWUXVsQklZOVlGcDFqNkx0Vld1Nnk0cGQ?oc=5",
    "source": "비즈트리뷴",
@@ -1787,6 +1801,20 @@
     {
      "name": "KB금융",
      "code": "105560"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] SK스퀘어, 장중 70만원선 돌파하며 1%대 상승세",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxcTlZUXJFNHFfTnhUNGo3VEt4dHVTNzE5dUJzTFhsOHk5MTFaSHZiNzZmcFhTbG5Qbkl0Wm9nb1RjRElpQ3oybm5qQQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T10:20:45+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
     }
    ],
    "thin": true,
