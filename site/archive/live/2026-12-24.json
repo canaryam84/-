@@ -1,6 +1,6 @@
 {
  "label": "12월 24일(목) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T19:15:47.130377+09:00",
+ "updatedAt": "2026-12-25T23:24:56.284688+09:00",
  "items": [
   {
    "title": "디지털엑스, 미래에셋컨설팅 대상 305억원 규모 유상증자 철회",
@@ -555,6 +555,20 @@
    "dir": "none"
   },
   {
+   "title": "[마감분석] 한화오션, 특별한 호재 없이 1.14% 내린 5만2200원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrRk9Fc0s2S0JkejN3N1JNV0NUc0JBNGFIU2gwZ0Z6eTQ2dTIxY1QycU5IZUlsei1XN1oyVEJlUHJxeHE4Ykk0RXFDaw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-24T15:56:55+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
    "title": "[특징주] 현대로템 장중 급등 반납…방산 4종목은 하락",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBTN2tqeGpJZ3NCbXJ0SU1jSV9rd2ZVckJja0ljNS0tUkZXN2V1M2oxZ2tiMHdjcnFNX3RjVzhEUkxFY2RyS1NmZUtRVG0tcnM5REFWaXZQVnFFRmpzakRKMENyVmc2QWhr?oc=5",
    "source": "자본시장뉴스",
@@ -780,6 +794,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[클릭 e종목]\"한미약품, 일라이릴리 기술이전…목표가 상향\"",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV21wWE9ldldfSHZHY3BpX2ZpcGtJQXE3WUdDQ01KTGZWLVExdUlTTVYteWFFVVRpY1g2dW1LUGFtNHl4bmI4dnlPWW5VT2FqVkFoOTY1YU1PaHJ5XzhDRFl3eUZMdG95bG1PeEVuZDFIVFEwM2oxeWQ0cEpqRVZUTUhR?oc=5",
+   "source": "아시아경제",
+   "time": "2026-12-24T15:00:00+09:00",
+   "stocks": [
+    {
+     "name": "한미약품",
+     "code": "128940"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
@@ -2251,6 +2279,24 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "엠비디, 오버행 우려 잠재운 상한가 행진…큐리오시스·아이엠바이오도 급등 [바이오 맥짚기]",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WNHA2NTJJbEdZbmpFNE1SaE9NQ0l3aGNzcHp2ZkFNbjIxblFCeF91NjlEZHdSRENEOGJKR25naWdzSlVSMW5kRjJvZTBKdEV0Wl9NaHJWOU9fclhXNVF4dms1RGt0OUkwM1hZ?oc=5",
+   "source": "www.edaily.co.kr",
+   "time": "2026-12-24T09:37:34+09:00",
+   "stocks": [
+    {
+     "name": "엠비디",
+     "code": "498150"
+    },
+    {
+     "name": "큐리오시스",
+     "code": "494120"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "제논 코스닥 상장…첫날 주가 상승 여부는 미확인",

@@ -1,6 +1,6 @@
 {
  "label": "12월 23일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-25T09:27:44.747915+09:00",
+ "updatedAt": "2026-12-25T23:24:56.284688+09:00",
  "items": [
   {
    "title": "엠아이큐브솔루션, 중기부 '스마트제조기술 전문기업' 선정",
@@ -3752,24 +3752,6 @@
     }
    ],
    "thin": true,
-   "dir": "up"
-  },
-  {
-   "title": "엠비디, 오버행 우려 잠재운 상한가 행진…큐리오시스·아이엠바이오도 급등 [바이오 맥짚기]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMTlsaWF4a3pTamtVME9vOHNqa2dyc0RsQnQxRVRod09LTmVCZHM4N2MydjVYem01bUdUSG5oSXhORUlvNFpEQ1ZMWWs0QnR4MzcybHphU3JNVFBwbnlpcUNFS2M2MWVEU2JTcFJsMUNKVFFWTHZ0YUZGZlpqdnR2Ng?oc=5",
-   "source": "이데일리",
-   "time": "2026-12-23T07:41:03+09:00",
-   "stocks": [
-    {
-     "name": "엠비디",
-     "code": "498150"
-    },
-    {
-     "name": "큐리오시스",
-     "code": "494120"
-    }
-   ],
-   "thin": false,
    "dir": "up"
   },
   {
