@@ -24,8 +24,14 @@
    "name": "Xerox",
    "sub": "XRX",
    "pct": 127.0,
-   "newsCount": 1,
+   "newsCount": 2,
    "articles": [
+    {
+     "title": "Xerox stock rises over 110%: How surge in cyberattacks is helping 120-year-old printing company",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUk1KWUNXWWQ1NEEteWkxUDBrbDhUYzAydWFsd2diNDhsVHpzUk5hekhaUWZBdy1VRW9qOGNjQXc2NnVsejlqeVNNVkN4eUE1eE0xYl9weW5qN0c0SnM1TFB3dFZvU1FmREd4S3BsTjhUU2p3TTNJX0NEOWlxVTlDZ0Fyd3ltZER3WlRUTTAtZ2hjcFFtZ2o3ZTBGbW1sdksyTXRPWlZqUWdtQmRkY1ZMVnRuU190MlNfRHVpWkh4aVZwbUNkNzFBY1lQaHRnZklRUUcwbE1IX2xrNnUyS2fSAeMBQVVfeXFMTjFXbm9SWlZ0d0syN1ZBOE1MS2Fqc1Z4OFI3ZHRtZW5fQkUyT3lqZUhaQmpZbFAwakI4X1VCOVpkZGlaRk5GWnMxUVdQcWV4Ym1lNmVpaVFKSmRqRGM5X2NMM2h0NXRUXzYtWDZyVXNYZ2EzZjJCYUQ0dllMNXBYRmJBMmtRVmFrbTlyMzVtTDdxanZKSU5GRXpuTXd6QnNNY1dVdnR0TGpBc1BETzM3bndJaUY2bGlIdGN1Qm12NW5FaDZTaDZ0dlMxRFZQWE8ycGYxblYtY2ZXUFZBblg3Z3FjT0E?oc=5",
+     "source": "Livemint",
+     "time": "2026-12-25T12:55:36+09:00"
+    },
     {
      "title": "Xerox stock jumps 127% in four days as traders bet AI hacks revive paper",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS3RWRHlSZHVQdnVzanhWcnlxaFVPMG5DcTlOaFlNNGc5dUhSVk9ic210ZF9BWnJsRk1Lci1TYTc1UkhGRmE2UHc3UV9rQ2NySEZvenRLLXh3cXpseGRrQWdGSEk4MUJodk42cUxOMzdrTU1GOV9NdUNRN3RwR3MyMVJ3OF82MDdkdlMzdTRtNlExcWhQN2dn?oc=5",
@@ -49,5 +55,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-25T11:15:58.447624+09:00"
+ "updatedAt": "2026-12-26T11:05:59.732730+09:00"
 }
