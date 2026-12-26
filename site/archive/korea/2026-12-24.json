@@ -21,12 +21,28 @@
  ],
  "items": [
   {
+   "name": "뱅크웨어글로벌",
+   "sub": "코스닥 · 199480",
+   "pct": 30.3,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "뱅크웨어글로벌 주가 30.3% 급등, 거래량 12.3배 폭증",
+     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQaEUyLXdseUw5UEtfdDVjTTA1YWVsQld6bkZDTzB3SmJVV3ZqdmJ5UUx1RmEyOHp3bDBhT1dvcnFZTlY5RFZLOGFfOWM1bGc2VlRjR2daUXVMM1k1VDNpWmFIR1BQWjVvR05JRlluajZZUGhGU0JTM3k3b3FWY0pyMGFqNTFuTERPUXBWVUZJMkdYMk9aZ1ZDeGVFUHZ3eVlpRW85N0FPU3VVNHAyclY1MmxuWWdkenJ1RE95ODlQczhrUjN3NVAyc2dwS0llUzdsTm9zaHM3Z0hiM1RWMml6Vm82eXRBR0JJY0lBa1BTZG00T3lkWHZEaWIxTVB1bW1qWEZTRVctSV9SR0FBRDVUOE00dml2dGI2YWtCZC04b0hJTUszVEMyTC1n?oc=5",
+     "source": "티스토리",
+     "time": "2026-12-24T08:00:05+09:00"
+    }
+   ]
+  },
+  {
    "name": "비트맥스",
    "sub": "코스닥 · 377030",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 4,
+   "newsCount": 3,
    "articles": [
     {
      "title": "비트코인 전량 팔겠다는 비트맥스, 이틀 연속 상한가…무슨 일이?",
@@ -39,12 +55,6 @@
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WYm1yY3pURFJOSmMyWWlabmpwNTEwVU9RV205SFpRQUM4WER1c1Bpblp5aFRYcGl0Z1NscmRneXlFOGpFU3BrazRmdzlWOVVXTDRxRlJvWkRnN05meUV0Y09LZlFUT1U?oc=5",
      "source": "제민일보",
      "time": "2026-12-24T18:14:33+09:00"
-    },
-    {
-     "title": "[특징주] 비트맥스, 비트코인 전량 처분·신사업 기대…17%대↑",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ODluaHhYS29zS3NnR0dmekkyc2VRQVJHQ1VnOHcxY1dYMnh3a0dJU1MtVi11dEhfVElYd3ZGMlpkYThQbi1VeWwzN1BlN2FuMXhtZFluVHJ2Zw?oc=5",
-     "source": "아주경제",
-     "time": "2026-12-24T13:49:02+09:00"
     },
     {
      "title": "비트코인 전량 처분 결정에 주가 '두 배'…비트맥스 23%↑[핫종목]",
@@ -181,5 +191,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-26T23:24:04.044846+09:00"
+ "updatedAt": "2026-12-27T01:50:15.066330+09:00"
 }
