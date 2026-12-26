@@ -21,22 +21,6 @@
  ],
  "items": [
   {
-   "name": "뱅크웨어글로벌",
-   "sub": "코스닥 · 199480",
-   "pct": 30.3,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "뱅크웨어글로벌 주가 30.3% 급등, 거래량 12.3배 폭증",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQaEUyLXdseUw5UEtfdDVjTTA1YWVsQld6bkZDTzB3SmJVV3ZqdmJ5UUx1RmEyOHp3bDBhT1dvcnFZTlY5RFZLOGFfOWM1bGc2VlRjR2daUXVMM1k1VDNpWmFIR1BQWjVvR05JRlluajZZUGhGU0JTM3k3b3FWY0pyMGFqNTFuTERPUXBWVUZJMkdYMk9aZ1ZDeGVFUHZ3eVlpRW85N0FPU3VVNHAyclY1MmxuWWdkenJ1RE95ODlQczhrUjN3NVAyc2dwS0llUzdsTm9zaHM3Z0hiM1RWMml6Vm82eXRBR0JJY0lBa1BTZG00T3lkWHZEaWIxTVB1bW1qWEZTRVctSV9SR0FBRDVUOE00dml2dGI2YWtCZC04b0hJTUszVEMyTC1n?oc=5",
-     "source": "티스토리",
-     "time": "2026-12-24T08:00:05+09:00"
-    }
-   ]
-  },
-  {
    "name": "비트맥스",
    "sub": "코스닥 · 377030",
    "pct": 30.0,
@@ -44,6 +28,12 @@
    "afterMarket": false,
    "newsCount": 4,
    "articles": [
+    {
+     "title": "비트코인 전량 팔겠다는 비트맥스, 이틀 연속 상한가…무슨 일이?",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzN3gxNVlZV090WVFNUGJ5VW5vTE0yT05DTDh1MVk5MDVDRVNadFBvN01sZjNBaTBiNG55cDBXN0czOWpNeU9kUW1sOWVXVFJLNnFmR2s2eWVXdGhfbzZhUDNuc25qRnhOc0RZa0t2amJhRk3SAXdBVV95cUxPb19wVHdMOUpBR3NwVllMekk3bjJpWVRkbms4SENHYzhRcmJRc2xxUFhsQ3hXeEZ6RzBENUlPb1FHMEhPUFdlR0VEMld0N3E2VENpeWE3WDdOdFlsbnpyc25UQVNLcTJkXzVfcmxrMUpZSTVnM1VZUQ?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-26T10:20:53+09:00"
+    },
     {
      "title": "비트맥스, 보유 비트코인 전량 테더로 바꿨다…사흘째 상한가 찍고 5% 하락 마감",
      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WYm1yY3pURFJOSmMyWWlabmpwNTEwVU9RV205SFpRQUM4WER1c1Bpblp5aFRYcGl0Z1NscmRneXlFOGpFU3BrazRmdzlWOVVXTDRxRlJvWkRnN05meUV0Y09LZlFUT1U?oc=5",
@@ -61,12 +51,6 @@
      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1aMmpITWVyQ1Z5cWt4a01tZ1hNYUJZWFNaWEIyaXZLVU9fM0tsMUlSaFAyQkVxOG5Xa29zbmhOV0lra2hKcUNIMHo5VnBEQkhtYmM3VTVaLVdkcWc?oc=5",
      "source": "뉴스1",
      "time": "2026-12-24T10:39:26+09:00"
-    },
-    {
-     "title": "[특징주] 비트맥스, 비트코인 전량 매도 소식에 22%대 강세",
-     "link": "https://biz.chosun.com/stock/stock_general/2026/12/24/EUNN7SR67FD4LIU76LHBHO7F5Q/",
-     "source": "조선비즈",
-     "time": "2026-12-24T09:53:15+09:00"
     }
    ]
   },
@@ -136,7 +120,7 @@
    "pct": 23.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 7,
+   "newsCount": 8,
    "articles": [
     {
      "title": "[특징주] 비에이치 22.76% 급등…로봇 부품 공급 기대",
@@ -197,5 +181,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-26T02:41:39.534663+09:00"
+ "updatedAt": "2026-12-26T23:24:04.044846+09:00"
 }
