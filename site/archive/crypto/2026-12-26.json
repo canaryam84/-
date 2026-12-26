@@ -1,0 +1,45 @@
+{
+ "label": "12월 26일(토) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 0.68,
+   "text": "+0.68%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EcnJNTjU4Y1FOUjlXNzgzYVhzZWNidFctaUZaZ2JBTDRpMXI3dkZDd2JFazZkb2ZwVkpHbmtMakItVWtZa182S29GMWNvbTZZcGZzd0hsQjRobjE0d2hpOVc0ZWt2Unhl?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "비트맥스",
+   "sub": "가상자산",
+   "pct": 61.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[베스트&워스트] 비트맥스 61% 급등…다비오는 상장 첫 주 상승분 반납",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01X0tGVF9wYno2dXdGU1I2eC1zcXpxNVptb0ZGdU5vUWc2N3AyN2lTZHZiT29nbzFYNFZnZnh6RXZjMGJxQlpQY3ZuMjJHTkNid3dlMA?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-26T06:00:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "비트코인",
+   "sub": "가상자산",
+   "pct": 51.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "달러 8주 연속 상승세 종료…비트코인 51% 폭등 역사 재현될까",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE13R2t6U1F1QXRzd1M0cVZPRWltMkloTnFjaERYTEdIWHJxb3JZYkgwd3NUUXg0N1Awa0FNdk11RlJ0ZlA4WmJNWXdR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-25T16:08:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-26T18:36:37.522778+09:00"
+}
