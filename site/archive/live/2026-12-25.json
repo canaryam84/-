@@ -1,6 +1,6 @@
 {
  "label": "12월 25일(금) 국내 종목 뉴스",
- "updatedAt": "2026-12-26T08:41:46.093577+09:00",
+ "updatedAt": "2026-12-27T03:32:51.194190+09:00",
  "items": [
   {
    "title": "적정가치가 5개월 앞서 포착한 이오테크닉스의 53% 급락",
@@ -15,6 +15,34 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "에이엔피, 용산 주식 8만5,000주 처분… 99억420만원 규모",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95ZTRnVE4xeDRXSklrYWVBdzR3U0tseC1qRlBWVUlQWG9BZmxPZDRJNnVJWWVuX3d2LU1MYktNVVNpTG45dlIxYU9rWGpOb21JSGZadW81R0ZRS3Vr?oc=5",
+   "source": "CEO Economy",
+   "time": "2026-12-25T19:16:06+09:00",
+   "stocks": [
+    {
+     "name": "에이엔피",
+     "code": "015260"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 포스코인터내셔널, 인도네",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHVzZFYnRVWmpHLUxFcGQ1Q282bDF1a1ZaYnA4SjBKMnRfY0lFVnhVa2pRMWJKUGFKMFpTbE96bXYzX1E2OEJQX0FfeS1WS3YxcVRLTmtRajJpdUhuOUROWlhscDZBemVf?oc=5",
+   "source": "이투데이",
+   "time": "2026-12-25T18:25:14+09:00",
+   "stocks": [
+    {
+     "name": "포스코인터내셔널",
+     "code": "047050"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
   },
   {
    "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
@@ -56,6 +84,62 @@
     }
    ],
    "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "\"폴더블폰 수혜에 로봇 매출 본격화\"… 비에이치, 17%대 '쑥'",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xVTJIOEtISWcwOXpRS25SaVpidlFLTENqMUNFeDhYTVAwT2RQZ0RXVjdBekFDbkE2TGt2Z2o0MVhZN2RQd1NDMmxVQW9FV1JHeklQanFsbUpNb0VHSlE5YVF4dEJSR1U50gFuQVVfeXFMT2Y4Y3RJZlBLWVZVaWNHVFNtSEFrR3lDdEQyYmxkb0tqSDBvdDFjMEJHT25maFhYSHJnbFFyTjBWZ003Y3d2N1ozeVkzRVhnS1F5Wnl0R0U0OTBac2JZOExBeGMxQ2xGU21xSHhRQ2c?oc=5",
+   "source": "머니투데이",
+   "time": "2026-12-25T15:03:30+09:00",
+   "stocks": [
+    {
+     "name": "비에이치",
+     "code": "090460"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] LG이노텍, 장 초반 5%대 강",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TS0R5S1JWWmwzMzkwX1JoUG5uNDZkYW9CVEFkRW5lejlXNkxqN09oaVRWN1NDMWVKa0R0WV91QUp6UTFyWktoTi1IRUdrYzRhc2tiMEp3SU8zTFVEbDRDM2FpcHlIbUFE?oc=5",
+   "source": "이투데이",
+   "time": "2026-12-25T14:01:17+09:00",
+   "stocks": [
+    {
+     "name": "LG이노텍",
+     "code": "011070"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "일성건설, 243억원 규모 공급계약 체결… 매출의 5.37%",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WdlVnaWFkeEZXOEdLV2NzNloxckx1YlRnTTZRWVJIUXJoTENzTWs0VVljWWpFR0dXOGRfWEkxY0xLazlYcVZJSU00UkszR2lFY2NRcDJ4LXF5VUNH?oc=5",
+   "source": "CEO Economy",
+   "time": "2026-12-25T13:20:07+09:00",
+   "stocks": [
+    {
+     "name": "일성건설",
+     "code": "013360"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 인터엑스, 상장 첫날 공모",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rbnVoTy1iVzBFY0NhSDNHV2ZvQzEyanJRaE9ocEtSMXdtMjVKS1l4MUwtN3FKVnBUNHFST2s3c2FHTnVzU1dhVWI3SER2T1pBQ0dkYUlJdU1HOURjT05HWUlSb3BUUTVM?oc=5",
+   "source": "이투데이",
+   "time": "2026-12-25T13:19:00+09:00",
+   "stocks": [
+    {
+     "name": "인터엑스",
+     "code": "480200"
+    }
+   ],
+   "thin": false,
    "dir": "none"
   },
   {
@@ -179,6 +263,20 @@
     {
      "name": "대한항공",
      "code": "003490"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[이슈&논란] 배당 대신 자사주 택한 한샘, 최대주주 부담만 461억원 가벼워졌다…800억원 행선지와 소액주주 상폐 리스크",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wSEd4NzJfMWpuVzlhRGJxWk9mRWpJMFpSZF9pOUxNb1R6dDE1RjZLVjJCV0ROZzBBbzFHMjNNeWtOMkVkdHFNd0p3REhiT1RSM0FybkpLb2djd3Y0MDRTTw?oc=5",
+   "source": "뉴스스페이스",
+   "time": "2026-12-25T06:00:00+09:00",
+   "stocks": [
+    {
+     "name": "한샘",
+     "code": "009240"
     }
    ],
    "thin": false,
