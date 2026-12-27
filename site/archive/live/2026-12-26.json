@@ -1,6 +1,6 @@
 {
  "label": "12월 26일(토) 국내 종목 뉴스",
- "updatedAt": "2026-12-27T11:24:29.459772+09:00",
+ "updatedAt": "2026-12-28T03:59:13.044851+09:00",
  "items": [
   {
    "title": "InvestingPro 적정가치, 아가방컴퍼니의 64% 급등 미리 포착 By Investing.com",
@@ -273,6 +273,20 @@
    "dir": "none"
   },
   {
+   "title": "고점 대비 60% 급락한 LG전자, 냉각 수주 3조와 이족보행 '클로이드'로 반격 시작될까?",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNekkxeUttQk95b0pUTTVRZnJVU1ZXRU1VWWdCSFlmSkVUOTNuNXBFanIzbWRFbmRPR0dPQXFleUVld09PNEM0b0paaE5UbkFQYzlCeG9lZGlPd0dNQ2pYYzJuQlBHZWQyRURaNXpTeDZwRl92cExTQjlCX05FMU5memJuM003QQ?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "time": "2026-12-26T07:52:00+09:00",
+   "stocks": [
+    {
+     "name": "LG전자",
+     "code": "066570"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
    "title": "12월 4주차 지니언스 52주 최고가 경신 주가 급등 마감",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94NFZpOXNlblZuamVIVjctNElOYlFzLTVuY1BfUTBHalc4TXkwSmJ0a2lnLVM0cWtJQldkVV9MQmd6NFNpdlhuWTV1bjhLV2x1SUtwUndpcVdqZm1LRGJtd2NnbERibFlETDB6S29MZVpHUQ?oc=5",
    "source": "중앙이코노미뉴스",
@@ -285,6 +299,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "[쩐의 흔적] 문주현 엠디엠 회장, 두 딸에 64억3500만원 상당 한국자산신탁 주식 증여",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VblFEOV9TM1BsdDBHdWstakd3T2NqXzJXTzExbTdfUEctellVR2RRNWFYWjlCeUZzQm5mX2lpRmpRZHl2Q0RIT1NCXzFqNTVBdXZwQU96UGhtZmlaeWNfQnFxbHZtWXZjMmdV0gFvQVVfeXFMTllqZkg0WjNQbHJqdk1DQ1NTdFh4Y2VXUFg1ZExNTi1UdDRYaEp1SVBPa2JObEhaRWJOc29UdGRxYkNNZURkTF96d1FlVHFqSGdvX1RLS2I2a21TV0RIbTZCdElybmlOSlZSOGsyV2VB?oc=5",
+   "source": "더퍼블릭",
+   "time": "2026-12-26T07:44:59+09:00",
+   "stocks": [
+    {
+     "name": "한국자산신탁",
+     "code": "123890"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "AZ 16조 리듬 인수계약 뜯어보니…LG화학 비만약 득실은",
@@ -341,6 +369,20 @@
     {
      "name": "SK하이닉스",
      "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "영진약품, 주식병합·적자사업 정리…내년 경영 정상화 주목",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ucjBqLTJXOHl4aVN2TFR4QmZIZGg5allhdHRTRUtnR1diS2VIZ1hnc2wxWnhtak0wN0FiWXFWZnIzT3poZWxhc1Z3VDJqQkxTUFQwQlpTZWFVTzZBZlJyTld0MnFseFBDTk5n?oc=5",
+   "source": "메디파나뉴스",
+   "time": "2026-12-26T06:01:00+09:00",
+   "stocks": [
+    {
+     "name": "영진약품",
+     "code": "003520"
     }
    ],
    "thin": false,

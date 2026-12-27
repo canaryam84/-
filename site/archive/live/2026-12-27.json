@@ -1,0 +1,434 @@
+{
+ "label": "12월 27일(일) 국내 종목 뉴스",
+ "updatedAt": "2026-12-28T03:59:13.044851+09:00",
+ "items": [
+  {
+   "title": "[주간 메모리 시그널] 20조 자사주 평단가 밑돈 SK하이닉스, 이번주 관전포인트 세 가지",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xVUMxVGRneXdPVHg0bFRVMFRBRkhzWU9PYXktbnh0Z2xGT3o2UFVtUjNnQlJQZnVpdG1TbDlnZEJHNUVSWHNJYVVMT2MwVWVXNlpLYVhwZkQ1eHRVeDJpeE81WWRDdjg4Z2dVVkkwQdIBc0FVX3lxTE5Gb3JxYV9mUkVJUVRiazBRQnpPNGZhOWM5S3Z0QWVIbHp4Z1o5UlE1QTlKWDBBM2FEb05odF9lNGgyRjl0cmJPbnVpd3RpX1FsNFVrWThfZXFyVUZNVG9nSUcxdnBxZEkydktrX1RnbmxJWmc?oc=5",
+   "source": "더 이코노미",
+   "time": "2026-12-27T22:13:59+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "대미투자 1호 사업 일감 가시화…HD현대일렉트릭, 美 변압기 수주",
+   "link": "https://www.etoday.co.kr/news/view/2665529",
+   "source": "이투데이",
+   "time": "2026-12-27T18:03:00+09:00",
+   "stocks": [
+    {
+     "name": "HD현대일렉트릭",
+     "code": "267260"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "대한항공 주가도 이젠 뜰까 [한경 프리미엄9 TODAY]",
+   "link": "https://www.hankyung.com/article/2026122741781",
+   "source": "한국경제",
+   "time": "2026-12-27T17:44:36+09:00",
+   "stocks": [
+    {
+     "name": "대한항공",
+     "code": "003490"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] HD현대일렉트릭(267260), 곳간 든든…선제 투자로 성장동력 확보",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LS1p5aE1CTWpkX0huOW1kRzYybTVObndiRHZScXg3MHJJaWZFdTVVQWNwRlUxVk1uRjF3S1Z0LWd4T1JMaUxleTdYZ0N4X2ttMTZwd0p1dXM2LV93eE8zNEdZLXdPckpqM0I2dGFRdzE?oc=5",
+   "source": "인천일보",
+   "time": "2026-12-27T16:57:00+09:00",
+   "stocks": [
+    {
+     "name": "HD현대일렉트릭",
+     "code": "267260"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 알멕(354320), 우주 기대감에 주가 훨훨…양산 발주 관건",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5zdWVtcFNPZHJPV29vckUxZ2NHUUVEam5kcDhoSmYwbVppVWdvYlgzNzJMY1FTeFROWG41dk1CWHNXakUtZGVjczl4YzNFb2pLRmtqNWZyVUhVWXNqTktMYnBTWGZWSl9pcEhUYkNYVS0?oc=5",
+   "source": "인천일보",
+   "time": "2026-12-27T16:57:00+09:00",
+   "stocks": [
+    {
+     "name": "알멕",
+     "code": "354320"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "9000 찍고 급락 롤러코스피 … 가온전선·안랩 수익률 1위",
+   "link": "https://www.mk.co.kr/news/stock/12243661",
+   "source": "매일경제",
+   "time": "2026-12-27T16:54:03+09:00",
+   "stocks": [
+    {
+     "name": "가온전선",
+     "code": "000500"
+    },
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "KB금융, 내년 생산적금융 17.2조 공급",
+   "link": "https://www.sedaily.com/article/20131301",
+   "source": "서울경제",
+   "time": "2026-12-27T15:43:30+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "현대차 주가 15% 급등…기아 로봇 공개에 그룹주 들썩",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zVXpJcEdQamRkbmlTSjU5U1pyMFBrQ2dpNkUwVDVabHd2eVFHRGdPclFYRzJZaHB3TFVRTkRvRWVlaUx6WUlxbmUzcw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-27T15:26:43+09:00",
+   "stocks": [
+    {
+     "name": "기아",
+     "code": "000270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "광동제약, 노안 치료제 ‘유베지’ FDA 승인 소식 상한가 직행… 52주 신고가 갱신",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSTdVa3E0Zk9KY1R1MWNSQWxFZ2h4V2R2aHRydno4cDBxYnVZYmo2cUoyLXpLRnRRVS1uUjRPaXJhSjkyR3k0eE1hRW9CdVRNQ3EyQml3bmRseHJ6VFRoV24yLS1iOWdiUG8wWGRXd3A2ME12MDZpQVo5UU1sejVNYWx1R3d2UTA1WHd4Ri1pUGtfVGtIcUNzRXFiejhWR0QwbXZJY0hn?oc=5",
+   "source": "약업닷컴",
+   "time": "2026-12-27T15:01:51+09:00",
+   "stocks": [
+    {
+     "name": "광동제약",
+     "code": "009290"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "현대차 20% 뛰자 4800억 넘게 팔았다…개미들 몰린 안랩, 한 달 새 3.2배",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfVm9jeEJzRnhJb1ctamdac1ppRUM5ejFVUzNaVm4zN3hEYzZidGRNRjk4RG5IZ3hwdjhNMGZ1b2xxLXpEZ3o1YU1DSlIxdGpZZktGNDFWS052Nlg1ZHMwZW9DUEdGa3Bpc3oyRVZR?oc=5",
+   "source": "데일리25",
+   "time": "2026-12-27T14:25:00+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "희토류 관련주 TOP 5 총 정리, 오늘 주가가 급등한 이유 (feat. 유니온머티리얼 주가)",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnFwUnJkUFhnZWppQ0k1WnV5ZWZidU9uUnNtZWdqVTFSY0djbmJyaHZUZ2FiZ1hsZmVtcm1ZMHVIcjZKMXFSdEE1aHhxWWNkUFV3QlRHaEo4OUxQNlRYRUhYZXlsQ1J3VDl5Zm1FWWJSS25tQ1p2NU5FcWluTThONTBUTQ?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "time": "2026-12-27T12:50:26+09:00",
+   "stocks": [
+    {
+     "name": "유니온머티리얼",
+     "code": "047400"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성중공업, 대형가스운반선 2척 수주…3420억원 규모",
+   "link": "https://www.etoday.co.kr/news/view/2571562",
+   "source": "이투데이",
+   "time": "2026-12-27T12:45:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성중공업",
+     "code": "010140"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "청주 덕암·보은 북암·음성 무극, 농촌용수개발 대상 선정",
+   "link": "https://www.yna.co.kr/view/AKR20261227025000064",
+   "source": "연합뉴스",
+   "time": "2026-12-27T11:13:34+09:00",
+   "stocks": [
+    {
+     "name": "대상",
+     "code": "001680"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "경영권 분쟁 DB, 애프터마켓서 22% 급등…대주주 싸움 끝나면?",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXRJSjRKVlFCMDl3T3k3aWhRdklfMU5faFJ2TFpwLUVzc3pwd2RHTnZxOXN1bHZDWmtmOGVCQlBOM09ubVBCeEVkM0U1SXVzMFVrNVZTdlhWWmpqOF9JR3g1dk5GdEl2VjdzeEFCdTlaMWFrNEYyekZhanlNcFlkTG1B?oc=5",
+   "source": "스포탈코리아",
+   "time": "2026-12-27T10:28:18+09:00",
+   "stocks": [
+    {
+     "name": "DB",
+     "code": "012030"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "한화오션 주가 32% 상승 여력…내년 영업익 20% 성장 전망",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81NmdteXE4SWNaanlQTWtxRUZXQVlxRml5ZThYMHZpcFpPZkhUSm54a280ZlhsYlVacW5CMWY0X1J3UWJSU09vbEFHWQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-27T10:10:00+09:00",
+   "stocks": [
+    {
+     "name": "한화오션",
+     "code": "042660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자 주가 전망: 2026년 상반기 100% 이상 급등, 하반기 광란의 신고가 행진 지속 또는 심각한 대폭락?",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTHBhaDBSYUYtZy1WWEUyZjVWRDVEWGlGT1EySGFTY0tRTEJ6OHBSUXEtMFIwa2NYZGwwRFdsQ2plRE45Yks5bk14a1FVUGgzcnlsTl8wVnBvUDktRmV6c2lndzFZd2ptR1o4NmJzOEpkSmFwaGEzSjA5anlQeThrbkJYRjY1V0pfNmNQalF3YTcyV3VMWTZSNjZVcnBKN2U2VHRqeGhXWnNsLVAtNlVLLVZmZHYxOHRzYjk0UjBMSkktVmJOb0x3b3FUd1c?oc=5",
+   "source": "TradingKey",
+   "time": "2026-12-27T10:01:33+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "롯데하이마트 \"갑작스러운 한파에 난방가전 매출 34% 증가\"",
+   "link": "https://www.yna.co.kr/view/AKR20261227017000030",
+   "source": "연합뉴스",
+   "time": "2026-12-27T09:51:53+09:00",
+   "stocks": [
+    {
+     "name": "롯데하이마트",
+     "code": "071840"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "HD건설기계, 재난 현장서 선행 펼친 ‘착한 굴착기’ 선정",
+   "link": "https://www.edaily.co.kr/News/Read?newsId=01269366645682784",
+   "source": "이데일리",
+   "time": "2026-12-27T09:35:35+09:00",
+   "stocks": [
+    {
+     "name": "HD건설기계",
+     "code": "267270"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KB금융, 올해 생산적 금융 25조 공급…목표치 153% 달성",
+   "link": "https://biz.chosun.com/stock/finance/2026/12/27/QDATYLEEG5F6LKHIWFJ6QRDVZY/",
+   "source": "조선비즈",
+   "time": "2026-12-27T09:25:52+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "KB금융, 올해 생산적금융 25조 공급⋯연간 목표 153% 달성",
+   "link": "https://www.etoday.co.kr/news/view/2665452",
+   "source": "이투데이",
+   "time": "2026-12-27T09:20:00+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "돌아온 겨울, 영하권 추위에 롯데하이마트 난방가전 매출 34%↑",
+   "link": "https://www.etoday.co.kr/news/view/2665446",
+   "source": "이투데이",
+   "time": "2026-12-27T09:06:00+09:00",
+   "stocks": [
+    {
+     "name": "롯데하이마트",
+     "code": "071840"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "KB금융, 11월까지 생산적금융 25조원 공급…연간목표 153% 달성",
+   "link": "https://www.yna.co.kr/view/AKR20261226044700002",
+   "source": "연합뉴스",
+   "time": "2026-12-27T09:00:02+09:00",
+   "stocks": [
+    {
+     "name": "KB금융",
+     "code": "105560"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "화신정공 주가 3.4배 거래량 증가, ETF 수급 구조 분석",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOWHVCd1R4MXh2anRyVTJPdlNJWTFEeHRFYjJTUjFvelhncklMa3BOTkFBS05TM29HMTIzTGxjMGdCRVE1SjVwelIzZjB3VU1FdnpDd2Vlb0pFNGdBeEthVFVfbEdOaG1IWVVuUl9QTE4tRFEtM01PbDE1d0ZLNlhWWFQ0SlNVOE9PSlhHLXlFRHZWWHJOWVh4UC1sZ0E4MHdlZHBxSFNLRzZSckJ1WWlEcHVXbUE5RzdCUWJVcFVyRTgzRUF2VnoyZmVTb19tdktYZGpRc0JnNzdfNW9UcG5ZSmZzVjQzeVc4Z1daeVFBYlMzdGNmc0FwdnU0LWNvVVRJMVg3di1MOFJIdkRhOTNLY0RFaGRoSXBqQjlhYmZTTVlacS0yV1dxTHdJTE1XY0JHMnZYcXJGMA?oc=5",
+   "source": "티스토리",
+   "time": "2026-12-27T08:29:29+09:00",
+   "stocks": [
+    {
+     "name": "화신정공",
+     "code": "126640"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "미국에선 127달러, 한국에선 117만원…SK하이닉스 주가 괴리 언제 좁혀지나",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9McmRXaktRVmxtbGFFQ1RGcldtZ0ZhN0piSTBYMTJYOUhOY3hRWVg5ODJRNFFtWXVUSzVMR2JDNUlsa1c1QXBLeHJiYnMxYk00Sl9WaVV3a1pWZTRVOXJncTlLbnd1RWE0X3hvVlZJY3J4WWfSAXdBVV95cUxPMXpuZEcya0RuMjV0NzFWRmNoNnlEX0NUeHFmZWVmbFVtQ0l6RFZzQ0o0ZDFTcVllcWhRajNJSDk0Ny1QUUU5aVZjTVpMak5VSEFMaWhxdlR6MjNKS1FyYThUQ2JXQWNrVUdsd3NlLWlQZEFXeVdtaw?oc=5",
+   "source": "핀포인트뉴스",
+   "time": "2026-12-27T08:22:26+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "알체라 주가 17.2% 급등, 200일 구간 20% 위치",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQU1c0ZlpibF9DYWxueThHSHBqVkhhekdGY2RNd1ZjV3ZkUmFBSHk1QkVEZ0hmRml4QlRUa1BEdUs5akVqbVAzMjVhSVlNaF9VamN5eEp3YnI2QlBXQU96d2l5VlFpWTF4WWYzX2JGQ2JqSG1TS28tSmV0N24wd2J3LTBXb0pxTkdubXhLVkYzQUJvZl9sdmxubWxIeWxVYkxPc0FhdlZpdzE5R3hNb0FqTEM5UmN0aFRqVndLYzdHZ0tvdDJEUzNtaTdhWVFHR3U1SENRT09xX2tSdUV3Z0FtNDZTX0ZGVGVjTHFoQU5OdlVCQQ?oc=5",
+   "source": "티스토리",
+   "time": "2026-12-27T08:16:20+09:00",
+   "stocks": [
+    {
+     "name": "알체라",
+     "code": "347860"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "퓨쳐켐 ‘FC705’ 美 임상서 ORR 63.6%…1차지표선 38.9%",
+   "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=01154566645682784",
+   "source": "이데일리",
+   "time": "2026-12-27T08:16:02+09:00",
+   "stocks": [
+    {
+     "name": "퓨쳐켐",
+     "code": "220100"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "아리바이오, 6조원대 치매약 판권 계약 확정…루닛, 경영진 지분 매각에 급락 [바이오 주간 결산]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMldHOGg4el9ja2RjQnhiTVRacmtwM2ZTalFjVWhIaDZ4YVBaWnpkdmYyQWhtNkFvOVhHR21SWmFKSjBwM1dlUWZmTTdLZzNHR1RRa09IUThva29SNG5SUDdsbWp6VWlOX0xOaVZnMmVUNk9tc3ljTVlLZHVZSEdVYw?oc=5",
+   "source": "이데일리",
+   "time": "2026-12-27T08:01:02+09:00",
+   "stocks": [
+    {
+     "name": "루닛",
+     "code": "328130"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "코스피 6,600 탈환 속 한·일 증시 강한 반등 출발… 키옥시아 2% 이상 상승, 삼성·SK하이닉스 1.5% 이상 반등",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNd2VBSW1POG1ueExCOFR0T1RzcDhqT3lfVUZFUWhaTG9DTzgta242SVdXVk0xbHV0UUJRRTFpcnF2eUVQbUs3aFpSamZMTlQ4Z1B5S0xtd1htVkl5cnptb285R1NCc3pMV0NjMUtNeU1wcHMyM3hOemVFSldELWdiYl9WczgwNWxRVzlMWVA1aWtGemY3S2ZtUFE3bmdHTHFUVG9aWVFRb2trWHkxYzhCdkRxbzdrQkdhUV9qOEk2VXYwQ0N1QkJSM3gyWHRSdG9wMkxsRjBNSmJXWDUyVzVCdndR?oc=5",
+   "source": "TradingKey",
+   "time": "2026-12-27T07:28:28+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[제약공시 책갈피] 12월 4주차 - 일동제약·대원제약·ALB바이오 外",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LZFZ1clJMQkRhbHMwTkd5bDVsODlrUGJqSlpFck9fYXAyZURBSWt3dW51aDE5OU80RVVrb0d4d0RyNVVKQ0NGWmJoVGtldUlSazlUOWpoR3JiQzQwNmxvSThwc2dVNzd0Y0Nj?oc=5",
+   "source": "메디파나뉴스",
+   "time": "2026-12-27T06:00:00+09:00",
+   "stocks": [
+    {
+     "name": "일동제약",
+     "code": "249420"
+    },
+    {
+     "name": "대원제약",
+     "code": "003220"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "SK이터닉스 6%대 급등, 3만8450원…미국 민주당 중간선거 승리 전망에 신재생에너지주 주목",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnRmUwYTBzQ3hteGpDMkFtZ09YbGRqeFpRTGdzeFRiX3AxVzJ1SGcxWVNQTGN3Z1dVUVhrVzBlXzZSZ3FyMnJzR0VDUjMyYzZvREg1bU96cWFxWE42OHlnVGtYYw?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-27T05:04:26+09:00",
+   "stocks": [
+    {
+     "name": "SK이터닉스",
+     "code": "475150"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  }
+ ]
+}
