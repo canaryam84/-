@@ -1,6 +1,6 @@
 {
  "label": "12월 27일(일) 국내 종목 뉴스",
- "updatedAt": "2026-12-28T03:59:13.044851+09:00",
+ "updatedAt": "2026-12-28T11:44:59.328501+09:00",
  "items": [
   {
    "title": "[주간 메모리 시그널] 20조 자사주 평단가 밑돈 SK하이닉스, 이번주 관전포인트 세 가지",
@@ -229,6 +229,20 @@
    ],
    "thin": false,
    "dir": "down"
+  },
+  {
+   "title": "유니온머티리얼 다시 상한가, 미·중 수출 규제에 희토류주 급등락",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTXhHOGU2a0ZmUERDdnRjR0VQWnp2ZjV3T05MRG5HTC1FMk91RnIySXpHYWVvOHloNWNfc1JzS2tpRG1MSG9QZE83WEZvenBIVmlHT2FpUEhQdVlERTJnaG1NRUkyVUlhay1RTXZPdm8wWjgxWm9KU3RWV0tkMFZ3SHRBLU9OMm94djhOQTRZOVN0UkQtN2VxbkFKQQ?oc=5",
+   "source": "Traders Union",
+   "time": "2026-12-27T09:59:08+09:00",
+   "stocks": [
+    {
+     "name": "유니온머티리얼",
+     "code": "047400"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "롯데하이마트 \"갑작스러운 한파에 난방가전 매출 34% 증가\"",
