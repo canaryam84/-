@@ -1,6 +1,6 @@
 {
  "label": "12월 27일(일) 국내 종목 뉴스",
- "updatedAt": "2026-12-28T11:44:59.328501+09:00",
+ "updatedAt": "2026-12-28T19:28:26.106684+09:00",
  "items": [
   {
    "title": "[주간 메모리 시그널] 20조 자사주 평단가 밑돈 SK하이닉스, 이번주 관전포인트 세 가지",
@@ -11,6 +11,38 @@
     {
      "name": "SK하이닉스",
      "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "SK하이닉스 2026년 1분기 실적 전망: 메모리 반도체 가격 급등, 이익 두 배 증가 전망",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2l2UGpMbTZCaEtQWkYzRV9PTUpwSTQ4YTVOQkdkczNyTThFRWRCYXNuQmkzWXg3QjIxWVhvbTZOb2N1S2xWeEhuVGViNHJqdm5yOG10dTc4S2U4Zlp6b1dOa2xvaW1TcnYycjFEcXJaYmplUFpaQmhmVldqSkdNekxkNGliaUloYUR5a1Q4QzV0RWQ1OGpweUQ1WmJsbGp3empENDdRcTVJdHZZLVotOXRn?oc=5",
+   "source": "TradingKey",
+   "time": "2026-12-27T21:31:06+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한전KPS, 원전 정비 매출 회복 기대…대신증권 목표가 4만9000원 유지",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nQVl1cmVZLUxMZjRFektDZzhPQVBzV3Nsd0RUOENiSEY2enlTYS1yTEVUR09jWHhKTWc2dXVldTVmeDlXME1GM2Y2bTR3ZnRjVE9LWWdabU1hU19jUE1rTl9GV1dDa1owbzR2d2h3?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-27T19:30:00+09:00",
+   "stocks": [
+    {
+     "name": "한전KPS",
+     "code": "051600"
+    },
+    {
+     "name": "대신증권",
+     "code": "003540"
     }
    ],
    "thin": false,
@@ -89,6 +121,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "한투증권 'CJ대한통운, 내년 두 자릿수 성장 전망…목표가 10.5만원'",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WS2t0a0hxVktOOWE0NnNHejBOM0JyUnE3OUNqdjdfT1RmNVNRR2d5THJOUGFKNnhHSHFMOGRPUjItSVJYLXhCYjRKMUhPTENHb2lWaVJiSUpvaWNuVWpiWmM0R1NzbXk4dXhJ?oc=5",
+   "source": "Dosya Haber",
+   "time": "2026-12-27T16:20:00+09:00",
+   "stocks": [
+    {
+     "name": "CJ대한통운",
+     "code": "000120"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "KB금융, 내년 생산적금융 17.2조 공급",
@@ -186,20 +232,6 @@
     }
    ],
    "thin": false,
-   "dir": "up"
-  },
-  {
-   "title": "경영권 분쟁 DB, 애프터마켓서 22% 급등…대주주 싸움 끝나면?",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQXRJSjRKVlFCMDl3T3k3aWhRdklfMU5faFJ2TFpwLUVzc3pwd2RHTnZxOXN1bHZDWmtmOGVCQlBOM09ubVBCeEVkM0U1SXVzMFVrNVZTdlhWWmpqOF9JR3g1dk5GdEl2VjdzeEFCdTlaMWFrNEYyekZhanlNcFlkTG1B?oc=5",
-   "source": "스포탈코리아",
-   "time": "2026-12-27T10:28:18+09:00",
-   "stocks": [
-    {
-     "name": "DB",
-     "code": "012030"
-    }
-   ],
-   "thin": true,
    "dir": "up"
   },
   {
