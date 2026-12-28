@@ -1,0 +1,499 @@
+{
+ "label": "12월 28일(월) 정규장·애프터마켓 마감 후 보도 기준",
+ "threshold": 15.0,
+ "indices": [
+  {
+   "name": "코스피",
+   "pct": -2.05,
+   "text": "-2.05%",
+   "exact": true,
+   "source": "연합뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VajFUSWNZS3A3MzRzY0pydENMYTVibk03OGg3Tnc0V3V0WlRhVTR6MXZUWEdpdFRmOG5vTWNoZDdhUFdiU19lbjhDSWZfTDFPZDFFa05zUDdWQ1HSAWBBVV95cUxQWnB2b21lV1l1MzlldHlsYW1rbFpQSWlqSlYtcWxvVXRVWDFrZmFJSnUya3lWT2R5YUF5RnpHQWQ5NnVEcWNjZ0U4RXhMLVFENUotUU9GODRQR2JEdGh4YTA?oc=5"
+  },
+  {
+   "name": "코스닥",
+   "pct": 0.06,
+   "text": "+0.06%",
+   "exact": true,
+   "source": "라이센스뉴스",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50MFFkLWhIY1dJSHluOXE1MHplNFBqZzRydi1IajllenFfS2FKZk9DQWJGV0VleFFITFZwcGdiOUhOaUNfWFN1Y1YxREt5cG9qQ0dXSWlLcmQzdW9mQkl0dUtMTnU1ckx3aXpj?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "유니온머티리얼",
+   "sub": "코스피 · 047400",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 16,
+   "articles": [
+    {
+     "title": "유니온머티리얼 상한가…중국 희토류 ‘맞불’은 전망",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NckNxdHFFdXNOV05ERDNXa1Y0MlRSb3VKcjMwbi1fRGtrUWEzS3dyV1M4bHRLclNhNUNLTm1nem5ILURMSnB5Zy1DSQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-29T00:23:00+09:00"
+    },
+    {
+     "title": "유니온머티리얼 4625원 상한가, 장중 고가·저가 같아",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HaVVsZF80V2lKOWs2WnFscGZIYUpJemZuNlNwQ0RZMW9uakRtT2oyV0tNdThMRkRRcm9XUUxKZ2NZbnQyVjZCY2xYcENyUzVFVVZueUc0YnF5N2NPMVVDTnBZQk15ZVdQYlh4N1R30gFyQVVfeXFMTVBFUzdFN0pZODkyZU1MRV8yZGNXei1EYlZkdy1lbUVwNThiMHptekdKQ1A1NmwzbENGNEduaTlSS3RIX1ZzSWRKSXhEU1A2TnNnNlBGZXhBcVhuN2RMTmdZRFd3WldLU281T2hzUnlIM293?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-28T16:23:14+09:00"
+    },
+    {
+     "title": "유니온머티리얼 상한가…중국 맞불 우려에 희토류주 들썩",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE55WmFLdFpndTBxNVpBc0VGUW5iUVBvRHpOaWd2LV85RUhERGtUelRkQ0xLUHFJcTNFYm5aT3k2UlppcnN2MVNfV2laUQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T15:57:01+09:00"
+    },
+    {
+     "title": "[특징주] 유니온머티리얼 상한가…中 희토류 보복 우려 번져",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Fbk1XOVhoSlJ1cVVNS1dZazFoMWZMME01cVNiRmFpeGYxWFR6eUNnYUZjZlFVcGtPZjlBdHVFOFB3Q19OZ1lCRFZJY2YxR0ZHcWpXWU9FVW9VREhVMHc1RTR0cVdZcjBs?oc=5",
+     "source": "자본시장뉴스",
+     "time": "2026-12-28T14:45:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파라택시스이더리움",
+   "sub": "코스닥 · 290560",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "파라택시스이더리움 2245원 상한가…이더리움 보유 전략 지속",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51ZEpwTTJNV09ub05uZGZ3QW5ldVJiWE1pSE9OeDg1amRyLWhQMm1CUHhnLVRMLWRrbUNhV1JoeENCZ1dkWndlOXc4RWJQM3FBX0JLLVhFNVNFVV9LdVlfbmQxb1YwWmxTcXlOSUhR0gFyQVVfeXFMT1MwR2tpdFF5dFpHd3NFMU1Pdi04Q05PZGg4WURxXzJlN181WDNrckJ1VmtxWUxjNHhWTVU0VFkwTGxsUXhGdElrRVFwV0l6X0RVZXE5OGcwcUtobmZKaS05OEwxa1QtbnAtelROVzlvaDZ3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-28T16:23:36+09:00"
+    },
+    {
+     "title": "[특징주] 파라택시스이더리움 상한가…코인 아닌 보안 기대",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvdU1FNGl0X2RYRkNZak5jSEFFTXZPbXNrVFhjUEQ5dGtrNW1IaWM5VnZnZDhUdmoxRkxQbU1Qc3hPNVVRVVdLOV9EMWwxeC16ZmxWUWhwOXZkUjU2OVU3YjhncGMxUkJT?oc=5",
+     "source": "자본시장뉴스",
+     "time": "2026-12-28T15:58:00+09:00"
+    },
+    {
+     "title": "특징주, 파라택시스이더리움-정보보안 테마 상승세에 29.92% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1idVI4SjNFYXBSVnltYUplWVlhVkd2dmxLNkc2NHA5eUZFWjhFX2VvOF9tanFSeFVGLVB3MkNZYnJyT29SWmdhN3lTekI2cGpFa3c?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-28T11:13:52+09:00"
+    },
+    {
+     "title": "파라택시스이더리움, 보안 솔루션 교체 수요 전망에 상한가 기록",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14Q2dwX0EtVER3Z0lGaDNsM3I1aTdIRnI1WHo2bmlqaFdVSlU3U3BibVU5OWdHNnM0dHI1NjdYNUxNMVNVaUhPOE5sbTFCdkkxRkFFQmU0eHdtTnZacXhyRWgweUxhanR5V01iV3JyS2Y4dWc?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-28T10:44:39+09:00"
+    }
+   ]
+  },
+  {
+   "name": "제논",
+   "sub": "코스닥 · 0158J0",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "[특징주] 제논, 공모가 낮췄지만 상한가…양자보안 협약",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5yUXVSLXdiR1ZTY2d6c0U4UGV3a1MwbWdPdGNmNk9XZ0dYbXRTV2pycThFd2JxckFoT0VOVnFnaUZNc1NtYzRlUFBYTXRrQkpJMUFQSjJNQkRSRHgwOUhHa29yUnJVMU5D?oc=5",
+     "source": "자본시장뉴스",
+     "time": "2026-12-28T15:17:00+09:00"
+    },
+    {
+     "title": "제논 주가 상한가, 양자보안 기대감에 공모가 대비 271% 급등…보호예수 해제 물량은",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uLTYwS0V4MXlTLTRNUWFOaUFHcGFldWNYSHctRDA5NThteEdVS1FOMUt0anJHTHd2MjltYWYwQ0FwVkR0cGpSNGJocW5CaVV3djZIeGowUERhR29Mb0xMSUhUcDZfdkJuWnR0TWVyUElDQQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-28T13:19:51+09:00"
+    },
+    {
+     "title": "[N2 증시 풍향계] 바이오·로봇·희토류 테마 ‘불기둥’…제논, 20%대 강세",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16azdEcGk0OFhnMVdtTHk5WjNPWmFBR3ItNDBhWHE1WFlVdl9qX0ZidmF1cWMxZV9ZVk9hb0hwbUFNYmU5YzR0V3pyMGpXcExkeEpUNFV3RlpTZ1JiV2c?oc=5",
+     "source": "뉴스투데이",
+     "time": "2026-12-28T10:38:00+09:00"
+    },
+    {
+     "title": "[특징주] 제논 주가, 22%대 급등... 투자주의종목 지정",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mLUZWZU9DSFZMSGpKc2RfWmxPUk5sZXdpMzB0bEt6VlQ3dGVPSkRHa0tzOFpITHR5QXNHRE5uTXFIMWJjZmhyZGoyUk1hMGcwa04wX3B6VXdiRG91eFkzOGZGM2hvMy04?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-28T09:53:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "소마젠",
+   "sub": "코스닥 · 950200",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "소마젠 5230원 상한가…예탁증권 의결권 기준일 31일",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NN0x4T25wdnQzOXBXYnk2ZU5Wb1hVLU5iVzc2TjlmYnlUbUpLS19xRE90NUdmOERYMGxqRkdIdXBVV2NHakxVTE0tMVhzandqeUxPQlRSWk4tQWpwSEowdE1NZDFNNHo0SmVBbml30gFyQVVfeXFMT2drRUpxMENOTmdlN1ZTeUpMeXR0RnRKbUxINkVMWk1zU096VnhsQ3hVSl8xTlpDMkhxVEJjNkxBb2ppTkoyYXJMclhBWC12X1cxR1V0X0tHVmxFOUN3ZUdXM3QyYS14WHBXVUkzRUZBZmFB?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-28T16:24:39+09:00"
+    },
+    {
+     "title": "[마감분석] 소마젠 상한가 기록하며 5230원 장마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lZmJVUjNMc3FkOTFLNUFpQ0hxd2hxLWtXTDhWVEx3M25UVXE1MThTVFdzRkVGM2g5M1RfSlZKTDd3Z2t6TWprRlRNOA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T15:47:15+09:00"
+    },
+    {
+     "title": "소마젠 상한가 직행… 잠자던 진단·유전체株 역대급 순환매 터지나",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YckMwUnJ4X1RvOURvZmFQTnJzWTlKRGVHMG5ZU3NZckZSb3FPQlpJM0p6Y0I2bFpYMW9ZSW5KV1FvbDczTUs5TWRDcjZnQkRBQXhvY0gwLVljbFlZblVDQUY2aGgzMVB1MXBPdHRMUk5BaHc?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-28T13:21:01+09:00"
+    },
+    {
+     "title": "[특징주] 모더나 암백신 임상 성과에 관련주 강세…소마젠 22% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51V3ViQXNTOTBEZE1xMEZrdE5Gb01jcUQzUzFYOVRBZXgzeEdhQXRRSm9DY0dPcWliZzlLQXdKQXNjSFJLTUpiZ3lodkkxMG5teDA3YW1iSzEtMlpY?oc=5",
+     "source": "뉴스핌",
+     "time": "2026-12-28T09:55:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "한국첨단솔루션",
+   "sub": "코스닥 · 223310",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 3,
+   "articles": [
+    {
+     "title": "한국첨단솔루션 2740원 상한가…30일 20억원 유상증자 납입 예정",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qNlNoOTJ2OE1KQkNkV3R5dm8wRm1aRVpnVU5HemZaVmE1ZmpTMDJBR3VQZTQxVkZTcGZPS0Y2RG0wRjJzdVNSNXIwcXVuTFVKei0weGdkcXJoMGluVjhSa1BGOW5jTlllTlN0NUhn0gFyQVVfeXFMTTlRNkJGbEc5YTN5NjgyOWpzUzFUVjhfdjBQbi00cG1IaEhZUWg4VUwzejI3eHRBOS1ZVU14RE8tVk0zY0dPYjVqcjI0S2lRcVhnckcyc2hFRVFzcWVoUEpLQzZDaW5fWXRfRDZ3dWw2a3N3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-28T16:24:20+09:00"
+    },
+    {
+     "title": "한국첨단솔루션 주가, 상한가 기록... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5uTGhLWGZjOUZKaHJWRUF6aGNLN1BxQUtnZjgwRm1vbFFlR3dBcURCNVRyQXBQd0YtNXdxVnF0ZmJvSHE0M1hPVHpxRnV2SHJfd1NiMDhWV0pYLXJMTFVfdUFFcThjLUN4anc?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-28T10:43:35+09:00"
+    },
+    {
+     "title": "특징주, 한국첨단솔루션-스테이블코인 테마 상승세에 22.99% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBodFoxUV9YT2c4dk5aNk9EOGxjNkNaMnNLOWhYXzVUQXdTWG9Zd0Q3NU9jd1dfVFBlTTluczM0ZmhhN2tCX1VRcXgtMTVuX1FaVHc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-28T09:33:08+09:00"
+    }
+   ]
+  },
+  {
+   "name": "DB",
+   "sub": "코스피 · 012030",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "경영권 분쟁 DB, 애프터마켓서 22% 급등…대주주 싸움 끝나면?",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oYkY2ZjFoY2FGdnBCM2Rib2dsaUpRX3RaTkhsMHdxYzh3dk0tYkktYi1xTnNDdW83ZEs4ODZFQ3VuVF9kNVF3YVNPR1I5U3EtR2dDcnppZnVyU095ZFRGYnR0YVM3QTZq0gFuQVVfeXFMUG9WbjJ5cjQybGVhSDBYZnhyU1ZINFhsbXhWM1R5WGlPakFOZnFtdHpMeHQzOGNrWXRzZXNTUHpXM0hHOHRHTU5PQ0hvY0cxOEZtY1JFU0FLaDR1ekJ1RmpwTGRvZUR3ZG9DZG53ZEE?oc=5",
+     "source": "머니투데이",
+     "time": "2026-12-28T12:55:14+09:00"
+    },
+    {
+     "title": "[특징주] 파라택시스이더리움, 내년 DB 보안 신제품·교체 수요 기대에 상한가",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53d3FHTE8zUDBPM0lvcWkybVBkeGFnajk4dUpOM2RGQlBfZGtsckYyaVdkbGJVZDhndWw2UWFFQThiNUxEa1dZTGhjR2lkcmRzRXY2eFpVYW80ajFHc3N1bXRtVWRscEhmT05z?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-28T15:32:25+09:00"
+    }
+   ]
+  },
+  {
+   "name": "바이오톡스텍",
+   "sub": "코스닥 · 086040",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "바이오톡스텍 4235원 상한가…키프라임리서치 채권 42억원 출자전환",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WMzZtcUNBNV9fVkd5NWtVQlpVYTJ6Q2c5VEo5eDJDdTV2cWt4R2VXXzJHMTRmUFJlOFp4QkJhZE5BbWlTT0FvWDNDV0RQOWxyc080SnA5eHRlcDctX000X0hhLWx0Rm8wcUExNlZR0gFyQVVfeXFMUFZ4TVRqclo1R0JVTjhBb0RyZjhteFNGQWNBZjdBUDB4am9UNzJaUm53VnlYU1E3OElucEl0aDN2R0tBdzNPT0xUMEhTMzJyN1V0dHFyRHRPOGlBUHR4d2w1eVF0NFNXNm9xY1JhRnJ5R3pB?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-28T16:23:59+09:00"
+    }
+   ]
+  },
+  {
+   "name": "엠비디",
+   "sub": "코스닥 · 498150",
+   "pct": 27.3,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "엠비디 9000원 마감, 하루 27.30% 상승",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUR0Z6VzMxWHdRZFpoc3NvVjFJcjQ1Zy1GLUp2bUQ5U0lQTHJVWVFVdDlweElmOWU2Sm1KbFUwQ05jN0RvYkhfanZsXzFSTGJ4UnBXT0ZKeEtvNDFSSk5DbEhhV1JST1prS1owNHBB0gFyQVVfeXFMUDFvNGhFUmN0UmdvbU9uVWF5V2djY2x6S3FKLTMxSFN5bUtJY2dtXzl6UGpwNWdkcDBSRnVjeHdWeFJqVVhvU0ktVVBPMGs3X19uOUJtZ25WY19ETWlzWmNaVDBFeVk1RzduMWlRb085TmR3?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-28T16:24:57+09:00"
+    }
+   ]
+  },
+  {
+   "name": "마크로젠",
+   "sub": "코스닥 · 038290",
+   "pct": 27.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "[마감분석] 마크로젠 특별한 공시 없이 27%대 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mRkpnaXctcXVpZTA2Q0t3d0p2T2c4QzlTM1ItVGQyM2NmY18wSE9NZTVfQzZfQms2d3p6YmRGWTVqYzlCNDg2Zm9xVQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T15:47:30+09:00"
+    },
+    {
+     "title": "마크로젠, 모더나 거래 관계 부각에 27% 급등하며 신고가",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5eXZaaV9neDFQNVhmZVJqTDVVZ0ljOHM4c2Nlb0JleFltSFBTSTRwV3R6OEswQkItbG1fUG96akU3OVd0YUV6ZzNFSDl0Mk9GWTZWU2J1ellyOFVLSGJ2XzFiSnBNSzJzbS1tdWdZaFBSemM?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-28T14:49:27+09:00"
+    },
+    {
+     "title": "[특징주] 마크로젠, 美 모더나 암백신 상용화 기대감에 27% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1SkR2WFhfSi1IOTFlN2syQzROLWNtTGpqQThfdWZkWWZ3emdrSTU5dXRVNXZudTB2VTM0bG9ldzk0cHdBdkVzSnFWUTFERUd5c2hmLTcwcm1ZUQ?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-28T14:48:35+09:00"
+    },
+    {
+     "title": "마크로젠 주가 27% 급등·52주 신고가…소마젠 강세, 모더나 거래 관계 주목",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jYTk4RzhwSGdBbTJoLTFrYVJVUW0xYk1GN19wcy1aMzhhU2t0OGpKaENVYjl2elE5QlFRamlkNXFDUFB4VUpQd2dGZ0oxelJmT1o4d0MzaURadk5CLWRBWDNHdzI5RjJYUmFkY09KSFhmZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-28T14:31:03+09:00"
+    }
+   ]
+  },
+  {
+   "name": "LS에코에너지",
+   "sub": "코스피 · 229640",
+   "pct": 23.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 4,
+   "articles": [
+    {
+     "title": "LS에코에너지 주가 23% 급등, 희토류 관련주 강세·공매도 금지…사마륨 양산·AI 전력사업 확대",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96Ui1DVG9OMHpqN1ZxTWx6LTZYT0taaC15b2taYURXcjZxT2RWQ1NkVjVZNF9HdTB1dVpqYkVZVUxiY18yZE1QTHpiakFrbnZ4aUFjNWN1aGw2RDFqa3paRm14OEVFeTg2OE9tZE1ITGNrUQ?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-28T13:52:22+09:00"
+    },
+    {
+     "title": "[핫타임] 美 반도체 수출 통제법 반사이익 기대…LS에코에너지, 18%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wN3FZVXBkT0pmSXhIT3BIWkNGUVhSSU11X1NhQlNwVTJpczVCbmlEbk04QzJ0VmNWbGMxbC1NRjBERHVCMURLU0Q3aVJYbml3SFRMeTFjWmxJUQ?oc=5",
+     "source": "아주경제",
+     "time": "2026-12-28T11:07:45+09:00"
+    },
+    {
+     "title": "LS에코에너지, 장중 15%대 급등하며 강세 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xZ2NqUEpHY0dUSFdyS0ppZEpucjZuX0tkWV9iejJsc2ZRM2pqLUJWVkIzRmxudkc1VzlCUFNQdFVjYnNPVUx4N2pjZw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T10:23:16+09:00"
+    },
+    {
+     "title": "LS에코에너지, 15%대 급등…공매도 제한·희토류 부각",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMSDlSMHdxTlFuQjFSajNUdkNTUFB2WWdieUYybTA1SnhKblJOMXBnZ1F0TWJUU0RfYXQtMlJyWnNKbzJxY0xUTllWVlh1RXRFWHNlVXlicjZQdWtyZklCWGNuOXhrTXp40gFuQVVfeXFMT3gzakRHX21LOUN0d3BpVExZbVdXZXptMEV3dFhvclhMeFk4a2ZpdERKUnVoVjNSMFI5OF9wWVBybjVEaXgzR3pRNUNWOTd3aU1rczBiTmpTemRNNnBMMzI0T01nTFBxamg4aDJDMVE?oc=5",
+     "source": "머니투데이",
+     "time": "2026-12-28T09:48:36+09:00"
+    }
+   ]
+  },
+  {
+   "name": "드림씨아이에스",
+   "sub": "코스닥 · 223250",
+   "pct": 22.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 드림씨아이에스, 오가노이드·의료AI 테마 동반 강세에 22%대 급등",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sQnBZbDNLdFA2MUxoeVJ4WHM0aHByYjhxNjlROGdHVXRwbWcxMlQ1dXlxMzZ4dEdTQTNYMWIxb294MC01Qm5HUHhWRVZtMnI3LU5tZVQ1cklrUjlldzdLc1NRNU1uN0R1VnhiZA?oc=5",
+     "source": "와이드경제",
+     "time": "2026-12-28T14:16:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "큐리옥스바이오시스템즈",
+   "sub": "코스닥 · 445680",
+   "pct": 22.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "큐리옥스바이오시스템즈, 장중 22%대 급등세 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RWjQwdUlha01sUjZLWTExNm1qb2NVYUFXRDMtbzRpeGVqTFg4a0xBU05ROXZ1V3ltTlJxQ1pFN0Nlb2oxaDJBc19Saw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T10:22:30+09:00"
+    }
+   ]
+  },
+  {
+   "name": "파이오링크",
+   "sub": "코스닥 · 170790",
+   "pct": 20.28,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 파이오링크-마이데이터 테마 상승세에 20.28% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uOGxKZ1B4RV9CemJ5czNSMjZXVWxZZjZ0dFhkWmRDVnUxRFp5TndqdEg4ZTJ0N2ZheXRnY3JBN09QVjlJRU5DaXU3VXVwWEl6YkE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-28T11:13:37+09:00"
+    }
+   ]
+  },
+  {
+   "name": "페스카로",
+   "sub": "코스닥 · 0015S0",
+   "pct": 19.98,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 페스카로-정보보안 테마 상승세에 19.98% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ONnBwSjVIWm4ycnoydWp5TVFIOGNaemVYVTJxYmNyMF9PLWtNSDFsWW9Gb0h0dllnNVJqek84SEdyZ0ZXSFZiQ2ExMzBRQWdjMkE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-28T11:13:22+09:00"
+    }
+   ]
+  },
+  {
+   "name": "이글루",
+   "sub": "코스닥 · 067920",
+   "pct": 19.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 이글루, 19% 급등하며 1만 5,000원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5TNFBCeUhCYWNqb0hYVHkybWRoV0ZiWmxQX3U2YW5ESHBSX1FkMVMzZmR4UjZQVW9IcWwtbV9jTlhMTnl5RlZlOTJ3dw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T10:22:53+09:00"
+    }
+   ]
+  },
+  {
+   "name": "바이오니아",
+   "sub": "코스닥 · 064550",
+   "pct": 18.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[주식] 코스피 2%대 하락 속 큐리옥스·바이오니아 18% 급등",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ITFBJV0Zjd2NxRlV3VnNGR1lGQjMzaHpoRG5fc2Z0YTFJSEpIVktpV0JsbmIyTTdGVXdxdVZEeWJPUENYMFJBa2JDaktPU1QtSy1WMUNRSkd5LVU4Nl9GUzhHS0ZEbFBtN180?oc=5",
+     "source": "히트뉴스",
+     "time": "2026-12-28T15:52:27+09:00"
+    },
+    {
+     "title": "바이오니아도 18% 상승…RNA·유전체 분석株에 매수세 몰렸다",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5reWVpNklTb1BRcUw2VWF0OU9hZXBoVEdlU2NQYlhkTHE5VHp2aUZ5aEZIaDJQZWRsUVJQWWlHNzltMGdRXzR3WTd6Sm4yODYyV09EVUNxUUVQcVpEblJCSEIwdDVfS0lEOWRWOERWRmtsRDQ?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-28T15:21:39+09:00"
+    }
+   ]
+  },
+  {
+   "name": "큐리오시스",
+   "sub": "코스닥 · 494120",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[특징주] 큐리오시스, 장중 17%대 급등하며 2만9000원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RYmxDemlrdkJXN2hibmQ1cC1BY1VFSWV2cHczRk1tVXIyTTRMWjdOdGZidFBuQzkxRnIzbWZyb0dlMHd2VFI0U3d6NA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T10:22:44+09:00"
+    }
+   ]
+  },
+  {
+   "name": "흥구석유",
+   "sub": "코스닥 · 024060",
+   "pct": 17.0,
+   "limitUp": false,
+   "afterMarket": true,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[속보] 흥구석유 주가, 장후 애프터마켓서 17% 급등…VI 잇따라 발동",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVTZjQklLd240NWpXckhTeFRTMzU0b3NfNEFLSmxZa3lzck1qdzdPM3J1TDk4MFlMNG44ajdoMk1JRldtWi1xU2xvelZkRERLSHhYX0huMWdBdk1sNi1YYXNMNC11dzVW?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-28T17:22:17+09:00"
+    }
+   ]
+  },
+  {
+   "name": "KH바텍",
+   "sub": "코스닥 · 060720",
+   "pct": 16.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[특징주] KH바텍 장중 16%대 급등 1만8000원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zVWtkbjRGSEJEYjJnNDRmVXhoU1c3Tkkza2lCczE0NnhHcnZlNUZOUjM0eEExMHU1VmV6dTB0SFdxdzkwNHZEMDNWOA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-28T10:23:07+09:00"
+    },
+    {
+     "title": "KH바텍 주가 16% 급등, 삼성전자 휴머노이드 기대감…자체 감속기 개발·교환사채 139만주 변수",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oeVJzaTNXNE50U1VPWFNGLVFHYjliSlZkemRPMVYxUFJaTEdMaVNfLUMzclJiakdaaHdtTW9VOHFYazJycnpackxFc2FTNzZ6RTh5UXFycmE2QlRnUXdDY2J6N2d1SXBVcGVNa0U2LUZhZw?oc=5",
+     "source": "톱스타뉴스",
+     "time": "2026-12-28T13:36:10+09:00"
+    }
+   ]
+  },
+  {
+   "name": "유니온",
+   "sub": "코스피 · 000910",
+   "pct": 15.97,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 유니온-희토류 테마 상승세에 15.97% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1cm5IRnZsaUxFX1RxVGNGYW5xUE1TOHVuZ2xleXFQNTJiYU12WkcwSkVDNXlpRVNMTGg1enNoRHJkN01ydzFGYVFTLVZmWTdOSGc?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-28T09:13:12+09:00"
+    }
+   ]
+  },
+  {
+   "name": "미래나노텍",
+   "sub": "코스닥 · 095500",
+   "pct": 15.91,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "특징주, 미래나노텍-페라이트 테마 상승세에 15.91% ↑",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPTGtVWGlYaTZCRHZJZnVKamk2MHN3a2QzejlpVGV0NjRmMlJ1MEhtdGpBMmVWZldpV1l1TW9HaEhFLW5iYmtfWnczR0Qxb2RydlE?oc=5",
+     "source": "매일경제 마켓",
+     "time": "2026-12-28T09:13:27+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-29T03:03:33.511217+09:00"
+}
