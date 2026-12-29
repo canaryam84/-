@@ -1,6 +1,6 @@
 {
  "label": "12월 28일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-29T10:10:27.856544+09:00",
+ "updatedAt": "2026-12-30T00:31:10.909064+09:00",
  "items": [
   {
    "title": "중앙일보 품은 CJ⋯지분 36% 확보해 자회사 편입",
@@ -99,6 +99,32 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "[주식마감] '양자내성암호 기반 신사업 기대' 제논 상한가… 한국첨단솔루션, 유니온머티리얼, 파라택시스이더리움 등 급등",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TaV9yNzJtcHlHOUFkUmE4UVpEb3c3QXVSTWVya0pNb0hGakdrdHRCNnpUT3h0VmFYd3E3TWxhS2MxbHN1WEhxZWRhSER6bUNvblNtb0Z5OW8zc05kMkNNQWhTMEd0S2llaHc?oc=5",
+   "source": "금강일보",
+   "time": "2026-12-28T19:40:00+09:00",
+   "stocks": [
+    {
+     "name": "제논",
+     "code": "0158J0"
+    },
+    {
+     "name": "한국첨단솔루션",
+     "code": "223310"
+    },
+    {
+     "name": "유니온머티리얼",
+     "code": "047400"
+    },
+    {
+     "name": "파라택시스이더리움",
+     "code": "290560"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "더블유씨피, 주가 일주일 새 반토막...재무 개선 약속",
@@ -391,6 +417,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "SK하이닉스 주가 전망, 중국 견제 법안에 3.7% 하락",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE03Sl8wR3VVR0FOQnNjcnQzNmNXeTQwYUVzQXBscXdfSVd6M2tMV3F0UlR5U1FycmhXdUpxM1JXZm1pVGlXTm9BbExSbHlpdnFWWWpHYVBCbzNUdmZVZTBzczNlMjBDVlBwdk9wY1FYdHBBSy1QcXktag?oc=5",
+   "source": "EBC Financial Group",
+   "time": "2026-12-28T17:03:26+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "[마감분석] LG이노텍 6.91% 하락 마감 34만3500원 기록",
@@ -843,6 +883,20 @@
    "dir": "up"
   },
   {
+   "title": "[마감분석] 화신정공, 14%대 급락세 보이며 3685원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Bd0VzRy1WS1hVNUlBQVpYX2xtUG41Y2E2X2FSd0c4Q1VQaUp6ZHV2bmdDMW8tWUk4NGRWVGJXTEp0T2VhakVTNndQaw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-28T15:51:01+09:00",
+   "stocks": [
+    {
+     "name": "화신정공",
+     "code": "126640"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
    "title": "[마감분석] 로보티즈, 특별한 공시 없이 7.91% 상승 마감",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41OTM0Y19wUXpMSk9wQXR2eHBsSTBrVl9MWFFKblUyTTFMUFFtMTVFazRtaXlGcC05cF9DczBZSElOZ2RaZTU5WF9zUQ?oc=5",
    "source": "재경일보",
@@ -1009,6 +1063,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "[주가] 12월 28일 주요 제약·바이오·기기 5% 변동 현황 - 소마젠 상한가",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mNDRTa00zeEJxbllIeWxuZ3RFQjNZYWRwX2JKVWZxbVpjS0U4TElyYkJJV2ZwbG9EZmxKMmhjOFplTzNtSTRZUFVaWWl2NGlXR1REZDNfTmtXQWtfdnNiSFNPdEFzVmg3UjVF?oc=5",
+   "source": "메디파나뉴스",
+   "time": "2026-12-28T15:34:17+09:00",
+   "stocks": [
+    {
+     "name": "소마젠",
+     "code": "950200"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[특징주] 파라택시스이더리움, 내년 DB 보안 신제품·교체 수요 기대에 상한가",
