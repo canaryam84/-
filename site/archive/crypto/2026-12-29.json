@@ -1,0 +1,59 @@
+{
+ "label": "12월 29일(화) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": -0.47,
+   "text": "-0.47%",
+   "exact": true,
+   "source": "코인리더스",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA2VVktUlNBajhmSnFXcjd6WW1hWVpZZFVTWUN0bnljX2xuam9tcDV0LWRPWDJMWmtPSTVmQjBrT1B4Y0pLZE5PaXp3?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "마그마파이낸스",
+   "sub": "가상자산",
+   "pct": 156.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[아침 시황] 비트코인 6,556만원…빗썸 마그마파이낸스 156% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE01SFVrN1AzU0NMeFZzM2VKSGZMdU9URTE0aXY1c3ZVMFdSeGMtb3VaSnJpYWxDdTZoUWRod0JzWjFCdzNHRTR3Z056VGFBODFkYnVPWXNXamJQcS1SbkdQLdIBZkFVX3lxTE9BNXQzYmNqWEg3dGhjdW0tWUZhOEx4Vm5lQy1taVZfOVZLZ1otcVlVaWQ4dEttNUI0YzBUQlk5a3J1cy1UV2lwRHlSN1haZkpyUUtmdW9ldEs1ZVlpMjlHMUtNcHRXdw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-29T07:30:41+09:00"
+    }
+   ]
+  },
+  {
+   "name": "디파이앱",
+   "sub": "HOME",
+   "pct": 56.45,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "디파이앱(HOME) 56.45% 급등…업비트 84% 종목 하락 속 거래대금 632억원 쏠렸다",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1aX2U4alp3am5RYklmeEtHNzFDUzBnQy1wdmNnNmU4T1NHazN0WmR2LTR0R1NPUmlVV3J4Z3Z3SUFkd3NjbXBfdW5R?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-29T08:02:08+09:00"
+    }
+   ]
+  },
+  {
+   "name": "인튜이션",
+   "sub": "TRUST",
+   "pct": 31.25,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "인튜이션(TRUST) 31.25% 급등…업비트 원화마켓 88% 종목은 내렸다",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE40Zi01VG9fS01tSEdxS25xT2daX3JjTFNrSVJITldXbExLWjBsYldja1RJLVRTcExYWkJXVjkxNHRkWlpsVnVFZ1VR?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-28T20:02:14+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-29T19:39:13.016232+09:00"
+}
