@@ -15,8 +15,8 @@
    "pct": 3.27,
    "text": "+3.27%",
    "exact": true,
-   "source": "대전일보",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SMlZnS3ZrcXh3eVNWNDEzM1FGeG9GSXhOMHp4MHRXdVZLTkh6MGZIWVZYbUVWUG03eXhpeG1pSi1tM3N3eGppM19Lak80T3BiRjJ1azVwWWR1TjZqaUtQUTFrTVJ3cWpiUVlfdXVQd9IBc0FVX3lxTE4yaThSTmc5Y2hDcXFicmlDbXJORXNJeWlaczNNZjRpNlJKRkVsTW1yOUdibFNQNHJ2ZTBMQXFnWHhBNHo2ZWJDTWhNTnN2bEsydTdhMGxxbUFzcEhDOWZyWDRLWkVfTXczcVZYZHgwSjI4LWM?oc=5"
+   "source": "뉴데일리 경제",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DU05zb0IyV2xLaVBwZWZMNEtYX05scGdmSU1nZ1RGNWxFbDNObU1BWU4tdGxIa0NQZUZkME9rZ2JLZUpKaDdCeVhrS0dzSHBRZ3NlZnBuS1hhWTdQOGI1WkRrRmIteDkyYXpZZk52TXRMRmxDLWJwWjBFTdIBgAFBVV95cUxNSm1vbl9PVzkxR0ZrLVYzZ2Q5NnhFejAtZXo4UllDdXdveWFTQXpxb0lVUUEtaG1vTHMtajRhM0hycGo0T0VESmNUbkZmY1g0dWhrcm5ST0JrU0ZtRWVRcFRDZDVkaEgwNTQ3TlpnYjk3TG9fcXMzRjdsbnE4eWMxZA?oc=5"
   }
  ],
  "items": [
@@ -116,7 +116,7 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 3,
+   "newsCount": 2,
    "articles": [
     {
      "title": "[마감분석] 소마젠 28%대 급등 6730원 기록",
@@ -129,12 +129,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CNV9uQjNCMTVPcUV2bWNLWFFZdjVGRmt5RXUtQWxrQjVKcEtUUXlyYUVqbjRBUGVHWFRHMjMtNjNJMDVJekpfSmtob3FCLUswT1hWQnZQQ09saGZTWnM0R3R0aWdYbXFu?oc=5",
      "source": "CBC뉴스",
      "time": "2026-12-29T11:12:56+09:00"
-    },
-    {
-     "title": "[특징주] 소마젠, 현재 15%대 급등세 기록",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yblkzaUNPX0hMSGVtMzVpb0tEbnpXMV9seG9OWHNyVGxnd3FpR2xWV2VnZmJ5c2pNamt2NW42WVZhVFcySmx3Tm40aw?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-29T10:23:34+09:00"
     }
    ]
   },
@@ -435,5 +429,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-30T00:54:52.127986+09:00"
+ "updatedAt": "2026-12-30T03:47:17.088058+09:00"
 }
