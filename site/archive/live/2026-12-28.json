@@ -1,6 +1,6 @@
 {
  "label": "12월 28일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-30T00:31:10.909064+09:00",
+ "updatedAt": "2026-12-30T06:57:48.414107+09:00",
  "items": [
   {
    "title": "중앙일보 품은 CJ⋯지분 36% 확보해 자회사 편입",
@@ -445,6 +445,20 @@
    ],
    "thin": true,
    "dir": "down"
+  },
+  {
+   "title": "신한證 \"삼성E&A, 수익성·주주환원 확대 기대…목표가…-증권플러스",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aZHJhaXZQR0l1MjZFUGoteXhyWjJpZ1p2Q1g0bDJQTzNOb2ZwSExMTEh1VHBNTmtldm90MHZZYzZZd0FjNGUtVTZoenVqczRfLURScktOQQ?oc=5",
+   "source": "증권플러스",
+   "time": "2026-12-28T16:59:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성E&A",
+     "code": "028050"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "애드바이오텍 \"프라임밸류투자조합 주식 110억원에 취득\"",
@@ -1063,6 +1077,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "신한證 “삼성E&A, 수주·환원 선순환 시작… 목표가 …-증권플러스",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04YnhXX0Z3MzQ4djVfcndodEhBU250XzNqUTJCTDV4NGRQUzlQSjhFTHdXdUh3VkdkTmlPc3JSYjF1QzlzcDNCX2tfbWRCRUlyZFVsMFpQVQ?oc=5",
+   "source": "증권플러스",
+   "time": "2026-12-28T15:35:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성E&A",
+     "code": "028050"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[주가] 12월 28일 주요 제약·바이오·기기 5% 변동 현황 - 소마젠 상한가",

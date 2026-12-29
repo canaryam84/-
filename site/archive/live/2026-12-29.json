@@ -1,6 +1,6 @@
 {
  "label": "12월 29일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-30T00:31:10.909064+09:00",
+ "updatedAt": "2026-12-30T06:57:48.414107+09:00",
  "items": [
   {
    "title": "[상한가 종목] 제논-파라택시스이더리움 이어 삼진엘앤디 등 마감",
@@ -1065,6 +1065,20 @@
    "dir": "up"
   },
   {
+   "title": "미래에셋증권, 장중 6.53% 급등··· 기관 8거래일 연속 순매수",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CZ0VVQ0VhRnBOaXZIbGRBc0g2OGdSUnRTSmx0cGlPTHA2MWp6S2xPMTZsTjVzVHJNbFBkaFNwbnRWRFhEZ1hIMlBoY3oxMmRyNjd6M1pDQUo2Y2FDcXFaNGp0Rzd6M3JpMWpaZTZhRGVHdUZlNVHSAXpBVV95cUxOcmJ4dENVZXpiY0RUZWNMYVVKUWgzVXppMEg2UUMxMndURnpfSThCeWd2UENCRnQ5ZzRCMHhkMllybWlubjNpRWJIVldUQ2p2TXVEdXk1TC15NUd5VWxubGdvaVl3b2hfS2o1VXI0QVRkakhtbW92R0NmZw?oc=5",
+   "source": "그린포스트코리아",
+   "time": "2026-12-29T13:01:58+09:00",
+   "stocks": [
+    {
+     "name": "미래에셋증권",
+     "code": "006800"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "두산에너빌리티, 수주 10조원에도 주가 60% 하락…현금유출·보증부담 과제",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EREhvbEk2RjJvZDVqMzFwTnpNZ3dNMTlzVlZseWxkZVhYOF9IckxkSmFvWXZSNXRNR0J0dDlyUldmd2VmSXVVeHc5NHUyX29OcVBoQ1FXZERMQTJyMWZicmFoaXZsRjludFFNYzFKUllXOEdP?oc=5",
    "source": "파이낸셜포스트",
@@ -1145,6 +1159,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "[특징주] 제논, 상장 3거래일째 급등⋯공모가 5배 육박",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRWRvV1Juc25mNlp3YlJlUU9sY1VGMGo5VGV0Z1Y1eHNpaEp4M1dWY24zckhoV0RQNE5TbTlLeWFfNWNtQ29Hc2h5T2xCMGprX3JWY2xsSnI0UQ?oc=5",
+   "source": "브릿지경제",
+   "time": "2026-12-29T11:59:00+09:00",
+   "stocks": [
+    {
+     "name": "제논",
+     "code": "0158J0"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "[속보] 한화솔루션 주가 11% 급등…장중 VI 발동, 연말 흐름 이목",
