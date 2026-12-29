@@ -1,6 +1,6 @@
 {
  "label": "12월 28일(월) 국내 종목 뉴스",
- "updatedAt": "2026-12-29T02:23:13.068663+09:00",
+ "updatedAt": "2026-12-29T10:10:27.856544+09:00",
  "items": [
   {
    "title": "중앙일보 품은 CJ⋯지분 36% 확보해 자회사 편입",
@@ -379,6 +379,20 @@
    "dir": "none"
   },
   {
+   "title": "에스켐, 주식소각에 따른 보통주 변경상장",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2ekNiVmJBRy1PdHgtZ3BzbFgwZFB4R0VWQXF6dHlCbFdfMzlIWHozMzc3N1VYaExCeHVMUlZ5ZlRITzU1NEdxY0xZcHRBVTBScmEtU19zdGMxVFRxVDYxVlZDX0ZxSmF0ZWZMQVdvemtpQQ?oc=5",
+   "source": "톱스타뉴스",
+   "time": "2026-12-28T17:03:30+09:00",
+   "stocks": [
+    {
+     "name": "에스켐",
+     "code": "475660"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[마감분석] LG이노텍 6.91% 하락 마감 34만3500원 기록",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yOFRPb2dUcDdyY3BscUFsVHd0UGlaZVh0dkgtWGVrWmpkSmxoSHdFeWpBb19GeWFtZVJmUXBVdkNXMVpaZndMYkZobw?oc=5",
    "source": "재경일보",
@@ -529,6 +543,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "지니너스 2830원…투자경고 지정 뒤 정규장 23.85% 상승",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hSnFvMm1ERENHTnZaZFpWekNGSEd5dmEzMmJNVFotTVJUZ0RUX2lNRmwwa2JDcGJlZlFWZWp0Q0NXQ21aanhpX01hUjIyNC1FZHdyOGlPXzVsWkRBVlB5cTUzbFpmTUltQVVfV2ln0gFyQVVfeXFMTU9oQXI1c2ZfT18zWm00OGMxY3hoZG5QWm43LUlKWVhCQVFuc1pNWXNnSkU5NXVyY0NqU0pHN19QSnppSlBENmVlQVJUOEJScEhlRlJCa0dNMS1DV3BVekhHTGJmd2g2NS1KRFZ0S1RXLVhR?oc=5",
+   "source": "잡포스트",
+   "time": "2026-12-28T16:25:33+09:00",
+   "stocks": [
+    {
+     "name": "지니너스",
+     "code": "389030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "엠비디 9000원 마감, 하루 27.30% 상승",
@@ -826,6 +854,20 @@
     }
    ],
    "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 안랩 14.53% 급등…41만 원에 장 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42UzgxUXFQaGNHUWh0MHNvTW9aR3hCb2lETHRZWEFFaktURWlXdUpsSS1DS1E1MXZDN01JdlA3Qm9pa2lCY0YzX2RfMA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-28T15:49:18+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
    "dir": "up"
   },
   {
@@ -1879,6 +1921,20 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] NAVER, 장중 약세 흐름 나타내며 15만7000원대 거래",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RamJLWFlPdEN4cjBfRl8zZVJWZFBiSVdXQmZnX1dxbHkweFh1WU94V0ZjeEJ1VndsYjdjVXcyZGZLMDJ6UjJPOVFWOA?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-28T11:12:06+09:00",
+   "stocks": [
+    {
+     "name": "NAVER",
+     "code": "035420"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
    "title": "지어소프트, 미리펀드 보유지분 19.01%로 증가…주식 2,382,619주 보유",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xam82eGt2S3RuRzV1M3c2dk5NRllxb29EVzdvMFBfUG93TGhWajhHOGkzM3RTMkdtT05XVDU2dVp4LUdwRUU2aXNTS3BlR2M0RTVqV010S0VhVlNUcktpM0lHbnhOcmRkWVdDMw?oc=5",
    "source": "파이낸스투데이",
@@ -2355,6 +2411,20 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] 제이에스링크, 특별한 공시 없이 장중 8%대 강세",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjejczM0ZwRHRxTzgza3Z0Z1pKV3l6V2JuclpzWkVFMWE5QnROTS1uRFI1cF9vT3p0RDJOb3VBMDlNeXA2Q0s3LVZtZw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-28T10:25:02+09:00",
+   "stocks": [
+    {
+     "name": "제이에스링크",
+     "code": "127120"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 미래나노텍, 소재 테마 매수세 유입에 급등…수산화리튬 사업 부각",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2OUZMdnpidGsyZm9PUnFvX0wwend5UDlMTVhkUkZna0IxZGZaSEN2ZU5hek9FMHQzdEtHSmtOR2VIVHBLT0FhX2ZrWV8tdHE3bnZTT0ZUWlpSS1lBWExWNzdYODlnSC1ZMEJ3bg?oc=5",
    "source": "와이드경제",
@@ -2366,6 +2436,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "안랩, 장중 2.51% 상승한 36만 7000원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ZWjdfbFdZZ0xKYzd3bDh3aEU4a3RqdnQ0NG9xbzFtdkRHVGRfb3dzenlyclhlb19hN0FfZ25XNDNnalJzMU14Zm1Paw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-28T10:24:08+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
