@@ -1,0 +1,39 @@
+{
+ "label": "미국 12월 28일(월) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.11,
+   "text": "-0.11%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLTZXV1lWV2x3WGdMdFhLeFNrdUZ5T3pPbks1dVN6cXVhbGttaW0yWDJVcEtCWXN6XzZ3cjh1NjA4bGZzR1k3ZWdkaHRXYVN0eGFBWk1GNGx5bGxNZWRmLVhtRE5tRm5xSjNpMENGNHVrbE4yM21vVFVnOXYxeEhJZThMWDlsc1NFSWMyZ0R2RG9meVJjWk1tcU81aWhvOVoxcGRfUDNYaHZrX3VvMGg3THQ4al9MaWoyaGdqWlUyU240S0xmWHJN?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -0.38,
+   "text": "-0.38%",
+   "exact": true,
+   "source": "디지털데일리",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vWlJzY3RsZFhyUXpJS1RvZEVSVTJvandrMlR3eDJKNV93QjM2WlJVbm1mR1Fya0NYOERtM1J5cTcxd1o2Q04zbjJ3NDJHb1BpWVBsX0tzRjBJY3dCOTBNZ0RLRm0?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "RIME",
+   "sub": "RIME",
+   "pct": 25.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Algorhythm Holdings reportedly wins $48 million engineering contract, RIME shares jump 25%",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQ3ZJRzhtaG5HakcxNTdtZGJQMGJ1NTMwWUVIemlrNU5xbHZLcGFuNC1SLXNFM0JKRUI2TTY3WGctT2N4V21RcmVwM2FFU3ZHQmhtZnRsN0xmTzVsRXNIRjJ0MElmTlZUY0RPQU1IeXE3dE02TEN4YkhMdmZjQVd1UnFaZlZ4c2VVcnpHMGNuU0NfWk5kRnl3UTdUXzZqWEZDcGdvaWFoQW83X0QwWHp2NlE4VVNVZjlQRVUyVWdKbFdqSGVsbFFudXZJWWczTkRfNmc?oc=5",
+     "source": "Business Upturn",
+     "time": "2026-12-28T22:53:00+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-29T13:09:13.981362+09:00"
+}
