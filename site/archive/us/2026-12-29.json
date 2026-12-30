@@ -1,0 +1,39 @@
+{
+ "label": "미국 12월 29일(화) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.05,
+   "text": "-0.05%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeGoxU3MxVjEyWHZweWRzMHVfVW9VSG85blJ0STZfOWR0T0tQdThvZ2k0NnZYQURGdXlPa01ZVVdNTDBQU2VRYTRVaUl4SUhOUEQwOWZ0cjhGTG9YODk4VDFmTk5Bek15VFZiMVB3UVZ0amhRRGRTQWFLb2tLRG93Yk5PMnBwSEpFNnFkVktMWFk3U2hjVzcwT1VMb2xiUmVTU2ZFeHBfbnpBcDZmVWZZakxSVF9RREUyRkdkZGNjRUREN2xFZEh3?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -0.61,
+   "text": "-0.61%",
+   "exact": true,
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uckVXZDd5SjFLOHVYVDU0ZElCY3ZaRU9Ld0puWlRDWXFTUnNiNVhUQUx1STV0d2oyNnlWRnRKa1ZnS1FjZ21zLTNKMDIyM25aNXlkNEVTVktGcENCV3o4eHhxaXc?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "Ardmore Shipping",
+   "sub": "ASC",
+   "pct": 61.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Ardmore Shipping soars 61% after InvestingPro Fair Value call By Investing.com",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS05Tcy1DTEYtbW1TYkxRLVl4QXJVel8zSUF0QndDOUJMa2M2QnltLUd2X283eEc3NFE1Szl1dElieHBoc2VENUxyc25nbVZoOU83X19fdHozZGZfUEd5NHBSeGozZEVUN2VXbzlyQUV0Zzk0YTdyLTktODJCd3NERXdPZEpQUXRWV2s3UWJlU2haX08tbXNVbmdxSU5VdXBkSGhzeUt0OHF2MVUtSDVuQ0g2WnJOV2ptV0FObEJB?oc=5",
+     "source": "Investing.com",
+     "time": "2026-12-29T20:26:29+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-30T11:31:16.343414+09:00"
+}
