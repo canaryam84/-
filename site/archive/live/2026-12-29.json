@@ -1,6 +1,6 @@
 {
  "label": "12월 29일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-30T06:57:48.414107+09:00",
+ "updatedAt": "2026-12-30T12:24:32.797223+09:00",
  "items": [
   {
    "title": "[상한가 종목] 제논-파라택시스이더리움 이어 삼진엘앤디 등 마감",
@@ -717,6 +717,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "두산에너빌리티, 10조 수주에도 단기차입 90% 폭증에 주가 60% 하락",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ob1gyNlljMXRUNXdzNjhQTW5fX3l5eGZtTWttWGE5R3V2R2xEbnhtWHBwcGQ0RGhFMTJ3WWRLSFQzNEdfdWJtZHZMVmJndGhSb3NSVzAzeUFvejFLa0pFYWRCQ3dMNVZNU0FRWEVIV3FTQ0E?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-29T14:44:39+09:00",
+   "stocks": [
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "서진시스템 주가 장중 26% 급등…2027년 실적 상향",
