@@ -1,6 +1,6 @@
 {
  "label": "12월 29일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-30T23:47:38.045840+09:00",
+ "updatedAt": "2026-12-31T05:58:17.716282+09:00",
  "items": [
   {
    "title": "[상한가 종목] 제논-파라택시스이더리움 이어 삼진엘앤디 등 마감",
@@ -1873,6 +1873,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "NH證 \"SK스퀘어 목표가 228만→130만원…SK하닉 주가 하락 반영\"",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16R0VmNmhIc25fSEl6UjRzMlJ2bVpDdS1QamMzSm5lQV9CakZvNTFnNEgtTXlDU0t0cFZYWllNV2lxQUJPbDFQa0FOOHJlMl9sMDAza3BLaVQ3TDdkNUMw?oc=5",
+   "source": "뉴스1",
+   "time": "2026-12-29T09:53:44+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "특징주, 티엘비-반도체 기판(FC-BGA/PCB/MLB 등) 테마 상승세에 6.81% ↑",
