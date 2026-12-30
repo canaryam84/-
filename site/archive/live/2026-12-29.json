@@ -1,6 +1,6 @@
 {
  "label": "12월 29일(화) 국내 종목 뉴스",
- "updatedAt": "2026-12-30T12:24:32.797223+09:00",
+ "updatedAt": "2026-12-30T23:47:38.045840+09:00",
  "items": [
   {
    "title": "[상한가 종목] 제논-파라택시스이더리움 이어 삼진엘앤디 등 마감",
@@ -401,6 +401,20 @@
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoQ0xIUDBpeXdGRWtObm9kUUhRT1BXcWRhbnV1cFFwTVpwVno4aVVCZDB5RUUxX2R5dlpZeXc0TWZGVmw0eFZlbFdvLUxXNG5nSHlqVUh0OHdBZVFjMkxWcmY1dk93YVU?oc=5",
    "source": "제민일보",
    "time": "2026-12-29T16:06:54+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자, 배당락에도 주가 상승…개미 사고 외국인 팔고[핫종목](종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oVkdMeDJ5WF9oYW5ZRi1aaG1KNENsVkc2Wjg2d2lOT0REV3MyaU5GcTR4bWxkak1Tc0dCRVE5amtSbmxiVlVYT2ZxM2ZwSHNkdXBuckY1NFJJeUE?oc=5",
+   "source": "뉴스1",
+   "time": "2026-12-29T16:01:44+09:00",
    "stocks": [
     {
      "name": "삼성전자",
