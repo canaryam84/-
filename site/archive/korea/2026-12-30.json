@@ -21,6 +21,40 @@
  ],
  "items": [
   {
+   "name": "강원에너지",
+   "sub": "코스닥 · 114190",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 10,
+   "articles": [
+    {
+     "title": "강원에너지, 거래 재개일 상한가…1만490원 마감",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nZk9EWmlMcWNxLVcyZk1pQ1JUdWVYbGNJVFpnNC13OVh0d1FUY2VpckZaQkQxNjlzMTBlQkVHVFR4eXlRbmlSbVo4b2ZoUEtIWUZ4UnF3aHVRZ0M5UjJjYks1QlBBRU1xYV92ZkNB0gFyQVVfeXFMUF9Cd2pYa1JwREM2bkE4b1NXLXZxRXQycVloc2F2WEJhQXVjUGJHR1hnMWxHUkxCOTRLNWlUOFZGUFNxaUdQWWJVbnBjTklWbWVmanNaOFhRRVFiaV9lWGlwaEhtQy1QaG56eElueFEyekFR?oc=5",
+     "source": "잡포스트",
+     "time": "2026-12-31T15:01:59+09:00"
+    },
+    {
+     "title": "[단독] 강원에너지, 자회사 흡수합병에 상한가 … 거래 재개 첫날 1만490원…1만원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxMDJYeWNBUEpEY3pROVRUZWFlZTdaUk1IY0pFVWx1NWxsZWstUUItdWtZemFxQkJfMXJqb01nVmE1aDdzb2lCeWlQdlVBUDg4a2hXZG1kQjZFWTFQODh5SVR4OF82aFhJV24xWHA5alQ3Y3fSAXZBVV95cUxNMDJ2MHJkU1ExeGJBYnZPWnJxSEpHSG1zX1pQUDNId0FOQXVZc1F2LWZYeWVmXzVjYXpOMkcwZ2lpYnc4WGRMQlgtdW81QlpOOTNYaE81bE9xNlNKY3d6NVktR1gwUnlzRElwaGxJQzZmV3hRQTNn?oc=5",
+     "source": "데일리머니",
+     "time": "2026-12-30T16:41:44+09:00"
+    },
+    {
+     "title": "[특징주] 강원에너지 상한가…최대주주 신주 719만주 배정",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jLXgtM3ZHZTRKaEdCNFFTSW1YRkx5M2JHbU5MSEpHcHd6SFdmSTBqLXFQYzc1MzU5MzA1b3dSdTEyajRYN3RaNEFSVTlobnNHb3JPQ3E1OGM0Q3NhbzdoYlNNYUdiQjR0?oc=5",
+     "source": "자본시장뉴스",
+     "time": "2026-12-30T16:19:51+09:00"
+    },
+    {
+     "title": "[특징주] 강원에너지, 자회사 흡수합병에 상한가…이차전지 소재사업 통합",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RbFdlMjdMSVhrXzVPTkVZaEo5TlhBRVoteUlQU1RxTXMxaWFBR0RDVm1yZi13SnRDSEMyWjE4UzdGb3V3bGdsZ3UzYlNEcWo3WjJqY0V4azFLdzJNZ0sxR2N0N3E3RElvN3lR?oc=5",
+     "source": "https://www.moneystorm.kr/",
+     "time": "2026-12-30T15:58:08+09:00"
+    }
+   ]
+  },
+  {
    "name": "뷰노",
    "sub": "코스닥 · 338220",
    "pct": 30.0,
@@ -29,14 +63,14 @@
    "newsCount": 9,
    "articles": [
     {
-     "title": "[주가] 12월 30일 주요 제약·바이오·기기 5% 변동 현황 - 바이넥스·뷰노·소마젠 상한가",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kS3R1Y1BEXzJld0E3SkdPOFJrV1VQck9HTHBFTlJLRVQ0c1JlaVg4X2lFWTh6OGdheHhoSEloa05kMUtlcTlJZ0ZwaEFjZEpsN09qYUc1MDRvSWNCTFlNWk0zZUhLbUpjREpV?oc=5",
-     "source": "메디파나뉴스",
-     "time": "2026-12-30T15:56:06+09:00"
+     "title": "[마감분석] 뷰노, 단일판매·공급계약 공시 속 상한가 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1BMDA4TkVNZjhDODVSNHlYc3pQVkNtMy1DcUtpMkN6cGFLcmZjNTZoeEMyNUh4WmltUEx6OWVVVGNRczNFVmlJUW5GQQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T15:47:08+09:00"
     },
     {
      "title": "의료 AI 종목들 '불기둥'…뷰노, 건보 정식 등재 기대에 상한가",
-     "link": "https://www.hankyung.com/article/202612301165i",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVMnVnSUplXzJLbmRFV3o5V0ZLdDZWS3ByWm5XdWJrVTFDVmstSUhXR2h5VWJiWFdFa0RUNHVjcDN2Y2VBYjByZHRQV0dSQ3k3V19BN0ROcllHdw?oc=5",
      "source": "한국경제",
      "time": "2026-12-30T15:07:14+09:00"
     },
@@ -55,46 +89,12 @@
    ]
   },
   {
-   "name": "강원에너지",
-   "sub": "코스닥 · 114190",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 9,
-   "articles": [
-    {
-     "title": "[단독] 강원에너지, 자회사 흡수합병에 상한가 … 거래 재개 첫날 1만490원…1만원선 돌파",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxMDJYeWNBUEpEY3pROVRUZWFlZTdaUk1IY0pFVWx1NWxsZWstUUItdWtZemFxQkJfMXJqb01nVmE1aDdzb2lCeWlQdlVBUDg4a2hXZG1kQjZFWTFQODh5SVR4OF82aFhJV24xWHA5alQ3Y3fSAXZBVV95cUxNMDJ2MHJkU1ExeGJBYnZPWnJxSEpHSG1zX1pQUDNId0FOQXVZc1F2LWZYeWVmXzVjYXpOMkcwZ2lpYnc4WGRMQlgtdW81QlpOOTNYaE81bE9xNlNKY3d6NVktR1gwUnlzRElwaGxJQzZmV3hRQTNn?oc=5",
-     "source": "데일리머니",
-     "time": "2026-12-30T16:41:44+09:00"
-    },
-    {
-     "title": "[특징주] 강원에너지 상한가…최대주주 신주 719만주 배정",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jLXgtM3ZHZTRKaEdCNFFTSW1YRkx5M2JHbU5MSEpHcHd6SFdmSTBqLXFQYzc1MzU5MzA1b3dSdTEyajRYN3RaNEFSVTlobnNHb3JPQ3E1OGM0Q3NhbzdoYlNNYUdiQjR0?oc=5",
-     "source": "자본시장뉴스",
-     "time": "2026-12-30T16:19:51+09:00"
-    },
-    {
-     "title": "[특징주] 강원에너지, 자회사 흡수합병에 상한가…이차전지 소재사업 통합",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RbFdlMjdMSVhrXzVPTkVZaEo5TlhBRVoteUlQU1RxTXMxaWFBR0RDVm1yZi13SnRDSEMyWjE4UzdGb3V3bGdsZ3UzYlNEcWo3WjJqY0V4azFLdzJNZ0sxR2N0N3E3RElvN3lR?oc=5",
-     "source": "https://www.moneystorm.kr/",
-     "time": "2026-12-30T15:58:08+09:00"
-    },
-    {
-     "title": "[마감분석] 강원에너지 상한가 기록하며 1만490원 장 마감",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ieElGWDB3RmhoSmRPZVBvc0hoMlkwRTZWOUZnQzMyQXg1cGNTOUtTM0dhT2txOEgzanVXZ21KSDNDeXVQMG5KUTN1aw?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-30T15:47:11+09:00"
-    }
-   ]
-  },
-  {
    "name": "바이넥스",
    "sub": "코스닥 · 053030",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 8,
+   "newsCount": 7,
    "articles": [
     {
      "title": "[단독] 바이넥스, 폐장일 상한가 1만1490원 … 오송공장 FDA 실사 종료 소식에 매수세",
@@ -119,40 +119,6 @@
      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqcVR2Tnc4blpoNUh3Z2hzcUpJV3NHRW9Ndm9vRFNZVFJyU2tyNXR3VWgyVHN1MlA5Si0ybHNCY21uVkcwb0MycU0tTDRnZTlCQVlaNkE1U0NrUDV0clJ6V3hxbmZiWF9q?oc=5",
      "source": "자본시장뉴스",
      "time": "2026-12-30T17:04:13+09:00"
-    }
-   ]
-  },
-  {
-   "name": "파라택시스이더리움",
-   "sub": "코스닥 · 290560",
-   "pct": 30.0,
-   "limitUp": true,
-   "afterMarket": false,
-   "newsCount": 5,
-   "articles": [
-    {
-     "title": "'구글 AI 해킹 덕분에'…파라택시스이더리움, 보안 테마에 3일 연속 상한가",
-     "link": "https://www.hankyung.com/article/202612301375i",
-     "source": "한국경제",
-     "time": "2026-12-30T16:13:00+09:00"
-    },
-    {
-     "title": "파라택시스이더리움 주가, 상한가... 왜?",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX3F3QnJaekl5RmRnUUlmRVdSSkNHOURIa1V3d3ZfT3RjV1JOVm1MN2RCSldfTU9hYnZycVc1YmNHNzdBczV6Y2NqNmNDRE5JZ3FVUXFVeVpqdXNpZURlamtzTTdsdDlPdFE?oc=5",
-     "source": "금강일보",
-     "time": "2026-12-30T13:25:22+09:00"
-    },
-    {
-     "title": "[오전시황] 제논, 뷰노, 파라택시스이더리움 상한가…반도체 3% 하락",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxcmJZQzRvZlJ0RzdDTmNKaEZPajltRDViWm5oaFFVSkRKZWxBZFJlTzMtdHk0Tldrdk03QTJXVWx4Y3dLekE1VENhNF9zVEZLWk1ldWQ5a0VmSjNhZDhyVmNnLUswR09FMXc?oc=5",
-     "source": "중기이코노미",
-     "time": "2026-12-30T12:09:47+09:00"
-    },
-    {
-     "title": "구글 AI 코드 탈취에 보안주 들썩, 파라택시스이더리움 사흘째 상한가",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80VktJeWU1a3BuajdFOEVtTHVSbUpGX0ZGcmVobnhvSW9ld1dRbzhpM1VJYjZWZFRGLWpaNW44X3VVeEk1bjZNdENQWHF3QlFWLUUxWndETW9SeEV2V3dPeU1GcXZqVUNlSWc4SXJfeU44NW8?oc=5",
-     "source": "데이터투자",
-     "time": "2026-12-30T09:52:13+09:00"
     }
    ]
   },
@@ -191,13 +157,53 @@
    ]
   },
   {
+   "name": "파라택시스이더리움",
+   "sub": "코스닥 · 290560",
+   "pct": 30.0,
+   "limitUp": true,
+   "afterMarket": false,
+   "newsCount": 5,
+   "articles": [
+    {
+     "title": "‘구글 AI 해킹 덕분에’…파라택시스이더리움, 보안 테마에 3일 연속 상한가",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcnhYNWxMdDNYUjlyZjltWmZXd25FSWVfVFBaS3JmVW9jcEF6ZXo5Vm1UU0wxcFpIVVhxMXA5dXRsdmFUXzNlOU9tRnZUdGhjQkNGcWI3SmtDZw?oc=5",
+     "source": "한국경제",
+     "time": "2026-12-30T16:13:00+09:00"
+    },
+    {
+     "title": "파라택시스이더리움 주가, 상한가... 왜?",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QX3F3QnJaekl5RmRnUUlmRVdSSkNHOURIa1V3d3ZfT3RjV1JOVm1MN2RCSldfTU9hYnZycVc1YmNHNzdBczV6Y2NqNmNDRE5JZ3FVUXFVeVpqdXNpZURlamtzTTdsdDlPdFE?oc=5",
+     "source": "금강일보",
+     "time": "2026-12-30T13:25:22+09:00"
+    },
+    {
+     "title": "[오전시황] 제논, 뷰노, 파라택시스이더리움 상한가…반도체 3% 하락",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAxcmJZQzRvZlJ0RzdDTmNKaEZPajltRDViWm5oaFFVSkRKZWxBZFJlTzMtdHk0Tldrdk03QTJXVWx4Y3dLekE1VENhNF9zVEZLWk1ldWQ5a0VmSjNhZDhyVmNnLUswR09FMXc?oc=5",
+     "source": "중기이코노미",
+     "time": "2026-12-30T12:09:47+09:00"
+    },
+    {
+     "title": "구글 AI 코드 탈취에 보안주 들썩, 파라택시스이더리움 사흘째 상한가",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80VktJeWU1a3BuajdFOEVtTHVSbUpGX0ZGcmVobnhvSW9ld1dRbzhpM1VJYjZWZFRGLWpaNW44X3VVeEk1bjZNdENQWHF3QlFWLUUxWndETW9SeEV2V3dPeU1GcXZqVUNlSWc4SXJfeU44NW8?oc=5",
+     "source": "데이터투자",
+     "time": "2026-12-30T09:52:13+09:00"
+    }
+   ]
+  },
+  {
    "name": "소마젠",
    "sub": "코스닥 · 950200",
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 4,
+   "newsCount": 3,
    "articles": [
+    {
+     "title": "[마감분석] 소마젠, 상한가 마감… 8,740원에 거래 종료",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Q3hLU3dMa2RTUnRXWVZmQnFJMXI3WnBMVG5HNnhYemtEZmRmZVZqdy1GaldVZFFXdTRTY0ZUYlZsNzlRLWZ6dVhENA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T15:47:16+09:00"
+    },
     {
      "title": "[단독] 투자경고 소마젠, 폐장일 또 상한가 … 모더나 암백신·AI 가상세포 기대 겹쳤다",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yeVJxWW0xZldBc0M5am1SX2UtWFM0eW1kM0tseHNaR1daTDhNNURVakxfZkEwaUdWdHRzY21hblZlUzNBTGw3OFpEOHFWOERNdEh6S0h5QjlyQXVHZnpWeGFvSEJ6eDI5cDdxT3poUzltcVXSAXZBVV95cUxQMHBCa2N1UWtibzRWdnRSYmItQ1R1UGlkMEVsdVEtbFFQLVpoRmFiQWtRZm93WkdQdDZ0TkwybEd2RFg5QXVtVm55TlFUdnY1QWVfU3RST2pqemgxN0FvX1BnTklXRHVkZEczMmZhc2h1dU4xRFFB?oc=5",
@@ -209,18 +215,6 @@
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yR0hMRzc2RjY3Mm5QYzdqWWVCVUpFOEFwRFdWVDh0WG9uN1JWdVhrMldacXNGUzFkT0VGX0dfSTNpc1AyUW84WWVUOUxwQUF3aDBiMWJSVGhFc3pCZ2pFTGlTclNPQWtRSktkQ1FuNUpRQQ?oc=5",
      "source": "메디코파마",
      "time": "2026-12-30T16:30:00+09:00"
-    },
-    {
-     "title": "[주가] 12월 30일 주요 제약·바이오·기기 5% 변동 현황 - 바이넥스·뷰노·소마젠 상한가",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kS3R1Y1BEXzJld0E3SkdPOFJrV1VQck9HTHBFTlJLRVQ0c1JlaVg4X2lFWTh6OGdheHhoSEloa05kMUtlcTlJZ0ZwaEFjZEpsN09qYUc1MDRvSWNCTFlNWk0zZUhLbUpjREpV?oc=5",
-     "source": "메디파나뉴스",
-     "time": "2026-12-30T15:56:06+09:00"
-    },
-    {
-     "title": "[특징주] 소마젠, 장중 22%대 급등세 기록",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51ZEFjZUFrQXdVWEJqcUVYU0Y2Nm84LVJ5VmtORVRPcC1FMndSRXd1d1dCYTZSekJ4WXgtOVplUGhlRlVGaGg5N3l1Zw?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-30T10:22:57+09:00"
     }
    ]
   },
@@ -268,8 +262,14 @@
    "pct": 26.95,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 3,
    "articles": [
+    {
+     "title": "[특징주] 엠로 장중 23%대 급등 2만원선 돌파",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEQ29pRnp4dmlsQVJVZEhGWWNpN0M3U0J6N3liaG9VaWJBWG5mQWpFZEh0UDRCM243cWVTSFVZc3lGTUFqUWNSWEpxNA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T10:22:50+09:00"
+    },
     {
      "title": "[마감분석] 엠로 26.95% 급등 마감 2만1200원 기록",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DLVpUcVpQV1hxVWNpZUJreTN0T3loOFVuNTJ4NW9GbURTaWp4ZUxJbEVqYkhJM2Jya3RtNm1Pd3p3cGhJUVRjTEstbw?oc=5",
@@ -287,11 +287,23 @@
   {
    "name": "인터엑스",
    "sub": "코스닥 · 480200",
-   "pct": 21.0,
+   "pct": 23.0,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 2,
+   "newsCount": 4,
    "articles": [
+    {
+     "title": "[마감분석] 인터엑스 특별한 공시 없이 23%대 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uNGNTbzhhcHBmOVBSY0o1TTU5cHMxeVRnVWdvNnh1QnB4Ry1IYnJQRzhWRERQc0Y3NWVfbTJtSWRxQ1A1UHpSWFlsOA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T15:47:37+09:00"
+    },
+    {
+     "title": "[특징주] 인터엑스, 별도 공시 없이 장중 23%대 급등세",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IZEVzWm5xRElUWHVGbGJnaVgwWUNTb3NMZlpYQTE3aVlLdG1IQXhscGs4Q2d2M21VM1pvZFFRck9OX3NUaWFxQUNJMA?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T10:22:37+09:00"
+    },
     {
      "title": "[마감분석] 인터엑스 21%대 급등 1만8200원 마감",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oM1d1SXdvanY3aXpubzlpUnZkaXI4MnBPY0xnTnNHY1ZnN0Z3cWV1YVVudTE0S1pfVU9PSjUtMEREVjY4Uy14M2NLOA?oc=5",
@@ -303,6 +315,28 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB6bklEQ1F5cmh4UmowMUlsa1M2dWJmN1RHQlQwM1l6QzJoMlFKYzQ1TEI4Tk9BeVhtT3lUZTZlOVBTNU43X24xd2duQQ?oc=5",
      "source": "재경일보",
      "time": "2026-12-30T10:22:49+09:00"
+    }
+   ]
+  },
+  {
+   "name": "모니터랩",
+   "sub": "코스닥 · 434480",
+   "pct": 21.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 모니터랩 21%대 급등 4225원 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91QnlmU2gzRGVHX0hoNmZhM1RGTnFJVkxDRW0yTFNBUDQ4aGhLUWZ3TWNhSlZkc0l4VzdScklqdDlYakVheFVDNktrcw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T15:48:11+09:00"
+    },
+    {
+     "title": "[특징주] 모니터랩 장중 21%대 급등 4225원 기록",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBob2NsdkNTcjdXanFJNnFFaTUxd1FhWVZ1U0FSNXh2VTBsb0lBckd6SGJmYVhUQkdaY0VtRUFiLXljNlJRSXAtMGw2dw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T10:23:11+09:00"
     }
    ]
   },
@@ -347,6 +381,50 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LQnhTUC0tWEhhWUQzWS1DQ2RpVFVFQ2txU3FlTUpVeTI5RVpDMU8yZ1JHcTNRR3RTUms1bXRRUmMxUkp1YzV5dXUtRQ?oc=5",
      "source": "재경일보",
      "time": "2026-12-30T10:23:11+09:00"
+    }
+   ]
+  },
+  {
+   "name": "지니언스",
+   "sub": "코스닥 · 263860",
+   "pct": 17.94,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 지니언스, 전 거래일 대비 17.94% 상승 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbjBkazNuVlQ4MzgyNC1CLUxNQzBuM3VnYjlvcmQ5Wm1UWTA3NUVJVnc2d3JHTm9CTWtUb1Zua2lhalcyNzZmMDRRdw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-30T15:49:18+09:00"
+    },
+    {
+     "title": "[속보] 보안주(정보) 동반 강세…파라택시스이더리움 상한가·지니언스 17% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Y0RURF95aXEyaUVwWjE2NGlsUXNYeGJCa3JnbTVIaXhWY291cG1YZVFLcDNrXzdja25PWXVKcXY2ZGM4M0NSX2UxY1pFdTBmcC1wOEdtdDJXblFWWDNabzBZZnI1ZlQw?oc=5",
+     "source": "CBC뉴스",
+     "time": "2026-12-30T09:29:13+09:00"
+    }
+   ]
+  },
+  {
+   "name": "미래나노텍",
+   "sub": "코스닥 · 095500",
+   "pct": 17.91,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[마감분석] 미래나노텍, 뚜렷한 공시 없이 17.91% 급등 마감",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jSnVZd2NETVNvYVRBd3dxRVE5YXE0bWhJU0oxVlRjN1RGMlJfOWExTkdvTFM5Zmk3cTNqb2NLYnF0TEZFeXpndnBTYw?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-31T15:50:10+09:00"
+    },
+    {
+     "title": "[특징주] 미래나노텍 장중 15%대 급등 6900원대 진입",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Mb1NFajVRcTJDaHhjN09NUEswOHBCS0ZPYTJsWXBKUmhBVFMxWUZET2dYMjZPQkVRMDVVOXpvZllxNVZ5TTk5aFcwWQ?oc=5",
+     "source": "재경일보",
+     "time": "2026-12-30T10:23:24+09:00"
     }
    ]
   },
@@ -421,22 +499,6 @@
    ]
   },
   {
-   "name": "미래나노텍",
-   "sub": "코스닥 · 095500",
-   "pct": 15.0,
-   "limitUp": false,
-   "afterMarket": false,
-   "newsCount": 1,
-   "articles": [
-    {
-     "title": "[특징주] 미래나노텍 장중 15%대 급등 6900원대 진입",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Mb1NFajVRcTJDaHhjN09NUEswOHBCS0ZPYTJsWXBKUmhBVFMxWUZET2dYMjZPQkVRMDVVOXpvZllxNVZ5TTk5aFcwWQ?oc=5",
-     "source": "재경일보",
-     "time": "2026-12-30T10:23:24+09:00"
-    }
-   ]
-  },
-  {
    "name": "데스틴파워",
    "sub": "코스닥 · 273940",
    "pct": 15.0,
@@ -453,5 +515,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-31T03:24:54.026927+09:00"
+ "updatedAt": "2027-01-01T00:37:37.612163+09:00"
 }
