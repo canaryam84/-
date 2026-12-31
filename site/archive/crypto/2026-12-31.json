@@ -1,0 +1,71 @@
+{
+ "label": "12월 31일(목) 12:00 기준 최근 24시간 보도",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "BTC",
+   "pct": 7.49,
+   "text": "+7.49%",
+   "exact": true,
+   "source": "IT타임스",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xYXFfbGprdUhEOTJVRWc4RmhqQ0MwOUw3YmdqWkJ6QWFNYXRQZ04yamxJbUpZSTUteEVwa1dXTjZJQnZreC16NzgwdF92Mk9kenMzM3VkTTFQTTJSekFaeWlmT01vSFdm?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "name": "마그마파이낸스",
+   "sub": "가상자산",
+   "pct": 345.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "[인기 검색 코인 톱15] 마그마파이낸스 345% 폭등…지캐시·모네로 등 프라이버시 코인 강세",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLREtKWEYwRUNoTmkyU0ktUGlDOFNNN3k5YVZYMC1RMjlYelVIZGZjbEVkV1NzOUVWdXAtb3VFTUVBcVJqcU43cXdwQl9ZUmQ1aExrSg?oc=5",
+     "source": "이투데이",
+     "time": "2026-12-30T16:53:00+09:00"
+    }
+   ]
+  },
+  {
+   "name": "레드스톤",
+   "sub": "RED",
+   "pct": 55.0,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "비트코인(BTC) 3.31% 상승…레드스톤(RED) 54.29% 급등, 거래대금 2위",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrcG5ZXzZkd0FoekdTLVNRMHBoZDVod3p5WjItSF9Ic3ByLWZ6REFKUUlpbHJQYnliei1sQ1ZrX1VDRVVmdlNWMTh3?oc=5",
+     "source": "코인리더스",
+     "time": "2026-12-31T08:01:42+09:00"
+    },
+    {
+     "title": "[아침 시황] 비트코인 6,671만원…업비트 레드스톤 55% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IRkE3c2ZYbk96ZUo5Z0IwMkJnTDR2Qnp3anNLLWRENW5OUnBlREI0b20wSzg3TEprODZlQnVFYmotTnExdFVEZWxFQzUxcWVKMHBNdmVxZ00wWmZpUVpONNIBZkFVX3lxTE9tNUk3eDkwWC1pQm0wWUhuQmdQTE51bmRlX3I0U19UT3JXVVN6NmI5ZXBqSGFfRFFmZzhFQmdNS0tyTlFjMGpTT3BfdTBES0dGTkluVVp3aW5Vd0x5NFJLeUl6emJodw?oc=5",
+     "source": "토큰포스트",
+     "time": "2026-12-31T07:30:50+09:00"
+    }
+   ]
+  },
+  {
+   "name": "스타크넷",
+   "sub": "가상자산",
+   "pct": 27.54,
+   "newsCount": 2,
+   "articles": [
+    {
+     "title": "[12월 31일 코인 가격] 비트코인 7.49%↑, 스타크넷 27.54% 급등",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4xYXFfbGprdUhEOTJVRWc4RmhqQ0MwOUw3YmdqWkJ6QWFNYXRQZ04yamxJbUpZSTUteEVwa1dXTjZJQnZreC16NzgwdF92Mk9kenMzM3VkTTFQTTJSekFaeWlmT01vSFdm?oc=5",
+     "source": "IT타임스",
+     "time": "2026-12-31T10:19:55+09:00"
+    },
+    {
+     "title": "스타크넷 25% 폭등…롤업 코인 11% 급등, 이더리움 확장 기술 뜬다",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mOW1HbEs3VlBnYVE3NTZKMGFmTXVRT2E3Y2pwQnZEOTRCamktczdIOGxSUGMzSndtUzZYSFpnWFVzSFBNdk03YU1nTzdtTU9aVXFsRnpaY3RLRmpIRzRaUndTemhsdy1UZnNyUFZKQjNSVVk?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2026-12-31T08:52:59+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-31T19:26:16.988488+09:00"
+}
