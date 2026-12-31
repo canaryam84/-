@@ -1,6 +1,6 @@
 {
  "label": "12월 30일(수) 국내 종목 뉴스",
- "updatedAt": "2026-12-31T05:58:17.716282+09:00",
+ "updatedAt": "2026-12-31T12:34:04.987183+09:00",
  "items": [
   {
    "title": "[상한가 종목] 제논-소마젠 이어 뉴온 등 마감",
@@ -135,6 +135,34 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "프리티, 제3자배정 유상증자 96만주 발행 완료… 24억원 납입",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pZzJJSERIQUNRV0Z2QXZfR2NNWjZQallMeTJwWVpQRVlNcGpoTjNVSF9LX0FzMHJubVVkZ3Q0YXB6LTNQOWJINEVITXJUaXdBX1JBaS1rUVpNS3B5?oc=5",
+   "source": "CEO Economy",
+   "time": "2026-12-30T19:17:21+09:00",
+   "stocks": [
+    {
+     "name": "프리티",
+     "code": "006490"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "한국가스공사, 모잠비크 자회사에 9,196억원 출자 결정… 자기자본의 8.52%",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rcG1yXzZvQ3RUSkVydVI4NFBIUjA0RmpHTVlDU2JvOVhsdzNOa2J1Z0hZTmdXZEVzWVVjYU9rckVVSFljT0laTWJnVVZ5bVdKTkNoTkV0UHhNNTFS?oc=5",
+   "source": "CEO Economy",
+   "time": "2026-12-30T19:16:31+09:00",
+   "stocks": [
+    {
+     "name": "한국가스공사",
+     "code": "036460"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "YTN '유진 체제' 2년10개월 만에 원점…지분 39.17% 어디로",
@@ -329,6 +357,24 @@
     {
      "name": "삼성SDI",
      "code": "006400"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "(주)폴라리스세원, 폴라리스AI파마 주식 167만7911주 ↑…지분율 11.19%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zTU9vdUNMXzk4VnJkVndobnpaQXhhdnZ3LVIzcEJVZDYzQ0JKcE1mYXY3WWx4UFNDRDlja3RlXzdiajZFbUQzQnRLUTdIUi1IajZ3dkdfbVJ6MEVSdURSV2ZuenY2bjViRTdqZmdKR2hNSnM?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-30T17:14:49+09:00",
+   "stocks": [
+    {
+     "name": "폴라리스세원",
+     "code": "234100"
+    },
+    {
+     "name": "폴라리스AI파마",
+     "code": "041910"
     }
    ],
    "thin": false,
