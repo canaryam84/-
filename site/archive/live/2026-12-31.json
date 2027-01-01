@@ -1,6 +1,6 @@
 {
  "label": "12월 31일(목) 국내 종목 뉴스",
- "updatedAt": "2027-01-02T00:29:02.357923+09:00",
+ "updatedAt": "2027-01-02T06:46:44.844021+09:00",
  "items": [
   {
    "title": "셀바스헬스케어(208370) 주가 하루 13.59% 급등…의료AI 테마 수급 영향",
@@ -76,6 +76,20 @@
    "title": "미코 \"종속회사 현대중공업파워시스템 주식 453억원에 추가취득\"",
    "link": "https://www.yna.co.kr/view/AKR20261231126100008",
    "source": "연합뉴스",
+   "time": "2026-12-31T16:06:16+09:00",
+   "stocks": [
+    {
+     "name": "미코",
+     "code": "059090"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "미코, 종속회사 주식 약 453억 원 추가 취득 공시",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JCM2RWem14ZkVqbXVYMVh0QW5KaDFnSWVSYnlzUURJZ3gzZW1TbnpCeXFfNnpPTlAyNzdjdUV1ZmN0RmdJQXB6UnZlaTdVcTI2VWItS0FPbXgxblJXOWM2STdiRHhvX3cySGNrNWxXTHFoekt4bm5iWHdVNmlLb3ItbHA1N2lqcFo5OW1hOHJfa0VBVWc?oc=5",
+   "source": "데일리바이트",
    "time": "2026-12-31T16:06:16+09:00",
    "stocks": [
     {
@@ -339,6 +353,20 @@
    "dir": "up"
   },
   {
+   "title": "박성철 상무, 큐리옥스바이오시스템즈 주식 6000주 ↓…지분율 0.06%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yMHBlalNYeXJhSjJ1azNVVnFsMnJwdDBuWUo0b1A2eDZHZTd4cWZSbHpFbldzSUh2d29ucGtZTE5SMHlpU190cy1GUFAteHZhcV9BOGVSTFVLM3oyTEVGaFFKQThid1dKUktmd2dQQ0hmSVU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-31T15:08:52+09:00",
+   "stocks": [
+    {
+     "name": "큐리옥스바이오시스템즈",
+     "code": "445680"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "강원에너지, 거래 재개일 상한가…1만490원 마감",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9nZk9EWmlMcWNxLVcyZk1pQ1JUdWVYbGNJVFpnNC13OVh0d1FUY2VpckZaQkQxNjlzMTBlQkVHVFR4eXlRbmlSbVo4b2ZoUEtIWUZ4UnF3aHVRZ0M5UjJjYks1QlBBRU1xYV92ZkNB0gFyQVVfeXFMUF9Cd2pYa1JwREM2bkE4b1NXLXZxRXQycVloc2F2WEJhQXVjUGJHR1hnMWxHUkxCOTRLNWlUOFZGUFNxaUdQWWJVbnBjTklWbWVmanNaOFhRRVFiaV9lWGlwaEhtQy1QaG56eElueFEyekFR?oc=5",
    "source": "잡포스트",
@@ -351,6 +379,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "송수은 전무, 셀트리온 주식 5000주 ↓…지분율 0.01%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE92TFNwd0tWRTNTbGlxQS0xdE1nbHJ6S20tUmZPVW9YOTJzY1pBVkRxV0w2LUtmU2MwWEpRMV9xdmRHbWFjcUxfcFpkTFZVR005el85TklxdzNBc094bWY5Y0ZwMlZsdEhZbmlVX0lBbUtEODQ?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-31T15:00:38+09:00",
+   "stocks": [
+    {
+     "name": "셀트리온",
+     "code": "068270"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "[BioS]셀트리온, ‘스텔라라 시밀러’ 오토인젝터제형 \"국내 승인\"",
@@ -389,6 +431,24 @@
     {
      "name": "중앙첨단소재",
      "code": "051980"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "그린케미칼(주), 그린생명과학 주식 16만3142주 ↑…지분율 15.93%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAwMU1lazhrSkhYZXh3dlY1R0lIZWxvbEpVdzh3TFhmOUg2enRVVG5rdHRTTGdMTFRoaU5XaDB0TnVDSWxuNFpZakQ5S0J3Ulg3aFlqSkhvVmtsRVZHRGtHdmpPNDB4ZkNNWm53UHpmY3NSWlU?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-31T14:32:51+09:00",
+   "stocks": [
+    {
+     "name": "그린케미칼",
+     "code": "083420"
+    },
+    {
+     "name": "그린생명과학",
+     "code": "114450"
     }
    ],
    "thin": false,
@@ -609,6 +669,20 @@
    "dir": "up"
   },
   {
+   "title": "HMM, 2만 4550원으로 상승세…해운 업종 주가 동향",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11Q1RrbDYyOXZsa2hQdlJFcGg4UWRoMmhIV2hFMGdsbklQZXJsNlpKbFNoX3lSTml4clNlOEhpaUJUZjBENkc2Sk5iUQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-31T10:29:01+09:00",
+   "stocks": [
+    {
+     "name": "HMM",
+     "code": "011200"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 카카오, 뚜렷한 공시 없이 장중 소폭 오름세",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91WjNaNVVCMWxsX282ZVVPNmFvdzZTcWI0VXlHVHJhUnZMMVh3YzFVdkgtV0FmLW45bW05MDlMUWlMTmg4S1l6NWl2cw?oc=5",
    "source": "재경일보",
@@ -733,6 +807,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "[특징주] NAVER, 장중 1.52% 하락하며 15만 5,300원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LQWVzZDk4cXZVaVM0dFhqemJuTF8zVzNQNHhoYk1ZWGZnNnNFZU5KSnZHVTJQQ2V2dm1ESmxObmRNcEtWVks3dFBRUQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-31T10:23:25+09:00",
+   "stocks": [
+    {
+     "name": "NAVER",
+     "code": "035420"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "[특징주] 모니터랩 장중 21%대 급등 4225원 기록",
