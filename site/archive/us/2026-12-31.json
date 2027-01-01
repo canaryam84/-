@@ -1,0 +1,24 @@
+{
+ "label": "미국 12월 31일(목) 정규장 마감 후 보도 기준",
+ "threshold": 20.0,
+ "indices": [
+  {
+   "name": "다우",
+   "pct": -0.88,
+   "text": "-0.88%",
+   "exact": true,
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMFdUYnY2NjEwMk9hcTU3NHREMnExX0dTUHVUb250MGVGdWJxSy1nazE3czI0WWNxY3puTHpWcmY2N204OFF5NE1hTnE2bkdQUklieTVhTGhFMExCNGRiYWtKRVp4dmdPaUtZZXNLZ0otSHNOWF85NWV5dndXN1hHcjk4U0M3NXktMDBOb3RRdkg2NmEtcjhkTEZWNVh4WkNsWE5ObFpuenhkclM4ZmZaNzI3OFN0WXQyWlVQUUZIZlZZYWRvMmtJ?oc=5"
+  },
+  {
+   "name": "나스닥",
+   "pct": -0.96,
+   "text": "-0.96%",
+   "exact": true,
+   "source": "한국경제",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5"
+  }
+ ],
+ "items": [],
+ "updatedAt": "2027-01-01T11:31:50.443653+09:00"
+}
