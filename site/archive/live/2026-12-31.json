@@ -1,6 +1,6 @@
 {
  "label": "12월 31일(목) 국내 종목 뉴스",
- "updatedAt": "2027-01-01T06:12:41.830573+09:00",
+ "updatedAt": "2027-01-01T12:42:10.549391+09:00",
  "items": [
   {
    "title": "셀바스헬스케어(208370) 주가 하루 13.59% 급등…의료AI 테마 수급 영향",
@@ -339,6 +339,20 @@
    "dir": "up"
   },
   {
+   "title": "정기선 회장, HD현대 주식 3만818주 ↑…지분율 9.71%",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByV3VFaFpNMmJ5NEtSN1VURl9MVnhOZ1JuRTB5M2Z4U1U4b0x4Vzc0QktsZmQwaGYxSU5naWxKaXFsZDlUTkY5TkEtXzN1YXUtWDdSaTFLWDVIcGlpNTVETEVrTGJwS0NSdFlfazNrbHdjYm8?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-31T14:44:32+09:00",
+   "stocks": [
+    {
+     "name": "HD현대",
+     "code": "267250"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
    "title": "중앙첨단소재, GTX-B 전동차 168량 통합방송장치 공급…89억원 계약",
    "link": "http://www.edaily.co.kr/news/newspath.asp?newsid=03001206645684096",
    "source": "이데일리",
@@ -347,6 +361,20 @@
     {
      "name": "중앙첨단소재",
      "code": "051980"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "안효정 이사, 유니크 주식 2000주 ↑…지분율 1.15%",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oc21KWjhRcFl6MmxvVjBMVk1sZTdDdmU0bFpkLVNlbVViRVZXMnkzemEzR0wxanFhaFVRM0pQMG1QWDQ2Z3A5WWUtd1Y4c2NrWUVDeHZ1VGlDUGZJX2loZ1ZtdDFMUFVBbWctX2gzMDJOdw?oc=5",
+   "source": "데이터투자",
+   "time": "2026-12-31T14:18:49+09:00",
+   "stocks": [
+    {
+     "name": "유니크",
+     "code": "011320"
     }
    ],
    "thin": false,
@@ -379,6 +407,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "[속보] 와이지엔터테인먼트 주가 애프터마켓서 14.99% 급등…한한령 해제 기대감에 네티즌 관심 집중",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xY1NaR2VDdXJaRFE0WExzZlQxRGFBbDZWVjVPNEpBRmNWOEk5Q0MzNHIxTDVBMXV1T2h3bzczOTMzc3pLdUhuaDd5ak9uNUpYQjdGM2k5NVhXcE5EbkhsOTNDVQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2026-12-31T12:51:37+09:00",
+   "stocks": [
+    {
+     "name": "와이지엔터테인먼트",
+     "code": "122870"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
   },
   {
    "title": "쓰리에이로직스, 폐장일 \"올해 적자\" 공시…주가 73% 추락",
