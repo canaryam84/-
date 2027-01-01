@@ -1,0 +1,422 @@
+{
+ "label": "1월 1일(금) 국내 종목 뉴스",
+ "updatedAt": "2027-01-02T00:29:02.357923+09:00",
+ "items": [
+  {
+   "title": "[마감분석] 한화시스템 공급계약 공시 속 2.27% 오른 8만1100원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xNGtWendOWi1MZU0tYWRIa2NsSTl3T19RcU82M2pBMjdGQnhEazE1NkpQNnBLTXZnSjVXaDRlaF9aamRxbzc0RFh0bw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:55:33+09:00",
+   "stocks": [
+    {
+     "name": "한화시스템",
+     "code": "272210"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화솔루션, 2만 7200원 보합 마감…풍문 해명 공시 주목",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Tlk4UzBRejJCTUpYRUdTVVh0RUs0WGVQZGNYdnBKcU5kdkFaNDAzR2VUV2NTZlZFOG5pQWVmdnRaQjREX0ZFMFBzUQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:55:20+09:00",
+   "stocks": [
+    {
+     "name": "한화솔루션",
+     "code": "009830"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[마감분석] POSCO홀딩스, 자사주 취득 결과 보고 속 3.19% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GN09YS3JXTVd0N09pdHctZmdETTNWSkJEMEE0ejJBUW10QWl0RUZ1QlRWZXVzcnVuTmhnWnpJdGgtRHNZS3FUX24wTQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:54:25+09:00",
+   "stocks": [
+    {
+     "name": "POSCO홀딩스",
+     "code": "005490"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 비에이치, 특별한 공시 없이 6%대 반등 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pYWYtUmFkOEVtQ0lsUU1aVEFFTS1IdmpISjBzQTZnLWJ4Njlsb0VhVzNwUTh3ODRiTVFBWnVxY0xoVnV6WmI2U3BNSQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:53:39+09:00",
+   "stocks": [
+    {
+     "name": "비에이치",
+     "code": "090460"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 하이브 8%대 급등 19만 원선 회복 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1ESWFJSFMxRjU5cjZueTh1dVF6Y0NBcjFrNzZSa3lwQXR5eVBOTGdsMDBDU2t3TU5DWTBJWGFfT0huZnlrbW9hbmxwVQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:52:57+09:00",
+   "stocks": [
+    {
+     "name": "하이브",
+     "code": "352820"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 에코프로비엠, 9.39% 상승한 11만4200원에 거래 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1R3V5OWJPcGJQNGZqRE1fNlV5MW9OWW9uSkpUV3B5SmJRb21zXzFMZGdkY3hmVEloY0dWRnhwZGVsbVk0MDN6QndjYw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:50:11+09:00",
+   "stocks": [
+    {
+     "name": "에코프로비엠",
+     "code": "247540"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 모니터랩 21%대 급등 4225원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4cGZLbXpoV0lUZGxPVHpmLTgzbmlPZTdXWWVLSkU3MHpaQnJoV2xQZVFCWFdpTzJwRkVKelE5WW9kdVNHNmxkZ3ZqVQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:48:53+09:00",
+   "stocks": [
+    {
+     "name": "모니터랩",
+     "code": "434480"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 지니언스, 뚜렷한 공시 없이 21.68% 급등",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40d2xDdWZUUUxUREZOTzZ3Ni1BWXRjbk50M0RjS1lDQzRqTFJxNWJHajhUNEFuZ3Y1RVhjeHI2VG4xV1AyR19TeFN1aw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:48:39+09:00",
+   "stocks": [
+    {
+     "name": "지니언스",
+     "code": "263860"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 엠로 23%대 급등 2만 원대 안착",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90UHg2RThhX2MyQzc0eDFwLXJ3Y2R0bVZsUDl3NDhxeHp0LTZlLXVJLXY0eDdXeUZkRjZJUmFRdmxsN085a0c5bTBpSQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:48:26+09:00",
+   "stocks": [
+    {
+     "name": "엠로",
+     "code": "058970"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 뷰노 공급계약 정정공시 속 상한가 기록 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HRlJuRG5YblVMMFpuVnJMVFhoZnBXUGtuQ2M1dk5FLXFPT0Z6Z04wR1BWOVAzcVd3a1ZOVXBIbGtOSkpWeGNVZmFVbw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:47:43+09:00",
+   "stocks": [
+    {
+     "name": "뷰노",
+     "code": "338220"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 삼성전기 3%대 하락 마감 88만7000원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4Yjg2bHY1UEFoZUpOZFA4UVNhb3l3Rlk3UTFVZFVtTTc1WlhVQ2p2eEdINUpqZXdsWGUyc0RDVzdLZE1mSkVzRjVpYw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:46:35+09:00",
+   "stocks": [
+    {
+     "name": "삼성전기",
+     "code": "009150"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
+  },
+  {
+   "title": "[마감분석] 삼성바이오로직스 8%대 급등 158만원대 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tcmxpeFI0QURRVFBjLVZBX09Kcmc4azRFeVFWbDhzeHdlT3lSamo0bVlpbjRhajVxeko1N3dhWm9lWTlTdHN0blVUaw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:46:11+09:00",
+   "stocks": [
+    {
+     "name": "삼성바이오로직스",
+     "code": "207940"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[오늘의 증시일정] 삼성전자·SKC·씨엑스아이",
+   "link": "https://www.etoday.co.kr/news/view/2573257",
+   "source": "이투데이",
+   "time": "2027-01-01T12:42:00+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    },
+    {
+     "name": "SKC",
+     "code": "011790"
+    },
+    {
+     "name": "씨엑스아이",
+     "code": "900120"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[오늘의 증시일정] 이뮨온시아ㆍ테라뷰",
+   "link": "https://www.etoday.co.kr/news/view/2572841",
+   "source": "이투데이",
+   "time": "2027-01-01T12:40:00+09:00",
+   "stocks": [
+    {
+     "name": "이뮨온시아",
+     "code": "424870"
+    },
+    {
+     "name": "테라뷰",
+     "code": "950250"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[오늘의 증시일정] SK가스·두산에너빌리티ㆍ현대로템·한미약품 등",
+   "link": "https://www.etoday.co.kr/news/view/2571432",
+   "source": "이투데이",
+   "time": "2027-01-01T12:32:00+09:00",
+   "stocks": [
+    {
+     "name": "SK가스",
+     "code": "018670"
+    },
+    {
+     "name": "두산에너빌리티",
+     "code": "034020"
+    },
+    {
+     "name": "현대로템",
+     "code": "064350"
+    },
+    {
+     "name": "한미약품",
+     "code": "128940"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "[속보] 휴림로봇 VI 두 차례 발동, 주가 23% 급등…전일 상한가 이어, 7000원선 회복",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fZVd0U1cwUktzc1BXUGdydnRNVDV3alBsb0RmMFZncnk0TGJBdUJLMmFuWjhlS19waWFmeWs3TGs3Y1UyNXVIZUFGSGhfSy1nbjhFX3c3VW1VNEJJaU96QTUzVQ?oc=5",
+   "source": "CBC뉴스",
+   "time": "2027-01-01T11:21:07+09:00",
+   "stocks": [
+    {
+     "name": "휴림로봇",
+     "code": "090710"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "최대주주가 90% 쥔 뉴온 3배 급등…15일 120만주 의무보유 풀린다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vXzN0b0ZMWnpYX0x6SlZLZkZIV1pibjBXQXJKOURjcGxKcE1QazFMaHVsTXdZam4wM2FzS0lzY0JaMmE5ZmlwR28tcEUxQlpqN1Ywb0Z1ZUFxUnRQZGdQSjM5ZGNtd29lRF9DXy02RHg?oc=5",
+   "source": "리드경제",
+   "time": "2027-01-01T10:37:00+09:00",
+   "stocks": [
+    {
+     "name": "뉴온",
+     "code": "123840"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "한화솔루션 보합세, 풍문 해명 공시 이후 시장 흐름 주시",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xenhyRW16NlQ3cW8wN254eFE2dlN3Y1VnVTladFIxWFBBTUhwd1FyR1h4REFLdzNvdzh0RnY4cGpKa3hmQ1AwSU50Zw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T10:29:30+09:00",
+   "stocks": [
+    {
+     "name": "한화솔루션",
+     "code": "009830"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 지씨지놈, 뚜렷한 공시 없이 장중 10%대 급등세",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mVTk2Nk5iSzBvZXRqdm9BM29IRG56U2o1NHZxRmxQSzg3V1U4a21KV2E0TWJmUG9vcHhxZ0JsWHg5YmNXSC01VGJWSQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T10:27:27+09:00",
+   "stocks": [
+    {
+     "name": "지씨지놈",
+     "code": "340450"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 안랩, 별도 공시 부재 속 장중 38만 원대 강보합 흐름",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4zNFplNDdqUGZmUU1ldWdjZTFneDk1V0JNSndrV1B3X1dmR242QmpDR19iQmR6SHZsQlo5Sm1kX3dHU21sd0xROTFHNA?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T10:24:34+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "[특징주] 지니언스 장중 21%대 급등 9만4300원 기록",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1EVHozZGUzTkVsZDJXbWNqVE5pd2VzRzRoc0psVDhpck9HY3R6VW12VkEtdjVLNVdDdG4zUFB5bXhEdF9ELXFMRnZYaw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T10:23:40+09:00",
+   "stocks": [
+    {
+     "name": "지니언스",
+     "code": "263860"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "[특징주] 엠로, 뚜렷한 공시 없이 장중 23%대 급등세",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PaTlMUDhsSjlfckc4MkJNU2pfa2tiTWFFbGhLc0VJYWQxYmtsOTFDZFVla2tDRkdIXzRlNkRNVEFtTmIwX3d0bGV5Yw?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T10:23:27+09:00",
+   "stocks": [
+    {
+     "name": "엠로",
+     "code": "058970"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
+   "title": "레인보우로보틱스 주가 55% 상승…대기업 로봇 공개 기대",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mYWFHWnkzdTUxMDNGN1ZtdGYxZ1pJYV9LcjFCMDZUS1lKTUFNS3QxNUZrVkIxcUtuODYybnNWdWJIczFaZ0hMQWVaNA?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T10:22:52+09:00",
+   "stocks": [
+    {
+     "name": "레인보우로보틱스",
+     "code": "277810"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "삼성전자 주가 '53만 VS 27만'…과연 어떻게 될까",
+   "link": "https://www.hankyung.com/article/202612313642i",
+   "source": "한국경제",
+   "time": "2027-01-01T10:00:02+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": true,
+   "dir": "none"
+  },
+  {
+   "title": "안랩, 엔드포인트 보안 평가 등재…공시 확대에 관심",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1PTUJuNHdZWXhyMWZyZ2JVbHlCX1E0RVlvTzVhUHVRQUh5VTFoMFhneGM5LTk3ZkZGYlVZa0MwMmdqTVlQUEdQbXo4OA?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T09:43:22+09:00",
+   "stocks": [
+    {
+     "name": "안랩",
+     "code": "053800"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "미국 미리캐피탈, 국내 투자 확대…슈프리마 지분 6% 확보",
+   "link": "https://www.etoday.co.kr/news/view/2667378",
+   "source": "이투데이",
+   "time": "2027-01-01T09:01:00+09:00",
+   "stocks": [
+    {
+     "name": "슈프리마",
+     "code": "236200"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "CES 개막·美 고용보고서·삼성전자 실적 주목 [다음주 주요변수 미리보기]",
+   "link": "https://www.hankyung.com/article/202612313947i",
+   "source": "한국경제",
+   "time": "2027-01-01T09:00:02+09:00",
+   "stocks": [
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
+  },
+  {
+   "title": "2027년 CDMO·CRO 관련주 TOP 5 | 바이넥스 상한가·삼바 계약 증액, 수혜주 총정리",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Nb1EycUstVGdmOFo1Yk00cks4ZHVTTzdVdXBpN2xMWTY5bE1MSlRsemdfWUxIbFhYa0dHWl83OTZRLXdFYlVreQ?oc=5",
+   "source": "티스토리",
+   "time": "2027-01-01T07:00:31+09:00",
+   "stocks": [
+    {
+     "name": "바이넥스",
+     "code": "053030"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "label": "12월 31일(목) 국내 종목 뉴스",
- "updatedAt": "2027-01-01T12:42:10.549391+09:00",
+ "updatedAt": "2027-01-02T00:29:02.357923+09:00",
  "items": [
   {
    "title": "셀바스헬스케어(208370) 주가 하루 13.59% 급등…의료AI 테마 수급 영향",
@@ -29,6 +29,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "InvestingPro 적정가치, 흥아해운 주가 44% 하락 예고 By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoVXRBd0pqYThNSS1MYndjR2VwdzVwZTNrUk03VkV4b0NrMmlqWlBSODFhWVQyNkNYWUlNRlREUW8wMDAyNExxVEo0WjB1M1ZLa3prODQzM282MW0yd0xwR2FPVDVVQ2FJd0ZlOEtnNzNBU3d2WVE?oc=5",
+   "source": "Investing.com 한국어",
+   "time": "2026-12-31T20:43:00+09:00",
+   "stocks": [
+    {
+     "name": "흥아해운",
+     "code": "003280"
+    }
+   ],
+   "thin": true,
+   "dir": "down"
   },
   {
    "title": "삼성·SK하이닉스 중국 공장 장비반입 미국 승인 해 넘길 듯",
@@ -185,20 +199,6 @@
    "dir": "none"
   },
   {
-   "title": "[마감분석] 모니터랩 21%대 급등 4225원 마감",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91QnlmU2gzRGVHX0hoNmZhM1RGTnFJVkxDRW0yTFNBUDQ4aGhLUWZ3TWNhSlZkc0l4VzdScklqdDlYakVheFVDNktrcw?oc=5",
-   "source": "재경일보",
-   "time": "2026-12-31T15:48:11+09:00",
-   "stocks": [
-    {
-     "name": "모니터랩",
-     "code": "434480"
-    }
-   ],
-   "thin": true,
-   "dir": "up"
-  },
-  {
    "title": "[마감분석] 소마젠, 상한가 마감… 8,740원에 거래 종료",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Q3hLU3dMa2RTUnRXWVZmQnFJMXI3WnBMVG5HNnhYemtEZmRmZVZqdy1GaldVZFFXdTRTY0ZUYlZsNzlRLWZ6dVhENA?oc=5",
    "source": "재경일보",
@@ -224,6 +224,20 @@
     }
    ],
    "thin": false,
+   "dir": "up"
+  },
+  {
+   "title": "[마감분석] 바이넥스 상한가 기록하며 1만1490원 장 마감",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qR0RlVjJSOWZFd3o5eF9VSGluLUNLenh0TnZNbUdTbzk2X1BoZGstQXlJdy1DcFRJR1VKWTVRaGk4a0ZPYnZocGhTWQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-31T15:47:00+09:00",
+   "stocks": [
+    {
+     "name": "바이넥스",
+     "code": "053030"
+    }
+   ],
+   "thin": true,
    "dir": "up"
   },
   {
@@ -267,6 +281,20 @@
    ],
    "thin": false,
    "dir": "up"
+  },
+  {
+   "title": "SK, 주식교환 결정 공시 정정…외부평가기관 독립성 점검 결과 보완",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZZXhBUFgyS09heFp2Mk5xajJjUkVSSW15QzF5a3BJYWdHR2hRSGRBMktkS2w2azZhcXB4aEpwZFY2V1p4R1d5TVoxQ3pMV3RfbWk5Qy1fbzROU3dsR0ZGbV9JemxvNEljUUlSYw?oc=5",
+   "source": "파이낸스투데이",
+   "time": "2026-12-31T15:34:00+09:00",
+   "stocks": [
+    {
+     "name": "SK",
+     "code": "034730"
+    }
+   ],
+   "thin": false,
+   "dir": "none"
   },
   {
    "title": "정기선 HD현대 회장, 연말 47억 주식 매입…지분 10% 눈앞",
@@ -567,6 +595,20 @@
    "dir": "up"
   },
   {
+   "title": "대한전선, 2만 1천 원대 회복…주가 1.88% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE56U3ZsVGZXQnBHU19odU1sQndCcTZ4M05ILUlubVEzOUg4R25RSG9rbXFQeGt4Z1BuNDJGem82WUhtRDh0aklrR2tQbw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-31T10:29:31+09:00",
+   "stocks": [
+    {
+     "name": "대한전선",
+     "code": "001440"
+    }
+   ],
+   "thin": true,
+   "dir": "up"
+  },
+  {
    "title": "[특징주] 카카오, 뚜렷한 공시 없이 장중 소폭 오름세",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91WjNaNVVCMWxsX282ZVVPNmFvdzZTcWI0VXlHVHJhUnZMMVh3YzFVdkgtV0FmLW45bW05MDlMUWlMTmg4S1l6NWl2cw?oc=5",
    "source": "재경일보",
@@ -649,6 +691,20 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "팬오션, 9.94% 상승세… 5,860원에 거래 중",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9DdGVINkVHbGhkclRvTU5LYWJ4aU05TUp3YjdPT1lrR19zWTBLSTZSLUN2RlBhaHJHNGFtYV9ZbUhZZU1ZMkx1bElfRQ?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-31T10:26:11+09:00",
+   "stocks": [
+    {
+     "name": "팬오션",
+     "code": "028670"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "카카오게임즈, 1분기 영업손 255억…\"신작 완성도 높여 하반기 성과 창출\"",
@@ -749,6 +805,20 @@
    "dir": "up"
   },
   {
+   "title": "[특징주] SK스퀘어, 68만 5000원에 거래되며 3%대 하락",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zMm85NV9WV2hCbXhLMmhVQV9Oc3RrTDFFTzNwQjlNVWRGaHRfT012QklNMm5xYmV6amF1TEpibXNvWkxxUWlzVjhZbw?oc=5",
+   "source": "재경일보",
+   "time": "2026-12-31T10:20:30+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
+  {
    "title": "[상보] 기아, 1분기 매출 ‘전체 분기 기준 사상 최대’…관세 여파 영업익 26.7%↓",
    "link": "https://www.etoday.co.kr/news/view/2578932",
    "source": "이투데이",
@@ -837,6 +907,20 @@
    "dir": "up"
   },
   {
+   "title": "[모닝 리포트] \"로봇·조선株 실적 눈높이 쑥…STX엔진 내년 영업익 전망 8%↑\"",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82X3o5RkxyZ2hDTGNDZWt0Z3JobXRvVnZqSVFVOE9uc2pfWWt2YlRGemJoVnpRQ2pMNl91b0lBZzBhNEVlMHJyWG16cWNfSzZhSWp0aV9mVkM3T004?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-31T09:18:00+09:00",
+   "stocks": [
+    {
+     "name": "STX엔진",
+     "code": "077970"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
+  },
+  {
    "title": "BNK證 “카카오, 플랫폼 유지ㆍAI 수익성이 관건⋯목표주가 유지”",
    "link": "https://www.etoday.co.kr/news/view/2667203",
    "source": "이투데이",
@@ -863,6 +947,24 @@
    ],
    "thin": false,
    "dir": "none"
+  },
+  {
+   "title": "노타, 삼성전자와 AI 소프트웨어 개발·공급계약 체결",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZWV0SDRVbGgtOTFzMkRLNWtrMlFQVmJGTDNCSkZsaWdRRjc4VzM2Vll5Zno2WkZoZ1lDNzE2VThrNjdCbGlTYl8wN1ZmQXJUT01tSUd2c1ZqTFlT?oc=5",
+   "source": "뉴스핌",
+   "time": "2026-12-31T08:52:00+09:00",
+   "stocks": [
+    {
+     "name": "노타",
+     "code": "486990"
+    },
+    {
+     "name": "삼성전자",
+     "code": "005930"
+    }
+   ],
+   "thin": false,
+   "dir": "up"
   },
   {
    "title": "삼성SDS·LG CNS, 한 달 새 주가 50% 이상 급등…AI 보안·로봇 수혜 기대",
