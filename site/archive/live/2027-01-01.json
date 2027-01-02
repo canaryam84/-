@@ -1,6 +1,6 @@
 {
  "label": "1월 1일(금) 국내 종목 뉴스",
- "updatedAt": "2027-01-02T12:16:35.797512+09:00",
+ "updatedAt": "2027-01-02T19:37:57.502409+09:00",
  "items": [
   {
    "title": "[SK하이닉스 반등] '56% 급락'에 시총 비중 최저…솔리다임 상장 중단에 실적 기대감",
@@ -14,6 +14,20 @@
     }
    ],
    "thin": false,
+   "dir": "down"
+  },
+  {
+   "title": "InvestingPro, 남양유업 주가 94% 폭락 23개월 전 경고 By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04VGJMSnpMMExMLTV4anoxd241SnFpQ0FzWVZRYVE4RVdhVTh1akpCUXZ5UHJabU9WWWtndUhGQS1xTTZhZ2pCZFNfVjA1allqQk1hUDJDTEppdk8wbmI1Q0F0aVRmbjFKSEpkbHdPR1ZablZmbVE?oc=5",
+   "source": "Investing.com 한국어",
+   "time": "2027-01-01T20:49:00+09:00",
+   "stocks": [
+    {
+     "name": "남양유업",
+     "code": "003920"
+    }
+   ],
+   "thin": true,
    "dir": "down"
   },
   {
