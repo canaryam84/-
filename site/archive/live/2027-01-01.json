@@ -1,7 +1,21 @@
 {
  "label": "1월 1일(금) 국내 종목 뉴스",
- "updatedAt": "2027-01-02T11:19:50.442676+09:00",
+ "updatedAt": "2027-01-02T12:16:35.797512+09:00",
  "items": [
+  {
+   "title": "[SK하이닉스 반등] '56% 급락'에 시총 비중 최저…솔리다임 상장 중단에 실적 기대감",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnT0JzR0Fna243SHdRMXRLdmtZVF9pREdFVWdwOThDaDlNWGZLbTJfYmJHeDNvby04WVlRSEJXa0lYSjlEX3FNZ1d6NG9EMFdCRy1zV05MejZrc2FDbVpQRjdXaw?oc=5",
+   "source": "CBC뉴스",
+   "time": "2027-01-01T22:50:17+09:00",
+   "stocks": [
+    {
+     "name": "SK하이닉스",
+     "code": "000660"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
+  },
   {
    "title": "[마감분석] 한화시스템 공급계약 공시 속 2.27% 오른 8만1100원 마감",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xNGtWendOWi1MZU0tYWRIa2NsSTl3T19RcU82M2pBMjdGQnhEazE1NkpQNnBLTXZnSjVXaDRlaF9aamRxbzc0RFh0bw?oc=5",
