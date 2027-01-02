@@ -1,6 +1,6 @@
 {
  "label": "1월 1일(금) 국내 종목 뉴스",
- "updatedAt": "2027-01-02T00:29:02.357923+09:00",
+ "updatedAt": "2027-01-02T11:19:50.442676+09:00",
  "items": [
   {
    "title": "[마감분석] 한화시스템 공급계약 공시 속 2.27% 오른 8만1100원 마감",
@@ -169,6 +169,20 @@
    ],
    "thin": true,
    "dir": "up"
+  },
+  {
+   "title": "[마감분석] SK스퀘어 3%대 하락 마감 68만5000원에 거래 종료",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44eVhCZjdUTWN0aEJDYkR3UVRCRDZsdGhJeDUyVU9uTjE3RnplTURaRTl1cWxIcnprVDB5OVAzUEJqTy1Ob3pXZk5QRQ?oc=5",
+   "source": "재경일보",
+   "time": "2027-01-01T15:45:43+09:00",
+   "stocks": [
+    {
+     "name": "SK스퀘어",
+     "code": "402340"
+    }
+   ],
+   "thin": false,
+   "dir": "down"
   },
   {
    "title": "[오늘의 증시일정] 삼성전자·SKC·씨엑스아이",
