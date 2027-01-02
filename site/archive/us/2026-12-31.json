@@ -19,6 +19,21 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HX3BZeG5CQjkzX3ZTYjNzNXQ4SHpfMF9FeWxzNl9jbXNDaUJyWnE1SXd3N0c4cnlNUzRJV3NJWThpTkg0aldKM202U2QwdGxsZnowNklvRDczZw?oc=5"
   }
  ],
- "items": [],
- "updatedAt": "2027-01-01T11:31:50.443653+09:00"
+ "items": [
+  {
+   "name": "Sol-Gel",
+   "sub": "SLGL",
+   "pct": 223.0,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "Sol-Gel shares surge 223% as Phase 3 trial cuts BCCs by 53%",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPazRWdUg1b2o3TFNQYzFUUmhIX0ZkMTJWandvRi14QklOUDVaYXgtWDFxdjRxdjFXZHFPaDQ3SFMtYS1pd2hRSFhHaUJMcFBpWnJRelNsR3Y3NXBUUlVFdW0wNVd2Sm9rT2c2Slhtd2lDZnc1Y20tX0pfZEdjNTduSi1ZeGhVRExPNExuNmZXSmhBRW5NTzlPdDdBNmp5Z1psR3ExMVcyeXVFdU4xMDl4a1d1b0poZw?oc=5",
+     "source": "scanx.trade",
+     "time": "2027-01-01T18:53:44+09:00"
+    }
+   ]
+  }
+ ],
+ "updatedAt": "2027-01-02T11:29:39.087816+09:00"
 }
