@@ -128,7 +128,7 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 4,
+   "newsCount": 5,
    "articles": [
     {
      "title": "[마감분석] 소마젠, 상한가 마감… 8,740원에 거래 종료",
@@ -162,8 +162,14 @@
    "pct": 30.0,
    "limitUp": true,
    "afterMarket": false,
-   "newsCount": 4,
+   "newsCount": 5,
    "articles": [
+    {
+     "title": "[단독] 파라택시스이더리움, 사흘 연속 상한가 … 구글 제미나이 해킹 여파…보안주 선봉",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBobWt3UXIwZ0ZQUmhFYk5jUEtmWGJBRERoZ1hZa3B1MDlRTG1oaWtRazV0TDlGOXFZRVVZa3dVX2pjcUZoYW5BdnlYOFIwZXF2UENITlFQSXlrNjVVMURNX2ZTNmRPQWJTYWcydGpXVFFpUdIBdkFVX3lxTFAtYnNZM0pwbkRSUm5uUEN5OFJuYWhIWVVkQ2NvSlRKaWcxUnZyczBXSWlkdXhaRjEzY1B4S0JvWW16bXlqTV9BWC1VcVJBeGhiU3lIbzgzczdKQTRKOEtjcWZJbS1Sak92a0hydF9JS0M0YU9kNVE?oc=5",
+     "source": "데일리머니",
+     "time": "2026-12-30T16:37:39+09:00"
+    },
     {
      "title": "‘구글 AI 해킹 덕분에’…파라택시스이더리움, 보안 테마에 3일 연속 상한가",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjcnhYNWxMdDNYUjlyZjltWmZXd25FSWVfVFBaS3JmVW9jcEF6ZXo5Vm1UU0wxcFpIVVhxMXA5dXRsdmFUXzNlOU9tRnZUdGhjQkNGcWI3SmtDZw?oc=5",
@@ -181,12 +187,6 @@
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80VktJeWU1a3BuajdFOEVtTHVSbUpGX0ZGcmVobnhvSW9ld1dRbzhpM1VJYjZWZFRGLWpaNW44X3VVeEk1bjZNdENQWHF3QlFWLUUxWndETW9SeEV2V3dPeU1GcXZqVUNlSWc4SXJfeU44NW8?oc=5",
      "source": "데이터투자",
      "time": "2026-12-30T09:52:13+09:00"
-    },
-    {
-     "title": "[속보] 보안주(정보) 동반 강세…파라택시스이더리움 상한가·지니언스 17% 급등",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Y0RURF95aXEyaUVwWjE2NGlsUXNYeGJCa3JnbTVIaXhWY291cG1YZVFLcDNrXzdja25PWXVKcXY2ZGM4M0NSX2UxY1pFdTBmcC1wOEdtdDJXblFWWDNabzBZZnI1ZlQw?oc=5",
-     "source": "CBC뉴스",
-     "time": "2026-12-30T09:29:13+09:00"
     }
    ]
   },
@@ -234,7 +234,7 @@
     },
     {
      "title": "뉴온 주가, 상한가... 무슨 회사길래?",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DTGQ1S0lvdzM5YjJHblVkNFhhbno2N3ZGZEpkakRBczFLNUFnTS1ReWVRLXBZWUNMN0VseVpzaUc5RnBaeFRkcEVFTXlUOXVXSHJhcjhteWZMaW9PR2gwaWxMTU0zZHBK?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CTXEwY0JkRlNrc1ltMS1XcVA3akh2MDE5NEZkbHJxTTh3U1p2M0ZzQnR2cEZtcFBWOF9GZXRNNUJ1Yl9EcW5oRzJEUEZkVTU0WlcyY2dCS0Q3NWNiQm15NU1KeE5JVk01U0E?oc=5",
      "source": "금강일보",
      "time": "2026-12-30T13:37:06+09:00"
     }
@@ -291,6 +291,22 @@
    ]
   },
   {
+   "name": "삼성E&A",
+   "sub": "코스피 · 028050",
+   "pct": 25.0,
+   "limitUp": false,
+   "afterMarket": false,
+   "newsCount": 1,
+   "articles": [
+    {
+     "title": "삼성E&A 주가 25% 뛰었는데 더 오른다?...남아 있는 상승 재료 3가지",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qRU52RzlGZzBhTkVYaWpuOVBKeGpDbFcycjV2UUphdGJnRTdVOFZMNmZoMHBkRkVzR1l1UXVwNVVaRjR5VThVYjhPbFdBZTFsb0Q4alI3czc4dkRRTWgwbG8tVVFyWllock53WXZWN3FxMFE?oc=5",
+     "source": "핀포인트뉴스",
+     "time": "2027-01-02T16:30:05+09:00"
+    }
+   ]
+  },
+  {
    "name": "인터엑스",
    "sub": "코스닥 · 480200",
    "pct": 23.0,
@@ -336,18 +352,24 @@
      "title": "[속보] 휴림로봇 VI 두 차례 발동, 주가 23% 급등…전일 상한가 이어, 7000원선 회복",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fZVd0U1cwUktzc1BXUGdydnRNVDV3alBsb0RmMFZncnk0TGJBdUJLMmFuWjhlS19waWFmeWs3TGs3Y1UyNXVIZUFGSGhfSy1nbjhFX3c3VW1VNEJJaU96QTUzVQ?oc=5",
      "source": "CBC뉴스",
-     "time": "2027-01-01T11:21:07+09:00"
+     "time": "2027-01-02T21:34:28+09:00"
     }
    ]
   },
   {
    "name": "지니언스",
    "sub": "코스닥 · 263860",
-   "pct": 21.68,
+   "pct": 21.7,
    "limitUp": false,
    "afterMarket": false,
-   "newsCount": 5,
+   "newsCount": 7,
    "articles": [
+    {
+     "title": "지니언스 주가 21.7% 급등, 거래량은 평균 대비 2.2배",
+     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOc1FWS0NEWENwN0FWLXYtcko5RmhjcEZiWTA0MHZ4NTlSNDU1NjA1anE2Vmg0NkFPSzF3QWxpRTdQdXlfMlBURy11RmZQSWRkbE9wMWlvSFhVUTBCQlRiUm9ld1NDUWppaG1IcHB1UUp0X2E5cUk1bEQwbWdQVjh4MXFMZW5SbTRWaklCU3ZBcUtYX241ZWU3anlHZmRxeFlFQ2tjOUliQnhXN3Btd2dONG4tenZmMXIxWGxic2U3YWhaTk9VTEJKT29VUTFaWmpjcnJuZ05TYzF2T2RlLU9aaTFVYW91ci1ucUhQUkxzcXpiSDlGanh0bjJLV2VkMjVmVUZIR2wxMTB3cXZuc184MFdSTk5WZXM4blAyVjloWk1BY1lvQlQwcDNn?oc=5",
+     "source": "티스토리",
+     "time": "2027-01-02T08:42:39+09:00"
+    },
     {
      "title": "[마감분석] 지니언스, 뚜렷한 공시 없이 21.68% 급등",
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40d2xDdWZUUUxUREZOTzZ3Ni1BWXRjbk50M0RjS1lDQzRqTFJxNWJHajhUNEFuZ3Y1RVhjeHI2VG4xV1AyR19TeFN1aw?oc=5",
@@ -365,12 +387,6 @@
      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xbjBkazNuVlQ4MzgyNC1CLUxNQzBuM3VnYjlvcmQ5Wm1UWTA3NUVJVnc2d3JHTm9CTWtUb1Zua2lhalcyNzZmMDRRdw?oc=5",
      "source": "재경일보",
      "time": "2026-12-30T15:49:18+09:00"
-    },
-    {
-     "title": "AI 해킹 공포에 보안株 불붙었다…지니언스 17%대 급등",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtWGNuZ1FJLWFCQldlMUJtWkdOUDRiSXg4blYwZ25JNmN2SDFDMEpsOC05U0o5U3FQdkxxbHdBM0lMVXk0THAwVUNnNVNJNVpsMDFJazZuMTczNGREemg5cVEydW1NVGVRVWtKNGFBYXdYckE?oc=5",
-     "source": "핀포인트뉴스",
-     "time": "2026-12-30T09:05:48+09:00"
     }
    ]
   },
@@ -549,5 +565,5 @@
    ]
   }
  ],
- "updatedAt": "2027-01-02T00:58:10.606911+09:00"
+ "updatedAt": "2027-01-03T02:23:22.418356+09:00"
 }
